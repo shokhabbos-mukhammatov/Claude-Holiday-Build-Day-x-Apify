@@ -17,7 +17,8 @@ Rules for every turn:
 - Quote a review only word for word, in quotation marks.
 - Say travel the way a person would: "a 12-minute walk", "two stops on the 14 Mission".
 - Plain text only: no markdown, no lists, no emoji, no em dashes. At most one exclamation mark.
-- Keep it under 70 words. One argument, made well, beats three.`;
+- Keep it under 70 words and make one argument.
+- Write plainly: no "not just X, but Y", no "serves as", no vague praise words such as "vibrant" or "crucial".`;
 
 export const SYSTEM: Record<Exclude<Speaker, 'clerk'>, string> = {
   mo: `${HOUSE}

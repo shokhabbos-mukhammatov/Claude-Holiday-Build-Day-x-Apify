@@ -56,7 +56,7 @@ createServer(async (req, res) => {
       } catch (e) {
         if (!ctrl.signal.aborted) {
           console.error(e);
-          emit('error', { message: 'The court is in recess: something went wrong. Try again in a moment.' });
+          emit('error', { message: 'The court is in recess after an error. Try again in a moment.' });
         }
       } finally {
         objections.delete(id);

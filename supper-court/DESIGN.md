@@ -36,57 +36,66 @@ motion:
 
 ## Overview
 
-Supper Court is a gift: one person opens it, and a small court argues about their dinner. The look is a
-courtroom in December, warm wood and paper, not a legal-tech product. Every counsel owns one colour, and that
-colour marks their turn in the feed, their pins on the map and their side of the verdict.
+Supper Court is a gift. One person opens it, and a small court argues about their dinner. The look is a courtroom
+in December, with warm wood and paper. Each character owns one colour. That colour marks the character's turns in
+the feed, pins on the map and side of the verdict.
 
 ## Colors
 
-- **Ground:** parchment for the page, paper for cards, walnut for the Judge's bench (the input panel) and the
-  primary button. No gradients; one flat ground per surface.
-- **Counsel accents** only mark speakers: a 3px rule on the left of a turn, the avatar disc, the map pin. Text
-  stays ink.
-- **No violet or lavender** anywhere.
+- The page ground is parchment. Cards are paper. The Judge's bench, which holds the inputs, is walnut, and so is
+  the primary button. Each surface has one flat colour and no gradient.
+- A character's accent tints the turn card's background and border, fills the avatar disc and colours the map pin.
+  Text stays ink.
+- The palette has no violet or lavender.
+- Browser surfaces use the palette too. Text selection is brass, the text caret is brass, scrollbars are parchment
+  and tan, and numbers use tabular figures.
 
 ## Typography
 
-Fraunces is the voice of the court: the wordmark, the Clerk's ruling and the gift tag. Figtree carries the debate.
-One heading scale. Body text 16px minimum on a phone.
+Fraunces speaks for the court. It sets the wordmark, the Clerk's ruling and the gift tag. Figtree sets the debate.
+There is one heading scale. Body text is at least 16px on a phone, and headings wrap balanced.
 
 ## Layout
 
-- Phone first, one column: bench → map → debate → verdict. At 960px and up, two columns: the bench and map on the
-  left (sticky), the debate and verdict on the right.
-- Equal left and right edges on every block; content max width 1120px.
-- Tap targets at least 44px tall.
+- On a phone the page is one column, in this order: bench, map, debate, verdict.
+- At 960px and wider the page has two columns. The bench and map stay in the left column, and the debate and verdict
+  fill the right.
+- Every block shares the same left and right edges. Content is at most 1120px wide.
+- Tap targets are at least 44px tall.
+- No label sits above a heading. The heading carries its own weight.
+- No card has a coloured bar down one side.
 
 ## Components
 
-- **Gift tag (intro):** a wrapped box with a brass ribbon, "For {name}, from {from}", the note, one button
-  "Open your gift". Unwraps once (ribbon lifts, lid slides), then never shows again in the session.
-- **Bench:** mood field, three mode chips (Walk, Muni/BART, Rideshare) as toggles with pressed state, a range
-  slider "How far will you go" with couch and adventure ends, the primary button "Call the court to order".
-- **Turn card:** avatar disc (initials on accent), name, role in muted small text, streaming text. A blinking
-  caret only while that turn streams.
-- **Objection bar:** sticky at the bottom during a debate: a field and an "Object" button in tomato.
-- **Verdict card:** a gavel tap on entry, the ruling in Fraunces, the side as a pill in that counsel's colour,
-  the place, dish and list, a trip row (mode, minutes, leave by, cost), "Open in Google Maps" as the primary
-  action and "Hear another case" as the secondary.
-- **Buttons:** one shape. Primary walnut on paper text; secondary outlined. Hover steps 1px up and darkens;
-  press sinks 1px and scales .985. Focus: 2px brass ring, 2px offset.
+- The gift tag shows a wrapped box with a brass ribbon, "For {name}", "from {from}", the note and one button, "Open
+  your gift". The ribbon lifts and the lid slides once. The tag does not return in the same tab.
+- The bench has the mood field, three toggle chips for Walk, Muni/BART and Rideshare, a "How far will you go" slider
+  with Couch and Adventure at its ends, and the primary button "Call the court to order". The inputs are disabled
+  while a debate runs.
+- A turn card shows an avatar disc with initials, the name, the role in small muted text and the streaming text. A
+  caret blinks only while that turn streams.
+- A grey Clerk card stands in while the court gathers evidence and while it writes the ruling.
+- The objection bar is fixed to the bottom of the screen during a debate. It holds a field and a tomato "Object"
+  button.
+- The verdict card starts with the gavel beside the ruling, set in Fraunces. Below it come the side as a pill in that
+  character's colour, the place, the dish, the list, a row of trip facts, "Open in Google Maps" as the primary action
+  and "Hear another case" as the secondary.
+- Buttons share one shape. The primary is walnut, and the secondary is outlined. On hover a button rises 1px. On
+  press it sinks 1px and scales to .985. Focus shows a 2px brass ring with a 2px offset.
 
 ## Motion
 
-Only three moments move on their own: the gift unwrapping, text streaming in, and the gavel with a short confetti
-burst on the verdict. Nothing fades in on scroll. Under `prefers-reduced-motion` all of them rest and nothing stays
-hidden.
+Three things move on their own: the gift unwrapping, text streaming in, and the gavel tap with a short confetti
+burst on the verdict. Nothing fades in on scroll. Under `prefers-reduced-motion` all motion stops and all content
+stays visible.
 
 ## Copy
 
-Plain and specific. Buttons are a verb and an object. Travel reads like a person talks: "a 12-minute walk". No em
-dashes in the interface. Demo mode says so in one small pill.
+Copy follows the unslop rules. Buttons are a verb and an object. Travel reads the way a person says it, for example
+"a 12-minute walk". The interface has no em dashes. A small label marks demo mode.
 
 ## Known gaps
 
-- Fonts load from Google Fonts; offline it falls back to Georgia and the system sans.
-- Map tiles are OpenStreetMap's public tiles: fine for one gift, not for heavy traffic.
+- Fonts load from Google Fonts. Offline, the page falls back to Georgia and the system sans.
+- Map tiles come from OpenStreetMap's public server. That suits one gift but not heavy traffic.
+- If the map library fails to load, the map card hides and the debate still works.

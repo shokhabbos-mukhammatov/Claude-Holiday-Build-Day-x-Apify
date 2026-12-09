@@ -19,7 +19,15 @@ $('#open-gift')?.addEventListener('click', () => {
 });
 
 // ---- Profile
-const profile = await fetch('/api/profile').then(r => r.json());
+const profile = await fetch('/api/profile')
+  .then(r => (r.ok ? r.json() : null))
+  .catch(() => null);
+if (!profile) {
+  $('#session').textContent = 'The court cannot be reached. Reload the page in a moment.';
+  $('#start').disabled = true;
+  $('.map-card').hidden = true;
+  throw new Error('profile unavailable');
+}
 document.querySelectorAll('[data-recipient]').forEach(el => { el.textContent = profile.recipient; });
 document.querySelectorAll('[data-from]').forEach(el => { el.textContent = profile.from; });
 document.querySelectorAll('[data-note]').forEach(el => { el.textContent = profile.note; });
@@ -56,6 +64,8 @@ if (window.L) {
   }).addTo(map);
   layer = L.layerGroup().addTo(map);
   L.marker([profile.home.lat, profile.home.lng], { icon: pinIcon('home', 'Home'), keyboard: false }).addTo(map);
+} else {
+  $('.map-card').hidden = true; // map library did not load; the debate still works
 }
 function showPins(pins) {
   if (!map) return;
@@ -95,9 +105,18 @@ function addTurn(speaker, name, role, text = '') {
   return li;
 }
 
+let waiting = null;
+function wait(text) {
+  waiting?.remove();
+  waiting = addTurn('clerk', 'The Clerk', 'One moment', text);
+  waiting.classList.add('turn--waiting');
+}
+function stopWaiting() { waiting?.remove(); waiting = null; }
+
 const handlers = {
   id: d => { debateId = d.id; },
   case: d => {
+    stopWaiting();
     const parts = [`In session, ${d.now}`];
     if (d.weather) parts.push(d.weather.summary);
     $('#session').textContent = parts.join(' · ');
@@ -105,16 +124,27 @@ const handlers = {
   },
   empty: d => { addTurn('clerk', 'The Clerk', 'Writes up the ruling', d.message); },
   turn: d => {
-    if (d.speaker === 'clerk') { $('#session').textContent = 'The Clerk is writing the ruling'; return; }
+    if (d.speaker === 'clerk') {
+      $('#session').textContent = 'The Clerk is writing the ruling';
+      wait('Weighing the arguments and your objections.');
+      return;
+    }
+    stopWaiting();
     current = addTurn(d.speaker, d.name, d.role);
     current.classList.add('turn--live');
     if (!reduced) current.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   },
   delta: d => { if (current) current.querySelector('.turn__text').textContent += d.text; },
   'turn-end': () => { current?.classList.remove('turn--live'); current = null; },
-  verdict: showVerdict,
-  error: d => { const p = document.createElement('p'); p.className = 'error'; p.textContent = d.message; $('#feed').append(p); },
+  verdict: v => { stopWaiting(); showVerdict(v); },
+  error: d => { stopWaiting(); const p = document.createElement('p'); p.className = 'error'; p.textContent = d.message; $('#feed').append(p); },
 };
+
+function setRunning(running) {
+  $('#bench').querySelectorAll('textarea, input, button').forEach(el => { el.disabled = running; });
+  $('#start').textContent = running ? 'Court is in session' : 'Call the court to order';
+  $('#objection').hidden = !running;
+}
 
 async function startDebate(input) {
   controller?.abort();
@@ -122,13 +152,13 @@ async function startDebate(input) {
   $('#feed').replaceChildren();
   $('#verdict').hidden = true;
   $('#court-empty').hidden = true;
-  $('#start').disabled = true;
-  $('#start').textContent = 'Court is in session';
-  $('#objection').hidden = false;
+  setRunning(true);
+  wait('Gathering the evidence: places, opening hours and tonight\'s weather.');
   try {
     const res = await fetch('/api/debate', {
       method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(input), signal: controller.signal,
     });
+    if (!res.ok || !res.body) throw new Error(`court answered ${res.status}`);
     const reader = res.body.pipeThrough(new TextDecoderStream()).getReader();
     let buf = '';
     for (;;) {
@@ -148,9 +178,8 @@ async function startDebate(input) {
     if (err.name !== 'AbortError') handlers.error({ message: 'Lost the connection to the court. Try again.' });
   } finally {
     debateId = null;
-    $('#start').disabled = false;
-    $('#start').textContent = 'Call the court to order';
-    $('#objection').hidden = true;
+    stopWaiting();
+    setRunning(false);
   }
 }
 
@@ -184,12 +213,9 @@ function showVerdict(v) {
   const head = el('div', 'verdict__head');
   const gavel = el('img', 'verdict__gavel');
   gavel.src = 'gavel.svg'; gavel.alt = '';
-  const kick = el('div');
-  kick.append(el('p', 'verdict__kicker', 'The ruling'));
-  head.append(gavel, kick);
-
   const title = el('h2', 'verdict__ruling', v.ruling);
   title.id = 'verdict-title';
+  head.append(gavel, title);
   const side = el('span', `side side--${v.side}`, v.side === 'eat_out' ? 'Eat out' : 'Cook in');
   const place = el('p', 'verdict__place', v.side === 'eat_out' ? v.place.name : `Shop at ${v.place.name}`);
   const dish = el('p', 'verdict__dish', v.dish);
@@ -223,7 +249,7 @@ function showVerdict(v) {
   if (v.trip.estimate) notes.push('Travel time is an estimate.');
   notes.push(`Round trip ${v.trip.roundTripCost ? `$${v.trip.roundTripCost.toFixed(2)}` : 'free'}; food about $${v.foodCost.toFixed(0)}. Confidence: ${v.confidence}.`);
 
-  box.append(head, title, side, place, dish, items, facts, points, actions, el('p', 'note', notes.join(' ')));
+  box.append(head, side, place, dish, items, facts, points, actions, el('p', 'note', notes.join(' ')));
   box.hidden = false;
   box.classList.remove('verdict--enter');
   void box.offsetWidth;
