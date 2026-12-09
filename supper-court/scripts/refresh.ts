@@ -9,6 +9,8 @@ const token = process.env.APIFY_TOKEN;
 if (!token) throw new Error('Set APIFY_TOKEN (Apify console > Settings > API & Integrations).');
 const apify = new ApifyClient({ token });
 const home = profile.home;
+// A circle around home: locationQuery alone spreads results across the whole city.
+const near = (radiusKm: number) => ({ customGeolocation: { type: 'Point', coordinates: [home.lng, home.lat], radiusKm } });
 
 const STAPLES = ['rice', 'ramen noodles', 'spaghetti', 'eggs', 'chicken thighs', 'tofu', 'ground beef', 'onion', 'garlic',
   'green onions', 'ginger', 'tomatoes', 'bell pepper', 'broccoli', 'spinach', 'lime', 'tortillas', 'black beans',
@@ -75,11 +77,11 @@ async function tripFor(p: Place): Promise<void> {
 
 const [restaurantRows, groceryRows, priceRows] = await Promise.all([
   run<MapsRow>('compass/crawler-google-places', {
-    searchStringsArray: ['restaurants'], locationQuery: home.searchArea, maxCrawledPlacesPerSearch: 25,
+    searchStringsArray: ['restaurants'], ...near(1.5), maxCrawledPlacesPerSearch: 25,
     language: 'en', skipClosedPlaces: true, maxReviews: 15,
   }),
   run<MapsRow>('compass/crawler-google-places', {
-    searchStringsArray: ['grocery store'], locationQuery: home.searchArea, maxCrawledPlacesPerSearch: 5, language: 'en',
+    searchStringsArray: ['grocery store'], ...near(2), maxCrawledPlacesPerSearch: 5, language: 'en',
   }),
   run<any>('yugenox/instacart-grocery-scraper', {
     locations: [home.zip], mode: 'search', searchTerms: STAPLES, maxItemsPerSearch: 3, maxStoresPerLocation: 3,
