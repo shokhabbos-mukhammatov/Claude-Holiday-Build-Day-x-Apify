@@ -179,3 +179,10 @@ export function legsFrom(row: any): Partial<Record<Mode, Leg>> {
   }
   return legs;
 }
+
+// Food cost per person from Google's price field: "$$" levels or ranges such as "$10–20" and "$100+".
+const PRICE_LEVEL: Record<string, number> = { $: 15, $$: 28, $$$: 55, $$$$: 90 };
+export function perPerson(price?: string): number {
+  const n = (price?.match(/\d+/g) ?? []).map(Number);
+  return n.length ? Math.round(n.reduce((a, b) => a + b) / n.length) : PRICE_LEVEL[price ?? '$$'] ?? 25;
+}

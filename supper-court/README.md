@@ -30,7 +30,7 @@ npm start
 ## Make it theirs
 
 1. Edit `profile.json`. Set the name, the sender, the note, the home area, coordinates and ZIP, likes, dislikes, allergies, inside jokes, usual ways to get around, the transit fare and the rideshare rates.
-2. Pull their real neighborhood from Apify. One run costs about $1 to $2 of credits. Run it once a week.
+2. Pull their real neighborhood from Apify. One run costs about $1 to $2 of credits. On a free Apify account the directions Actor stops after $1 a month (about one run); after that, trips fall back to straight-line estimates marked "estimate".
 
    ```bash
    APIFY_TOKEN=... npm run refresh

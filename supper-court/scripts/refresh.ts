@@ -64,6 +64,8 @@ async function tripFor(p: Place): Promise<void> {
       start_coords: `${home.lat},${home.lng}`, end_coords: `${p.lat},${p.lng}`, travel_mode: 'best', distance_unit: 'miles',
     });
     p.trip = legsFrom(row);
+    // An empty row usually means the Actor's free monthly allowance ran out: say so instead of quietly estimating.
+    if (!Object.keys(p.trip).length) console.warn(`  no directions for ${p.name}, using estimates`);
   } catch (e) {
     console.warn(`  directions failed for ${p.name}: ${(e as Error).message}`);
   }

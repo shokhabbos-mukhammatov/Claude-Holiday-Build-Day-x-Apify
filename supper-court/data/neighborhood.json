@@ -1,0 +1,5368 @@
+{
+ "generatedAt": "2026-12-09T03:14:14.187Z",
+ "sample": false,
+ "home": {
+  "lat": 37.7587,
+  "lng": -122.4216,
+  "label": "Valencia St, Mission District, San Francisco"
+ },
+ "places": [
+  {
+   "id": "ChIJyaq7JPR_j4ARAvyzNskvhOA",
+   "name": "ZENSHI Handcrafted Sushi",
+   "kind": "restaurant",
+   "category": "Restaurant",
+   "address": "2300 16th St, Mission District",
+   "lat": 37.766455,
+   "lng": -122.409646,
+   "url": "https://www.google.com/maps/search/?api=1&query=ZENSHI%20Handcrafted%20Sushi&query_place_id=ChIJyaq7JPR_j4ARAvyzNskvhOA",
+   "hours": {
+    "0": [
+     [
+      540,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      540,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      540,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      540,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      540,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      540,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      540,
+      1140
+     ]
+    ]
+   },
+   "reviews": [],
+   "trip": {
+    "drive": {
+     "minutes": 8,
+     "km": 1.9,
+     "summary": "S Van Ness Ave and 16th St"
+    },
+    "transit": {
+     "minutes": 16,
+     "km": 2.1,
+     "summary": "33 Potrero + 25th Street"
+    },
+    "walk": {
+     "minutes": 26,
+     "km": 1.8
+    }
+   }
+  },
+  {
+   "id": "ChIJ3XEasjl-j4ARWcW8iwtlkhw",
+   "name": "Heirloom Café",
+   "kind": "restaurant",
+   "category": "Californian restaurant",
+   "address": "2500 Folsom St, Mission District",
+   "lat": 37.7571554,
+   "lng": -122.4147485,
+   "rating": 4.6,
+   "reviewsCount": 441,
+   "price": "$50–100",
+   "url": "https://www.google.com/maps/search/?api=1&query=Heirloom%20Caf%C3%A9&query_place_id=ChIJ3XEasjl-j4ARWcW8iwtlkhw",
+   "hours": {
+    "0": [],
+    "1": [],
+    "2": [
+     [
+      1065,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      1065,
+      1290
+     ]
+    ],
+    "4": [
+     [
+      1065,
+      1290
+     ]
+    ],
+    "5": [],
+    "6": []
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "Wonderful relaxed and unbelievable delicious meal.  The wait staff was knowledgeable and attentive in the most perfect of ways.  The food was spot on.  We especially loved the soup and the duck, but really it was all great"
+    },
+    {
+     "stars": 4,
+     "text": "Had dinner at the bar last night. Great food and very nice service - only complaint was it was a touch slow towards the end of the night.<br><br>It’s very cozy with a nice atmosphere but holy hell it was hot. I honestly thought I was going to faint by the end of the meal, and the lukewarm water they serve wasn’t helping. The combination of the open kitchen and a packed house with all doors closed "
+    },
+    {
+     "stars": 5,
+     "text": "The meatloaf burger is 👌🏻"
+    },
+    {
+     "stars": 5,
+     "text": "Nice surprise for a weeknight!  The food is amazing, flavors go together so well!  Every bite was a culinary experience!   The muscle soup was a big surprise as I thought I wouldn’t like it, but it was delicious! Our server   Jesse is fun and attentive! All the staff was amazing!   Atmosphere very cozy and comfy!   Thank you!"
+    },
+    {
+     "stars": 1,
+     "text": "How I wish I could give it 5 stars as the waiter and everything was amazing but unfortunately the steak was very hard to eat and super chewy - raised it with a member of staff but didn’t feel like it was addressed.<br><br>Unfortunately I’d have to pass in the future - if you’re lucky and get a better day/time/meat I’m sure you’d have a blast, but that was disappointing as it was the main part of t"
+    },
+    {
+     "stars": 5,
+     "text": "Really good food that was very flavorful!<br>I wish they made their menu a bit better organized to separate the smaller dishes from the mains, but the food was really good.<br>A bit loud inside and can get hot with the whole restaurant, bar, and kitchen being in one big room.<br>I would recommend!"
+    },
+    {
+     "stars": 3,
+     "text": "The food was fine, but nothing special for this price point. The service was very slow though."
+    },
+    {
+     "stars": 5,
+     "text": "absolutely love the food here"
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 11,
+     "km": 0.8,
+     "summary": "Valencia St and 21st St"
+    },
+    "drive": {
+     "minutes": 4,
+     "km": 0.8
+    },
+    "transit": {
+     "minutes": 11,
+     "km": 0.8,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJ9a3hyi9-j4ARAHTytKc_DVY",
+   "name": "Noah's NY Bagels",
+   "kind": "restaurant",
+   "category": "Bagel shop",
+   "address": "2300 16th St Suite 250, Mission District",
+   "lat": 37.7659699,
+   "lng": -122.4079081,
+   "rating": 4,
+   "reviewsCount": 265,
+   "price": "$10–20",
+   "url": "https://www.google.com/maps/search/?api=1&query=Noah's%20NY%20Bagels&query_place_id=ChIJ9a3hyi9-j4ARAHTytKc_DVY",
+   "hours": {
+    "0": [
+     [
+      330,
+      840
+     ]
+    ],
+    "1": [
+     [
+      300,
+      840
+     ]
+    ],
+    "2": [
+     [
+      300,
+      840
+     ]
+    ],
+    "3": [
+     [
+      300,
+      840
+     ]
+    ],
+    "4": [
+     [
+      300,
+      840
+     ]
+    ],
+    "5": [
+     [
+      300,
+      840
+     ]
+    ],
+    "6": [
+     [
+      330,
+      840
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 1,
+     "text": "I wish I could give the service zero stars.<br><br>I selected the wrong pickup date in the app, which was totally my fault, so I called to see if I could move the order. It took almost an hour and a half to get anyone on the phone. I get that Saturdays are busy. I would’ve happily waited on hold or called back at a suggested quieter time.<br><br>When someone finally answered, he said they could mo"
+    },
+    {
+     "stars": 5,
+     "text": "QUALITY bagels. Staff is very friendly, and even remembers my usual order! Highly recommend adding this to your morning routine."
+    },
+    {
+     "stars": 5,
+     "text": "everyone that works here are super nice , very helpful. I haven’t been here in a while so I was looking at the menu  for while and they  were very patient and nice!(: everything taste fresh and good! I got a large orange juice , bagel  , chips and a coffee and it was less than $20 so prices here are very good ! Come check this place out or order online !"
+    },
+    {
+     "stars": 1,
+     "text": "They are the worst bagels I have ever bought, it can be clearly seen that they have been cooked for too long, they are hard burned and cold. I will simply NEVER RETURN TO THIS PLACE"
+    },
+    {
+     "stars": 5,
+     "text": "Staff and service is always kind and efficient, bagels never disappoint 😋"
+    },
+    {
+     "stars": 5,
+     "text": "The service was amazing and I love their bagels!!"
+    },
+    {
+     "stars": 1,
+     "text": "VIRGINIA CASHER ALWAYS WITH BAD ACTITUD... NO T EVEN SMILE BUT WITH THE COOWORKERS IS ALL NICE!"
+    },
+    {
+     "stars": 5,
+     "text": "estan muy buenos y el precio es muy bajo comparado a la calidad"
+    },
+    {
+     "stars": 1,
+     "text": "Me encanta la comida pero me parece horrible el trato de la manager señora Virginia es BASTANTE grosera lo que hace que personas como yo y muchas que conozco no queramos ir al lugar cabe destacar que el resto de las personas que atienden son amables excepto ella"
+    },
+    {
+     "stars": 5,
+     "text": "This Noah bagels location was a really good spot to grab a quick lunch after shopping around the plaza. Me and my girlfriend ordered a onion bagel + onion and chive smear, which was about 4-5 bucks (smear is about 1.75?), and I ordered the spinach and feta specialty bagel + onion and chive smear (6-7 bucks). The specialty bagel does cost about a dollar more than the regular bagels, seeming more li"
+    },
+    {
+     "stars": 5,
+     "text": "Virginia is the best"
+    },
+    {
+     "stars": 5,
+     "text": "Virginia is a true testament to great customer service.<br>She's definitely a perfect addition to the team and is one of the many reasons I patronize Noah's Bagels."
+    }
+   ],
+   "trip": {
+    "drive": {
+     "minutes": 8,
+     "km": 2,
+     "summary": "S Van Ness Ave and 16th St"
+    },
+    "transit": {
+     "minutes": 14,
+     "km": 2.1,
+     "summary": "33 Potrero + 25th Street"
+    },
+    "walk": {
+     "minutes": 26,
+     "km": 1.9
+    }
+   }
+  },
+  {
+   "id": "ChIJxZMBuHV_j4ARK1fO7KSqyOE",
+   "name": "Bottega",
+   "kind": "restaurant",
+   "category": "Italian restaurant",
+   "address": "1132 Valencia St, Mission District",
+   "lat": 37.7547152,
+   "lng": -122.4211945,
+   "rating": 4.3,
+   "reviewsCount": 1210,
+   "price": "$20–70",
+   "url": "https://www.google.com/maps/search/?api=1&query=Bottega&query_place_id=ChIJxZMBuHV_j4ARK1fO7KSqyOE",
+   "hours": {
+    "0": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1440
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1440
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "Amazing experience. This restaurant makes me feel like I am in Italy ! Luca was our server and he was absolutely fantastic and  just the right combination of attentive and laid back! 🤩 10/10 amazing menu options and relaxing atmosphere. Amazing for a family outing or a casual date"
+    },
+    {
+     "stars": 1,
+     "text": "I ordered chicken Alfredo pasta, it was disgusting I give it 0/10. That’s some of the worse Pasta I ever had. The pasta had no flavor at all it was really oily, extremely bland. The Cesar salad didn’t have no flavor either the dressing was tasteless, I didn’t go inside I ordered door dash."
+    },
+    {
+     "stars": 2,
+     "text": "Olive garden tier"
+    },
+    {
+     "stars": 5,
+     "text": "we had a great experience at this place! I really liked the service and loved the pasta dish."
+    },
+    {
+     "stars": 3,
+     "text": "Food is pretty authentic. People came to check in multiple times which was nice. Our glasses unfortunately weren’t clean. We noticed after drinking our water there was a lot of dirt floating in the table’s water with a hair in it. All the glasses are left outside so maybe that contributed to the floatys in our glasses. Nice place but seeing that in my cup after drinking made me gag."
+    },
+    {
+     "stars": 5,
+     "text": "My husband and I had dinner here on October 29 and Gennaro took excellent care of us. We always enjoy coming here. We both had the salmon fettuccine and it was excellent. Look forward to going back!"
+    },
+    {
+     "stars": 5,
+     "text": "A-M-A-Z-I-N-G!<br>Julia was the BEST!"
+    },
+    {
+     "stars": 5,
+     "text": "I recently visited San Fransico and had some of the best food and customer service in a while . We stopped at Bottega for some lunch and it did not disappoint . From the moment we walked in Luca was very warm and welcoming and it had a beautiful aesthetic . The drinks were amazing , food was fresh , hot , and authentic . I cleaned every plate that was brought to me . If you are ever in the Bay Are"
+    },
+    {
+     "stars": 5,
+     "text": "had such a lovely dinner here! the gnocchi is especially good, you’ve gotta try it. if you happen to be there when michele is there, you’re in for a treat. he’s such a delightful and attentive server 💫"
+    },
+    {
+     "stars": 1,
+     "text": "Food was good. Service is bad. There is a bald head guy that is rushing us to finish like crazy - felt uncomfortableand left.  First time I have ever left that at a restaurant. Second time I went again because the food was pretty good. Same bald guy served us and gave him another chance. Same thing again. Just after getting the food comes by like 4x times asking if we are done and the 5th time I s"
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 6,
+     "km": 0.4,
+     "summary": "Valencia St"
+    },
+    "drive": {
+     "minutes": 2,
+     "km": 0.6
+    },
+    "transit": {
+     "minutes": 10,
+     "km": 0.6,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJja4FTCd_j4ARm5A1qM5iEDo",
+   "name": "el Mil Amores",
+   "kind": "restaurant",
+   "category": "Restaurant",
+   "address": "2780 21st St, Mission District",
+   "lat": 37.757712,
+   "lng": -122.410431,
+   "rating": 4.7,
+   "reviewsCount": 599,
+   "price": "$20–30",
+   "url": "https://www.google.com/maps/search/?api=1&query=el%20Mil%20Amores&query_place_id=ChIJja4FTCd_j4ARm5A1qM5iEDo",
+   "hours": {
+    "0": [
+     [
+      480,
+      900
+     ]
+    ],
+    "1": [
+     [
+      480,
+      900
+     ]
+    ],
+    "2": [
+     [
+      480,
+      900
+     ]
+    ],
+    "3": [
+     [
+      480,
+      900
+     ]
+    ],
+    "4": [
+     [
+      480,
+      900
+     ]
+    ],
+    "5": [
+     [
+      480,
+      900
+     ]
+    ],
+    "6": [
+     [
+      480,
+      900
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 3,
+     "text": "La comida muy sabrosa pero el servicio  muy pobre!"
+    },
+    {
+     "stars": 5,
+     "text": "Incredible chilaquiles, can't believe I haven't been before. Love this place"
+    },
+    {
+     "stars": 5,
+     "text": "Exelente atencion .rica comida.  Me encanto"
+    },
+    {
+     "stars": 5,
+     "text": "Love the food , service and the colorful of this place."
+    },
+    {
+     "stars": 5,
+     "text": "Best Mexican brunch I’ve had in SF"
+    },
+    {
+     "stars": 5,
+     "text": "delicious delicious food. sweet service too! the cdmx plate is so tasty"
+    },
+    {
+     "stars": 5,
+     "text": "The food was amazing!!!"
+    },
+    {
+     "stars": 5,
+     "text": "We saw some photos of delicious looking food and decided to head over for breakfast, parking was a little difficult on the weekend but boy are we glad we stuck it out. The food was AMAZING. The french toast Concha was out of this world delicious. The staff working were friendly and always checking in. This is a good spot for a delicious breakfast, we want to come back for a lunch sometime soon."
+    },
+    {
+     "stars": 4,
+     "text": "Great food. Be prepared for long wait times over the weekends."
+    },
+    {
+     "stars": 5,
+     "text": "Very delicious breakfast, the 3 egg omelette which you can select 3 protein was out of this world. The abuelita pancake was DELICIOUS The service was exceptional, I highly recommend this place ."
+    },
+    {
+     "stars": 3,
+     "text": "The food was tasty but when it came to the beans that came with it...no beans just the water that its cooked in...since its black beans you can't tell until u put your fork in it...my friends order was not correct..... it wasn't a long wait but never got or drinks... until we ask for them the waiter never checked up on us...so we can ask her for the drinks...but other than that we are not coming b"
+    },
+    {
+     "stars": 5,
+     "text": "Wonderfully delicious food and welcoming people. This was the best meal of the trip! I'll definitely be coming back."
+    },
+    {
+     "stars": 5,
+     "text": "Fue nuestra primera vez ahí,  la comida fue excelente, porciones suficientes, todo muy rico, la atención de Nely excepcional, muy atenta.<br>La espera un poco larga, perl valió la pena."
+    }
+   ],
+   "trip": {
+    "drive": {
+     "minutes": 5,
+     "km": 1.2,
+     "summary": "20th St and 21st St"
+    },
+    "transit": {
+     "minutes": 21,
+     "km": 1.3
+    },
+    "walk": {
+     "minutes": 16,
+     "km": 1.3
+    }
+   }
+  },
+  {
+   "id": "ChIJb_Tn8dV_j4ARmDXZosfQVD4",
+   "name": "Bageletto",
+   "kind": "restaurant",
+   "category": "Bagel shop",
+   "address": "76 14th St, Mission District",
+   "lat": 37.7687214,
+   "lng": -122.4150506,
+   "rating": 4.4,
+   "reviewsCount": 181,
+   "price": "$10–20",
+   "url": "https://www.google.com/maps/search/?api=1&query=Bageletto&query_place_id=ChIJb_Tn8dV_j4ARmDXZosfQVD4",
+   "hours": {
+    "0": [
+     [
+      480,
+      900
+     ]
+    ],
+    "1": [
+     [
+      420,
+      840
+     ]
+    ],
+    "2": [
+     [
+      420,
+      840
+     ]
+    ],
+    "3": [
+     [
+      420,
+      840
+     ]
+    ],
+    "4": [
+     [
+      420,
+      840
+     ]
+    ],
+    "5": [
+     [
+      420,
+      840
+     ]
+    ],
+    "6": [
+     [
+      480,
+      900
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "you cannot buy a better gourmet bagel than what you can find here in the mission, right behind a local favorite rainbow grocery. My favorite currently, mediterranean on sesame :)"
+    },
+    {
+     "stars": 5,
+     "text": "Amazing begals ! And amazing coffee"
+    },
+    {
+     "stars": 5,
+     "text": "This is the perfect neighborhood coffee and bagel spot! Killer original bagels, generous portions, and the folks who work the counter are friendly and helpful. So happy to have them around the corner!"
+    },
+    {
+     "stars": 1,
+     "text": "I stopped in expecting a great experience but even that turned into a frustrating one. The pastry was stale and noticeably dry and the coffee tasted burnt. Our order also took much longer than expected for such a small purchase. The cafe itself looks nice, but the basic food and drink quality really needs improvement."
+    },
+    {
+     "stars": 3,
+     "text": "Just okay, bagels had almost an undercooked taste. Not much airiness and chewiness."
+    },
+    {
+     "stars": 3,
+     "text": "pretty good bagels, but $8-$9 for a bagel and cream cheese is really expensive."
+    },
+    {
+     "stars": 5,
+     "text": "This is the best bagel I’ve ever had!"
+    },
+    {
+     "stars": 4,
+     "text": "I got the Mediterranean bagel (open face) with scallion cream cheese & a pistachio matcha. All of the toppings, the cream cheese, & matcha were very good except for the bagel was just above average. 4.4/5 stars to be specific."
+    },
+    {
+     "stars": 5,
+     "text": "That’s a bagel ✅"
+    },
+    {
+     "stars": 5,
+     "text": "Kiki, the owner recommended I try the pastrami bagel sandwich easy five stars."
+    }
+   ],
+   "trip": {
+    "drive": {
+     "minutes": 7,
+     "km": 1.7,
+     "summary": "S Van Ness Ave"
+    },
+    "transit": {
+     "minutes": 17,
+     "km": 1.9,
+     "summary": "33 Potrero + 25th Street"
+    },
+    "walk": {
+     "minutes": 24,
+     "km": 1.6
+    }
+   }
+  },
+  {
+   "id": "ChIJrQDp9Et_j4ARVSIGtzvuY3Q",
+   "name": "Frisco Flavor",
+   "kind": "restaurant",
+   "category": "Restaurant",
+   "address": "3331 24th St, Mission District",
+   "lat": 37.7521082,
+   "lng": -122.4192223,
+   "rating": 4.8,
+   "reviewsCount": 59,
+   "price": "$10–20",
+   "url": "https://www.google.com/maps/search/?api=1&query=Frisco%20Flavor&query_place_id=ChIJrQDp9Et_j4ARVSIGtzvuY3Q",
+   "hours": {
+    "0": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1380
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 2,
+     "text": "Pupusas were pretty mid. Recommend getting them at La Santaneca instead."
+    },
+    {
+     "stars": 5,
+     "text": "Really delicious al pastor burrito!"
+    },
+    {
+     "stars": 5,
+     "text": "La mejor comida latina de la ciudad y un buen servicio recomendado"
+    },
+    {
+     "stars": 5,
+     "text": "Excelentes comidas y una muy Buena atencion recomendado Para todos."
+    },
+    {
+     "stars": 5,
+     "text": "Excelente servicio y excelente comida"
+    },
+    {
+     "stars": 5,
+     "text": "Excelente atención"
+    },
+    {
+     "stars": 5,
+     "text": "Un 10 de 10"
+    },
+    {
+     "stars": 5,
+     "text": "Ummmm delicius food vengan comí una 😋 deliciosa tlayuda y mi amiga un cielo mar y tierra  ambas comidas estuvieron riquisimas muy buen ambiente  tiene un patio muy bonito y ambiente muy agradable"
+    },
+    {
+     "stars": 5,
+     "text": "La comida es excelente y muy buena atención"
+    },
+    {
+     "stars": 5,
+     "text": "Me parece increíble lugar, excelente comida"
+    },
+    {
+     "stars": 5,
+     "text": "Es un buen lugar para comer un citio familiar"
+    },
+    {
+     "stars": 5,
+     "text": "Amazing Burrito. One of the best ones I’ve tried. Burrito Carne Al Pastor 👏🏽👊🏽"
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 12,
+     "km": 1,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 12,
+     "km": 1,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 7,
+     "km": 1,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJYymVeHF_j4ARfTiKQAwCK5Y",
+   "name": "Potrero Center",
+   "kind": "restaurant",
+   "category": "Shopping mall",
+   "address": "2300 16th St, Mission District",
+   "lat": 37.7669107,
+   "lng": -122.4093073,
+   "rating": 4.1,
+   "reviewsCount": 5300,
+   "url": "https://www.google.com/maps/search/?api=1&query=Potrero%20Center&query_place_id=ChIJYymVeHF_j4ARfTiKQAwCK5Y",
+   "hours": {
+    "0": [
+     [
+      360,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      360,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      360,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      360,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      360,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      360,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      360,
+      1380
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "I love this places"
+    },
+    {
+     "stars": 5,
+     "text": "Good"
+    },
+    {
+     "stars": 3,
+     "text": "It's a store . As long as you can get passed the zombies outside your all good !"
+    },
+    {
+     "stars": 5,
+     "text": "Great selection of food and shopping."
+    },
+    {
+     "stars": 3,
+     "text": "Too hard to catch a taxi cab from"
+    },
+    {
+     "stars": 3,
+     "text": "Lots of beggars."
+    },
+    {
+     "stars": 5,
+     "text": "Sympa"
+    }
+   ],
+   "trip": {
+    "drive": {
+     "minutes": 8,
+     "km": 2.3,
+     "summary": "20th St and Potrero Ave"
+    },
+    "transit": {
+     "minutes": 18,
+     "km": 2.4,
+     "summary": "33 Potrero + 25th Street"
+    },
+    "walk": {
+     "minutes": 31,
+     "km": 1.8
+    }
+   }
+  },
+  {
+   "id": "ChIJHeoUcz9-j4AR9BGHeYE4w3o",
+   "name": "Beretta Valencia",
+   "kind": "restaurant",
+   "category": "Italian restaurant",
+   "address": "1199 Valencia St, Mission District",
+   "lat": 37.7538556,
+   "lng": -122.4206327,
+   "rating": 4.5,
+   "reviewsCount": 2658,
+   "price": "$20–60",
+   "url": "https://www.google.com/maps/search/?api=1&query=Beretta%20Valencia&query_place_id=ChIJHeoUcz9-j4AR9BGHeYE4w3o",
+   "hours": {
+    "0": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      1020,
+      1410
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1410
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 2,
+     "text": "The pizzas were good. But the service and host were not. Rude host and cold like ice! Also, 4 percent additional for employees benefits?!! What the heck?!"
+    },
+    {
+     "stars": 5,
+     "text": "We had a memorable lunch at Beretta Valencia. From the house-made focaccia to the salad and pasta, everything stood out for its freshness and flavor, paired with an authentic atmosphere, a great glass of wine, and genuinely warm service. It easily holds its own among the best Italian restaurants in the Mission. We will definitely be back."
+    },
+    {
+     "stars": 4,
+     "text": "We liked it! Focaccia was nice"
+    },
+    {
+     "stars": 1,
+     "text": "The food is hit or miss (sometimes quite good, sometimes surprisingly bad), the mixed drink for not taste much like alcohol, and the tables are squished together"
+    },
+    {
+     "stars": 5,
+     "text": "went for an impromptu sunday brunch with a big party and they were absolutely lovely. food so good! place so cute!"
+    },
+    {
+     "stars": 5,
+     "text": "Great food, drink and awesome staffing!"
+    },
+    {
+     "stars": 1,
+     "text": "RATS. We saw a rat running past our table and into the kitchen...when we brought it up to the server -- while they were responsive, professional, apologetic, and kind -- they did not seem surprised. 🐀"
+    },
+    {
+     "stars": 5,
+     "text": "Started to come back to this place and enjoying it more.  Stephanie is often our server and makes the experience better. She’s friendly, attentive and very on top of things."
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 8,
+     "km": 0.5,
+     "summary": "Valencia St"
+    },
+    "drive": {
+     "minutes": 3,
+     "km": 0.7
+    },
+    "transit": {
+     "minutes": 11,
+     "km": 0.7,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJfxtOteR_j4ARiOJJeJe53_0",
+   "name": "Luisa's Restaurant Wine Bar Since 1959",
+   "kind": "restaurant",
+   "category": "Italian restaurant",
+   "address": "1001 Guerrero St, Dolores Heights",
+   "lat": 37.7550866,
+   "lng": -122.4230378,
+   "rating": 4.7,
+   "reviewsCount": 248,
+   "price": "$20–30",
+   "url": "https://www.google.com/maps/search/?api=1&query=Luisa's%20Restaurant%20Wine%20Bar%20Since%201959&query_place_id=ChIJfxtOteR_j4ARiOJJeJe53_0",
+   "hours": {
+    "0": [
+     [
+      1020,
+      1260
+     ]
+    ],
+    "1": [],
+    "2": [],
+    "3": [
+     [
+      1020,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      1020,
+      1290
+     ]
+    ],
+    "6": [
+     [
+      1020,
+      1290
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 4,
+     "text": "Food was good."
+    },
+    {
+     "stars": 5,
+     "text": "Had a very tasty dinner and a wonderful experience with the incredibly friendly and social wait staff. We felt very attended to and engaged with on an individual level.<br><br>Would recommend the lasagna, the gnocchi, and the homemade tiramisu."
+    },
+    {
+     "stars": 3,
+     "text": "Overrated Food, Hidden Fee<br><br>I don’t understand the high reviews here. The food was simply not that good.<br><br>We originally ordered the “spinach” from the appetizer section after asking what it was, only to learn it was actually a spinach salad with onions, candied walnuts, and Gorgonzola. The menu never mentions it’s a salad or describes the dressing. We assumed it would be a savory vinai"
+    },
+    {
+     "stars": 5,
+     "text": "Really lovely staff, and the best Italian I’ve had in the city. Simple and done right"
+    },
+    {
+     "stars": 5,
+     "text": "Food was great and portions were enough for 2 meals.  We had the fish, lobster ravioli and fettucini alfredo and ate there multiple times on our vacation.  Most of  the meals are in the $20 to $25 range. Thanks again."
+    },
+    {
+     "stars": 5,
+     "text": "TikTok has done it again! While killing time in the Chicago airport (worst airport ever lol) I came across a TikTok about Nonna Luisa and her gem of a restaurant in North Beach. Her story pulled at my heart strings and the food definitely caught my eye, so I couldn’t wait to try it when I returned home to SF.<br><br>This evening, my boyfriend and I were looking for a restaurant to visit for an imp"
+    },
+    {
+     "stars": 5,
+     "text": "If you're lucky, you'll get to meet Louisa, but, otherwise,  her crew is amazing. Best carbanara since Rome in 1985. This is a no brainer. Authentic, quiet, and delicious. Five stars."
+    },
+    {
+     "stars": 1,
+     "text": "The service was absolutely terrible. Food was average. With all the positive reviews. I expected a lot better. I was hoping to try the dessert but after waiting 10 to 15 minutes just to get the menu to look at the dessert, we decided to forgo it. Would not go back and definitely would not recommend to anyone else."
+    },
+    {
+     "stars": 5,
+     "text": "This place is amazing, I had a really good time with my friend last night!<br><br>We ordered bruschetta, carbonara, another pasta with penne and spicy sauce (I forgot its name), and desserts (frozen lemon sorbet, and tiramisu). Everything was so tasty, and we finished all of them!<br><br>The price was surprisingly reasonable and the service was great. I loved the chill and friendly vibe as well.<b"
+    },
+    {
+     "stars": 5,
+     "text": "Luisa's is real-deal, authentic Italian food in San Francisco! The menu at this cozy local dive is filled with homemade Italian recipes plus amazing deserts. It's a simple atmosphere and you should look around on the walls. The place is filled with vintage photos of the owner, Luisa. She is often there chatting with guests and sharing memories of the historic restaurant's history that goes back to"
+    },
+    {
+     "stars": 5,
+     "text": "Good memories!"
+    },
+    {
+     "stars": 5,
+     "text": "Cute neighborhood spot. Gnocchi did not disappoint; so pillowy."
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 8,
+     "km": 0.5,
+     "summary": "20th St and Guerrero St"
+    },
+    "drive": {
+     "minutes": 3,
+     "km": 0.5
+    },
+    "transit": {
+     "minutes": 10,
+     "km": 0.5,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJhzHzCAB_j4ARBrSM13ar3oY",
+   "name": "SF Grill",
+   "kind": "restaurant",
+   "category": "Mediterranean restaurant",
+   "address": "799 Valencia St, Mission District",
+   "lat": 37.7602153,
+   "lng": -122.4213161,
+   "rating": 4.8,
+   "reviewsCount": 219,
+   "price": "$10–20",
+   "url": "https://www.google.com/maps/search/?api=1&query=SF%20Grill&query_place_id=ChIJhzHzCAB_j4ARBrSM13ar3oY",
+   "hours": {
+    "0": [
+     [
+      600,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1320
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "The food and service here is awesome. I love walking down Valencia and this is one of my go to spots."
+    },
+    {
+     "stars": 5,
+     "text": "The tastiest shawarma I tried in the city and caring welcoming staff!"
+    },
+    {
+     "stars": 5,
+     "text": "Best falafel I’ve ever had. Incredible food, service, and atmosphere."
+    },
+    {
+     "stars": 5,
+     "text": "Exceptionally good friendly service! Great local food spot"
+    },
+    {
+     "stars": 5,
+     "text": "Very nice and welcoming place, clean, great service and fresh ingredients! I loved my falafel plate! Plenty of variety to please everyone. I will definitely come back!"
+    },
+    {
+     "stars": 5,
+     "text": "Owner and staff are fantastically kind. Best schwarma I've found in the country. House made sauces are delicious and meat and falafel flavourful and perfectly cooked. Everything is very fresh and the portions are generous."
+    },
+    {
+     "stars": 5,
+     "text": "Amazing food, amazing taste, wonderful internal art and very friendly. Highly recommended!!!"
+    },
+    {
+     "stars": 5,
+     "text": "Thank you."
+    },
+    {
+     "stars": 5,
+     "text": "The only place in SF that knows how to make a proper Shawarma"
+    },
+    {
+     "stars": 5,
+     "text": "Hands down the best Mediterranean food I have ever had! Every single detail at SF Grill is top-notch—from the incredible seasoning and expert cooking to the warm, attentive service. You can truly taste the quality and care put into every dish. The flavors are bold, authentic, and cooked to perfection, and the staff made us feel completely welcome from the moment we walked in. If you are looking fo"
+    },
+    {
+     "stars": 5,
+     "text": "very good food"
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 3,
+     "km": 0.2,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 9,
+     "km": 0.2,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 6,
+     "km": 0.2,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJnbFn3z5-j4ARoqlFeSBuvFA",
+   "name": "Loló",
+   "kind": "restaurant",
+   "category": "Mexican restaurant",
+   "address": "974 Valencia St, Dolores Heights",
+   "lat": 37.7573817,
+   "lng": -122.4213624,
+   "rating": 4.6,
+   "reviewsCount": 1958,
+   "price": "$20–70",
+   "url": "https://www.google.com/maps/search/?api=1&query=Lol%C3%B3&query_place_id=ChIJnbFn3z5-j4ARoqlFeSBuvFA",
+   "hours": {
+    "0": [],
+    "1": [
+     [
+      1050,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      1050,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      1050,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      1050,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      1050,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      1050,
+      1380
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "Fresh, flavorful nouveau food. Food was delicious and they cater to vegetarians. Table service was excellent."
+    },
+    {
+     "stars": 5,
+     "text": "Lolo is one of my favorite restaurants in SF. They have A LOT of vegetarian and seafood options that are absolutely amazing. This is NOT your typical Mexican restaurant. Oh, and did I mention they have Flan? Made in house. The only thing that's better is the Tres Leches ice cream. 5 stars all day long. Not easy to get a last minute reservation, but my understanding is that this is, in part, due to"
+    },
+    {
+     "stars": 5,
+     "text": "Great food, great atmosphere, love coming here!"
+    },
+    {
+     "stars": 5,
+     "text": "Fish tacos and birrias are amazing, and crisp cocktails with kind service"
+    },
+    {
+     "stars": 5,
+     "text": "Great atmosphere and music. Awesome decor and great service. The food was ok, no special taste but the rest makes up for it to be a really fun experience."
+    },
+    {
+     "stars": 5,
+     "text": "Delicious food, amazing service, beautiful space."
+    },
+    {
+     "stars": 5,
+     "text": "one of the better spots in mission for a long dinner"
+    },
+    {
+     "stars": 5,
+     "text": "Vegetarian Fried avocado taco was good"
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 2,
+     "km": 0.2,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 9,
+     "km": 0.2,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 5,
+     "km": 0.2,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJ272z2i9-j4AR3VlvNJCCDlE",
+   "name": "Jade Cafe",
+   "kind": "restaurant",
+   "category": "Chinese restaurant",
+   "address": "1688 Bryant St, Mission District",
+   "lat": 37.7658165,
+   "lng": -122.4108485,
+   "rating": 3.9,
+   "reviewsCount": 433,
+   "price": "$10–20",
+   "url": "https://www.google.com/maps/search/?api=1&query=Jade%20Cafe&query_place_id=ChIJ272z2i9-j4AR3VlvNJCCDlE",
+   "hours": {
+    "0": [
+     [
+      660,
+      900
+     ],
+     [
+      960,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      660,
+      900
+     ],
+     [
+      960,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      660,
+      900
+     ],
+     [
+      960,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      660,
+      900
+     ],
+     [
+      960,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      660,
+      900
+     ],
+     [
+      960,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      660,
+      900
+     ],
+     [
+      960,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      660,
+      900
+     ],
+     [
+      960,
+      1260
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 1,
+     "text": "Bad service  very rude"
+    },
+    {
+     "stars": 5,
+     "text": "New fave spot great selection<br>Food prepared wonderfully great taste great portions for the price"
+    },
+    {
+     "stars": 5,
+     "text": "The vibe is: PEAK CANTONESE DELIVERY. Not a Michelin or instagram whatever. The noodles are Smokey pan fried. The duck is not salty or overcooked. It’s a locals secret, def order"
+    },
+    {
+     "stars": 1,
+     "text": "Not real beef it's something else foraeal"
+    },
+    {
+     "stars": 1,
+     "text": "This will be the last time that I sit and eat here, the reason for that being that they are now forcing guests to tip with no option. The gratuity is now being added and charged, I have no issue with tipping but I do not like being automatically charged. I’m not sure if it’s listed on the menu, but I do believe that is illegal unless it’s a party of 6 people or more. It’s unfortunate because the f"
+    },
+    {
+     "stars": 5,
+     "text": "Before we headed to the Bruno Mars concert, we stopped for lunch and everything my bestie ordered was amazing, chicken wings, beef mushrooms, sweet and sour pork amazing."
+    },
+    {
+     "stars": 1,
+     "text": "Been here on numerous occasions and the 2 women employees are extremely rude. Not the older lady. I called to make an order and was hung up on. I called back and got a nasty attitude. The food is not all that I will tolerate it because this area is where I work. Not going back after today it’s not even that serious"
+    },
+    {
+     "stars": 5,
+     "text": "Really good walnut shrimp and sweet n sour pork"
+    },
+    {
+     "stars": 5,
+     "text": "Beef stew with original juice always a winner"
+    },
+    {
+     "stars": 1,
+     "text": "The lady that takes ordera after 6p is the worst. Ive had 2 interactions with the woman and her customer service absolute trash. She has a terrible attitude and is beyond rude with the tone she uses to speak to customers. The food is good enough for a rrturn visit however I recommend coming at an earlier time during the day when she is not around. She seems too incompetant to even work here. I sug"
+    },
+    {
+     "stars": 1,
+     "text": "Bad bad bad"
+    },
+    {
+     "stars": 5,
+     "text": "This place has the best chow fun beef, comes piping hot dine in, I always order the beef chow fun and salt and pepper chicken wings over rice when I come here with mother. Never once disappointed"
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 20,
+     "km": 1.6,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 14,
+     "km": 1.6,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 9,
+     "km": 1.6,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJUaWIjCR-j4ARR3YQRmBbujQ",
+   "name": "Poc-Chuc Restaurant",
+   "kind": "restaurant",
+   "category": "Mexican restaurant",
+   "address": "2886 16th St, Mission District",
+   "lat": 37.7653579,
+   "lng": -122.4171447,
+   "rating": 4.5,
+   "reviewsCount": 441,
+   "price": "$10–20",
+   "url": "https://www.google.com/maps/search/?api=1&query=Poc-Chuc%20Restaurant&query_place_id=ChIJUaWIjCR-j4ARR3YQRmBbujQ",
+   "hours": {
+    "0": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "3": [],
+    "4": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1320
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "Solid taco spot. We got the taco poc-chuc. Very flavorful and tortillas are fresh. Loved all the toppings and generous portions. Will be back to try more!"
+    },
+    {
+     "stars": 5,
+     "text": "yum"
+    },
+    {
+     "stars": 2,
+     "text": "You can skip this place. It’s dirty and not that great."
+    },
+    {
+     "stars": 5,
+     "text": "Giving Mayan food a try was such a great experience! The tacos i got were amazing! they were so flavorful and they generous with the steak. My cousin enjoyed her quesadillas too!<br>After our meal they gave us a delicious flan— the flavor was amazing!<br>Poc Chuc was amazing to try and I really wish i got pics<br>🌟🌟🌟🌟🌟"
+    },
+    {
+     "stars": 5,
+     "text": "Mole & tortillas are unbeatable"
+    },
+    {
+     "stars": 5,
+     "text": "Highly recommend the tacos and panuchos with poc-chuc! The homemade corn tortillas are outstanding, perfectly crispy."
+    },
+    {
+     "stars": 5,
+     "text": "Love this place! Their signature plate is to die for, and chicken chocolate mole is amazing!"
+    },
+    {
+     "stars": 5,
+     "text": "I’ve gone here a few times now and I cannot say just how flavorful the food is. Not a single part of the meals I’ve had here has been bad or mediocre. The tortillas are handmade and freshly steamed, the beans were incredible. Their portions for the price were incredibly justified and also the vibe of the restaurant in general is extremely chill and unpretentious."
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 14,
+     "km": 1.1,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 12,
+     "km": 1.1,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 8,
+     "km": 1.1,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJ0aX7ByZ-j4ARoiPmlGc-Ne0",
+   "name": "El Tonayense",
+   "kind": "restaurant",
+   "category": "Mexican restaurant",
+   "address": "1719 Harrison St, Mission District",
+   "lat": 37.7688192,
+   "lng": -122.4133702,
+   "rating": 3.9,
+   "reviewsCount": 236,
+   "price": "$10–20",
+   "url": "https://www.google.com/maps/search/?api=1&query=El%20Tonayense&query_place_id=ChIJ0aX7ByZ-j4ARoiPmlGc-Ne0",
+   "hours": {
+    "0": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1080
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "I think about you guys all the time and tell everyone I know about you guys. I live in Wisconsin now but I hope to see you guys on the 12th of next month in December"
+    },
+    {
+     "stars": 3,
+     "text": "I orderd a super burrito, flavor was mid, no sour cream or guacamole very disappointing. No salsa after I asked for some however I did get Jalapeños from the can. This truck lost its touch."
+    },
+    {
+     "stars": 1,
+     "text": "Ahi seva a comer nomas no ay de otra"
+    },
+    {
+     "stars": 5,
+     "text": "I love these guys, I worked across the street for years and ate there almost every day."
+    },
+    {
+     "stars": 5,
+     "text": "Great food and service"
+    },
+    {
+     "stars": 5,
+     "text": "Yummy Tacos!!"
+    },
+    {
+     "stars": 5,
+     "text": "Excellent service and lunchtime theater."
+    },
+    {
+     "stars": 1,
+     "text": "Gave me crazy diarrhea for a week"
+    },
+    {
+     "stars": 5,
+     "text": "Great food and awesome service, good place for cabeza tacos"
+    },
+    {
+     "stars": 5,
+     "text": "Amazing food, kind workers."
+    },
+    {
+     "stars": 5,
+     "text": "Very friendly service"
+    },
+    {
+     "stars": 2,
+     "text": "Lots of gristle and so oily"
+    },
+    {
+     "stars": 5,
+     "text": "My fav place to eat at for my lunch :)"
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 22,
+     "km": 1.7,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 14,
+     "km": 1.7,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 9,
+     "km": 1.7,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJM99txGl_j4ARx2oid8rGqvQ",
+   "name": "Burma Classic",
+   "kind": "restaurant",
+   "category": "Burmese restaurant",
+   "address": "1684 Bryant St, Mission District",
+   "lat": 37.7658589,
+   "lng": -122.4108338,
+   "rating": 3.8,
+   "reviewsCount": 65,
+   "price": "$20–30",
+   "url": "https://www.google.com/maps/search/?api=1&query=Burma%20Classic&query_place_id=ChIJM99txGl_j4ARx2oid8rGqvQ",
+   "hours": {
+    "0": [
+     [
+      660,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1320
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 1,
+     "text": "The food is great buy leaving one star because I ordered Uber Eats and my Oder was supposed to be ready 10:10 I got there 10:05 and they where closing didn’t make my food and when I asked them to cancel so I can get a refund and next time don’t accept the order if you are closing early to not waste costumers time and they told me they have to leave I asked how do I get a refund then and they said "
+    },
+    {
+     "stars": 2,
+     "text": "Updated: the past few times have been pretty awful. Sadly it looks like they’ve gone downhill after opening. Dishes clearly not made fresh and arrived ice cold but with hot rice.<br><br>Old review: I’m not sure I’d pay full price for this, but with the DoorDash deal they have going on, it’s definitely worth it. The food is great, only complaint would be it’s been a little too salty every time."
+    },
+    {
+     "stars": 1,
+     "text": "Disgusting all around. I saw a rat scurry across the floor!"
+    },
+    {
+     "stars": 1,
+     "text": "Mohin Gua soup was so bad yesterday (09/16/26) that it caused nausea and a severe headache from the amount of sodium in it. I woke up at 2am feeling like trowing up, and it’s now 10am and I’m still feeling sick. Now it makes why it makes sense why it was so watery. I wonder why it had so much sodium and what, besides water they added to mask the taste. This is unacceptable! They showed no concern "
+    },
+    {
+     "stars": 1,
+     "text": "I waited like more than 30 minutes but they never give me order  so please make sure that if you want to  wait 1/2hours for your order than order from here"
+    },
+    {
+     "stars": 5,
+     "text": "Owner was very nice, have tried their Shan noodles, garlic noodles, samosa, tea leaf salad, chicken wings, spicy noodles, paratha, semolina cake, and Burmese tea. Highly recommend the first 4 items since those are my favorite and go to when eating here. Everything else is still delicious and tastes like my family's recipes. Price is on the higher side but given the recent opening it's something I'"
+    },
+    {
+     "stars": 5,
+     "text": "I tried their prata with chicken and tea leaf salad. Everything was delicious."
+    },
+    {
+     "stars": 5,
+     "text": "I can't rave enough how great their catering offerings are on top of how amazing the food was. Absolutely will be a frequent spot for whenever I need a catering size meal. The portion and taste were amazing. The labels made it super easy so that people knew what they were having. Very well put together with little time needed for set-up once delievered or picked up."
+    },
+    {
+     "stars": 5,
+     "text": "This is my new favorite place!! Food is incredible and service is fast."
+    },
+    {
+     "stars": 5,
+     "text": "Quality authentic Burmese food with great taste, service, and presentation. They are not open for dine in at the moment but will be after a couple months. Highly recommend the traditional dish mohinga (top right) and nan gyi thoke (top left)"
+    },
+    {
+     "stars": 5,
+     "text": "I first found this place on doordash and they were having some good discounts. Food was excellent.<br><br>I then ordered catering for a party and it was amazing! Everyone loved it and asked for the restaurant name, also the portions were HUGE. We couldnt finish with 25 people."
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 20,
+     "km": 1.6,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 14,
+     "km": 1.6,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 9,
+     "km": 1.6,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJVVVVVSh-j4ARbPgFDYtdLn4",
+   "name": "1601 Bar & Kitchen",
+   "kind": "restaurant",
+   "category": "Sri Lankan restaurant",
+   "address": "1601 Howard St, SoMa",
+   "lat": 37.771534,
+   "lng": -122.4168023,
+   "rating": 4.6,
+   "reviewsCount": 211,
+   "price": "$100+",
+   "url": "https://www.google.com/maps/search/?api=1&query=1601%20Bar%20%26%20Kitchen&query_place_id=ChIJVVVVVSh-j4ARbPgFDYtdLn4",
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "Lovely place for a date night! Absolutely amazing food with fantastic service"
+    },
+    {
+     "stars": 4,
+     "text": "1601 Bar & Kitchen is a great place in San Francisco if you want Sri Lankan food presented in a more modern and refined way. The restaurant has a stylish, intimate atmosphere, making it a good choice for a date night or a nicer dinner.<br>The food has plenty of flavor from spices, coconut, curry leaves, and chili, but the dishes are still balanced and approachable. The hoppers are especially worth"
+    },
+    {
+     "stars": 5,
+     "text": "Absolutely extraordinary - just say yes! Set menu with at least a dozen things to taste. There are no menu decisions to make at all, just let them know each person's dietary needs when you make the reservation."
+    },
+    {
+     "stars": 5,
+     "text": "Amazing. Will be back soon. Every dish has such a depth to flavor. Love the variety and fusion of flavors"
+    },
+    {
+     "stars": 5,
+     "text": "Yulia, front of house was extremely warm and welcoming and did a fantastic job in describing each of our dishes. Service was fantastic!! The food…OMG, the food is just amazing and fabulous!!! Chef Brian is killing it!! Please come try this restaurant out. It’s a family owned restaurant and you can feel the warmth and hospitality of a family owned kitchen."
+    },
+    {
+     "stars": 5,
+     "text": "This place absolutely rules. Such a great dinner experience, great food, no notes."
+    },
+    {
+     "stars": 1,
+     "text": "Extremely disappointing and misleading experience.<br><br>I was visiting San Francisco and searching for a Sri Lankan restaurant nearby when Google showed 1601 Bar & Kitchen as an operating restaurant. Based on that information, I booked an Uber and traveled to the location.<br><br>When I arrived, I was shocked to find no restaurant operating there at all. The building appeared old and abandoned, "
+    },
+    {
+     "stars": 5,
+     "text": "We got the tasting menu. The food was great, definitely worth it. The service was also quite attentive. The chef came out a few times and answered our question about the ingredients and prepations. Altogether it was a lovely experience! The egg hopper was particularly tasty, but I found most of the food to be interesting"
+    },
+    {
+     "stars": 5,
+     "text": "Hoppers, sambol, curry - elegance and real food. <3 Worth it!"
+    },
+    {
+     "stars": 5,
+     "text": "Loved this place. Came here for a networking event and it was delicious and memorable. The staff was so friendly and attentive. Highly recommend to anyone planning an intimate party. Parking was also easy."
+    },
+    {
+     "stars": 5,
+     "text": "One of my favorite restaurants in the world. I go every time I'm in San Francisco. The food is amazing and the value for price is outstanding.<br><br>The menu changes often but always features egg hoppers, a wonderful dish, and usually features curries and seasonal specialties.<br><br>The service is delightful. And there's only a few tables in the restaurant so you get very personal attention.<br>"
+    },
+    {
+     "stars": 4,
+     "text": "I recently dined at 1601 Bar & Kitchen, and it delivered a distinctive culinary experience that highlights Sri Lankan cuisine through a modern fine-dining lens. Located in San Francisco’s SoMa district, the restaurant presents an elegant and contemporary dining space that immediately signals a more refined approach to the cuisine. The atmosphere is polished yet welcoming, creating a setting where "
+    },
+    {
+     "stars": 5,
+     "text": "Excellent food. Excellent service. Truly, a gem. Highly recommend for any special occasion."
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 24,
+     "km": 1.9,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 15,
+     "km": 1.9,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 10,
+     "km": 1.9,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJqZE4DTF-j4ARUYdqdEEgh8k",
+   "name": "The Morris",
+   "kind": "restaurant",
+   "category": "New American restaurant",
+   "address": "2501 Mariposa St, Mission District",
+   "lat": 37.7629795,
+   "lng": -122.4084796,
+   "rating": 4.7,
+   "reviewsCount": 693,
+   "price": "$100+",
+   "url": "https://www.google.com/maps/search/?api=1&query=The%20Morris&query_place_id=ChIJqZE4DTF-j4ARUYdqdEEgh8k",
+   "hours": {
+    "0": [],
+    "1": [
+     [
+      1020,
+      1290
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1290
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1290
+     ]
+    ],
+    "5": [
+     [
+      1020,
+      1290
+     ]
+    ],
+    "6": [
+     [
+      1020,
+      1290
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "Dinner was solid! Loved the Brussels sprouts and doughnuts."
+    },
+    {
+     "stars": 5,
+     "text": "Farm to table, gem in the city. Great protein selection from steak, duck, seafood, incredible roasted veggies, incredible dessert. Love their duck heart and skewers option. Great wine selection as well. Good spot for small group or dates."
+    },
+    {
+     "stars": 5,
+     "text": "Very accommodating staff and insanely delicious, fun, and interesting food. Great wine list. Outdoor seating is lovely, especially with those tableside heaters."
+    },
+    {
+     "stars": 5,
+     "text": "Overall delightful experience with attentive and friendly service. Interior is a bit trippy with projected art. Food is delicious - loved the duck and the charcuterie board.  Donuts were worth it too. Wine by the cm was interesting and overall decent. Would recommend!"
+    },
+    {
+     "stars": 5,
+     "text": "good short rib!"
+    },
+    {
+     "stars": 5,
+     "text": "have been dreaming about the meal, wine, & DONUTS we had"
+    },
+    {
+     "stars": 5,
+     "text": "Michelin star worthy! One of the best restaurants in US and a true delight. Amazing service, food and wine. Highly recommended are smoked duck, the ribeye and donughts for desert."
+    },
+    {
+     "stars": 4,
+     "text": "Overall A: exceptional Michelin-starred, flavorful, warm, attentive. Weekday supper of charcuterie platter: duck liver mousse, duck rillette, spicy headcheese, Pâté de campagne, rabbit terrine, jagerwurst, pepperoni, chorizo, salami, prosciutto, and whiskey cocktails. Good pricing, though stingy on the carb accompaniment."
+    },
+    {
+     "stars": 5,
+     "text": "Outstanding.  Very compact, yet thoughtful menu, paired with flawless execution. Every dish was a hit. Service was very attentive and seamless you almost don’t notice it. Big thank you to the team at The Morris, I would absolutely come back."
+    },
+    {
+     "stars": 5,
+     "text": "You climb into what looks like a giant camera perched next to the Cliff House and wait for your eyes to adjust. A volunteer spun the lens so Ocean Beach and Seal Rocks slid across the table in a live disc, slightly upside-down, while the real surf hammered the cliffs outside."
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 20,
+     "km": 1.6,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 14,
+     "km": 1.6,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 9,
+     "km": 1.6,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJgcIdeSZ-j4AR1BE-49mhR-E",
+   "name": "Rintaro",
+   "kind": "restaurant",
+   "category": "Izakaya restaurant",
+   "address": "82 14th St, Mission District",
+   "lat": 37.768875,
+   "lng": -122.4151361,
+   "rating": 4.5,
+   "reviewsCount": 1453,
+   "price": "$100+",
+   "url": "https://www.google.com/maps/search/?api=1&query=Rintaro&query_place_id=ChIJgcIdeSZ-j4AR1BE-49mhR-E",
+   "hours": {
+    "0": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      1020,
+      1320
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 4,
+     "text": "These guys really know how to make authentic, high-end style izakaya food.<br>In addition to that, the sashimi was also quite good.<br>The only reason it doesn't get 5 stars is the high prices.<br>It's to be expected in SF, which exists in its own inflationary bubble economy, but it still feels ridiculous when you come back from Tokyo, Kyoto or Osaka where this same quality izakaya food or sashimi"
+    },
+    {
+     "stars": 5,
+     "text": "Well executed Japanese Izakaya staples - not trying to reinvent the wheel, just a place that pays attention to the small details that make a great dinner"
+    },
+    {
+     "stars": 5,
+     "text": "Every dish was Exceptional! Service was great, can’t wait to be back."
+    },
+    {
+     "stars": 5,
+     "text": "Great vibes at this Izakaya hidden from the street. It’s easy to walk right by this place because the entrance is hidden away. But once you step across the threshold, you enter a charming courtyard that opens into a cozy interior.  I liked the homemade wooden rafters, paneling, and furniture as well as the wooden bar.<br><br>As for the food, don't come here seeking unusual flavor combinations to t"
+    },
+    {
+     "stars": 5,
+     "text": "Love this place."
+    },
+    {
+     "stars": 5,
+     "text": "Beautiful restaurant tucked away on a slight bust street, the courtyard is beautiful but the bar seats are where it's at 😁😁"
+    },
+    {
+     "stars": 5,
+     "text": "Loved the place and the food! I ordered the fall set menu and everything was delicious!<br>I was seated in the counter and it was great to see the chefs doing their magic with the food.<br>I also ordered a non-alcoholic beverage which was the spicy ginger cooler and it was just great.<br>If I'm back in SFO, I will definitely go back to this restaurant."
+    },
+    {
+     "stars": 5,
+     "text": "My absolute favourite restaurant in SF!!! Must get the tsukune and fried chicken wings without fail."
+    },
+    {
+     "stars": 5,
+     "text": "Service was amazing! (Thanks Brian). Thanks for accommodating a speedy tasting menu experience and just being accommodating! Food was delicious also!"
+    },
+    {
+     "stars": 5,
+     "text": "Great food. They've made some of the best chicken I've ever had. I would highly recommend this place since everything they make is very tasty."
+    },
+    {
+     "stars": 5,
+     "text": "Great place. Brings me back to Japan without the long flight. They only have one bathroom.<br><br>Food was excellent. The tonkatsu was a little fatty. Other wise, not a single bad dish. Everyone is attentive and lovely. And, the noise level is a delight."
+    },
+    {
+     "stars": 5,
+     "text": "Authentic izakaya! The food was great and staffs were very friendly."
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 21,
+     "km": 1.6,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 14,
+     "km": 1.6,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 9,
+     "km": 1.6,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJMygdeCZ-j4ARKDtpQiICwUo",
+   "name": "Pink Onion",
+   "kind": "restaurant",
+   "category": "Pizza restaurant",
+   "address": "64 14th St, Mission District",
+   "lat": 37.7686935,
+   "lng": -122.4148318,
+   "rating": 4.3,
+   "reviewsCount": 923,
+   "price": "$20–30",
+   "url": "https://www.google.com/maps/search/?api=1&query=Pink%20Onion&query_place_id=ChIJMygdeCZ-j4ARKDtpQiICwUo",
+   "hours": {
+    "0": [
+     [
+      960,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      960,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      960,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      960,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      960,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      960,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      960,
+      1320
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "Never wanted to gatekeep a place more. Genuinely have never left a restaurant feeling so satisfied and high on life. Food, price, and service is impeccable. First food, gothum pizza was absolutely genius. Ricotta and hot honey and sausages was just so freaking good. I always thought I didn’t like pasta, wrong, I was just eating the wrong pasta because their rigatoni vodka genuinely changed my brai"
+    },
+    {
+     "stars": 5,
+     "text": "Stumbled upon this fantastic spot and glad we did. Small, so make a reservation if you can. We lucked out and snagged 2 seats at the bar. The food is outstanding. Service is great. Good prices considering its SF.  Definitely our new go to when in the area."
+    },
+    {
+     "stars": 5,
+     "text": "I dont review things generally. I had a great time. Great food."
+    },
+    {
+     "stars": 1,
+     "text": "Long time no respond driver"
+    },
+    {
+     "stars": 1,
+     "text": "Zero customer service too frustrating wait"
+    },
+    {
+     "stars": 5,
+     "text": "It’s literally my girlfriend and I’s FAVORITE RESTAURANT in SF - we’ve gone at least 3 times this past year 🥰 I highly recommend going on Wednesdays for their special - and the Pesto Pasta is SO GOOD!!<br>1000000/10 love this place!!"
+    },
+    {
+     "stars": 5,
+     "text": "This place must be good because there are always half a dozen DoorDash vehicles double parked waiting for orders confusing the Waymos and making this entire block of 14th impassable"
+    },
+    {
+     "stars": 5,
+     "text": "I’m visiting SF, and I’m leaving good reviews for the places I’ve visited. I loved the food, and the customer service was good!!"
+    },
+    {
+     "stars": 4,
+     "text": "Food was delicious and our server was very friendly. A great spot to grab a bite before a concert at the Brick & Mortar. I hope they expand to a bigger location soon because they are very popular and have limited seating."
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 20,
+     "km": 1.6,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 14,
+     "km": 1.6,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 9,
+     "km": 1.6,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJrfLcIa1_j4AR7fD0GQKKEmU",
+   "name": "Taqueria San Miguel de Allende",
+   "kind": "restaurant",
+   "category": "Mexican restaurant",
+   "address": "1701 Folsom St, Mission District",
+   "lat": 37.7693566,
+   "lng": -122.41548,
+   "rating": 4.7,
+   "reviewsCount": 20,
+   "price": "$10–20",
+   "url": "https://www.google.com/maps/search/?api=1&query=Taqueria%20San%20Miguel%20de%20Allende&query_place_id=ChIJrfLcIa1_j4AR7fD0GQKKEmU",
+   "hours": {
+    "0": [],
+    "1": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1020
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1200
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "I stumbled upon this place by accident today, and I’m so glad I did. I haven’t had a quesadilla this good in a long time. Huge thanks to the chef!"
+    },
+    {
+     "stars": 5,
+     "text": "Excellent carne asada tacos and very warm hospitality. Amazing spot in the city"
+    },
+    {
+     "stars": 5,
+     "text": "⭐⭐⭐⭐⭐<br><br>By far, the **best tofu burrito in San Francisco!** As a vegan, it can be challenging to find options that are both delicious and filling while accommodating my dietary restrictions, but this place absolutely delivers!<br><br>My only wish is that they were available on a delivery service, because right now, I can only stop by when I have the time. I've even been known to go out of my "
+    },
+    {
+     "stars": 5,
+     "text": "Born and Raised in SF. This is one of the best Super Burritos I've had in awhile. While alot of the classic places we've grown up with have gone downhill a bit and significantly increased prices, San Miguel De Allende is a shining star on the come up. Street tacos are good and the Pepino(cucumber) Agua Fresca is excellent-<br>Well Done you guys, thank you for a great lunch with the family!"
+    },
+    {
+     "stars": 4,
+     "text": "3.6/4 stars. Although the portion was significant, the flavors were just alright. I got a vegetarian burrito with a spinach tortilla & refried beans."
+    },
+    {
+     "stars": 2,
+     "text": "I ordered a carne burrito with cheese and beans. The burrito was 85% rice. The few bites of meat were ok, I never did find the cheese or beans in there. Pretty disappointing."
+    },
+    {
+     "stars": 5,
+     "text": "Muy amable el personal que atiende y muy delicioso el sabor de los tacos de Pastor."
+    },
+    {
+     "stars": 5,
+     "text": "Super tasty and flavorful tacos, the Al Pastor is a standout with crispy edges and fresh pineapple on top!<br><br>Unassuming location but really tucked aside cute dining tables and shade to enjoy your authentically fresh cooked Mexican food. The service was so warm and they kindly brought out salsa and my tacos to my table.<br><br>Must stop especially if you’re shopping at Rainbow next door"
+    },
+    {
+     "stars": 5,
+     "text": "This place is new here and it’s great!!!! Clean, good service and the food is exactly what you came for. Simple menu that hits right! Come here on your Rainbow Grocery visit. Don’t shop hungry lol"
+    },
+    {
+     "stars": 5,
+     "text": "Excellent food truck! Avec à proximité des tables pour s'installer<br>Personnel très serviable. On a été très bien accueilli."
+    },
+    {
+     "stars": 5,
+     "text": "Taquitos, quesadillas,tortas ,de lo mas delicioso 😋 todoooooo!!!!"
+    },
+    {
+     "stars": 5,
+     "text": "Great burrito! The thing was massive and the flavor was outstanding. One of the best burritos ive had in San Francisco!"
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 21,
+     "km": 1.7,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 14,
+     "km": 1.7,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 9,
+     "km": 1.7,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJBS-Cxz5-j4AR4D8DhWkB1hE",
+   "name": "Lolinda",
+   "kind": "restaurant",
+   "category": "Steak house",
+   "address": "2518 Mission St, Mission District",
+   "lat": 37.7566658,
+   "lng": -122.419113,
+   "rating": 4.6,
+   "reviewsCount": 1826,
+   "price": "$50–100",
+   "url": "https://www.google.com/maps/search/?api=1&query=Lolinda&query_place_id=ChIJBS-Cxz5-j4AR4D8DhWkB1hE",
+   "hours": {
+    "0": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      1020,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      1020,
+      1380
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "Lolinda is fantastic, and a great place to bring work guests. I also want to highlight their service. After a recent visit, I needed help retrieving my receipt, and General Manager Daniel Said personally took care of it, with Maya Harris looped in. They responded quickly and made everything easy. Wonderful food, wonderful team. Highly recommend. Thank you, Daniel and Maya."
+    },
+    {
+     "stars": 4,
+     "text": "Came here once with two co-workers on 11/20/2026.<br><br>We thought the food was alright and for what we got I think overpriced. For example, the chicken skewers had 4 tiny pieces of chicken and the rest was corn with onions for $24? And the chicken milanesa napolitana was a breaded fried piece of half a chicken breast for $36 that tastes like just the one I make at home for $5.<br><br>Not sure ho"
+    },
+    {
+     "stars": 5,
+     "text": "Love wood fired steak, their drinks are elevated, and the atmosphere is lovely, but not inexpensive."
+    },
+    {
+     "stars": 3,
+     "text": "Lovely, authentic Argentinian food with real flavour, and everything we ordered was very good. Service is where it fell short. A side we'd ordered was forgotten, and once we flagged it, the promised five minutes stretched to the end of our meal, so we ended up cancelling it. It was also a shame we couldn't call ahead when we were running late, as they don't take phone calls. Small things, but they"
+    },
+    {
+     "stars": 5,
+     "text": "Food is really good, great cocktails and a really solid value for nice steaks. Recommend the sharing platters for a bigger group."
+    },
+    {
+     "stars": 3,
+     "text": "Food was good. Place was nice. Made a reservation. Customer service was ok. We had to ask other servers a couple of times to order items."
+    },
+    {
+     "stars": 5,
+     "text": "Lolindas is the best.  I never hesitate to go here.  Everything about Lolindas is fantastic."
+    },
+    {
+     "stars": 5,
+     "text": "Went for a dinner with a friend last night , Food was exquisite and atmosphere was fun and vibrant  .  We had the steak which was perfectly cooked and extremely tender and flavorful . The service was also top notch"
+    },
+    {
+     "stars": 1,
+     "text": "I brought my girlfriend here for her birthday dinner on Wednesday night. We sat around waiting for over 20 minutes before anyone came to our table (I had to flag down a server). We ordered the Spanish octopus for an appetizer, unfortunately it was not very good. We were looking forward to our main dishes (steaks ordered medium rare), when they finally came out we had been at the table for 1 hour 2"
+    },
+    {
+     "stars": 3,
+     "text": "Service was fast, food was meh, pork appetizer and drinks were probably the best. The gnocchi was an absolute no."
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 5,
+     "km": 0.4,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 9,
+     "km": 0.4,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 6,
+     "km": 0.4,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJdXdAtY1_j4AR2b4eJywMw8w",
+   "name": "Baklavastory.",
+   "kind": "restaurant",
+   "category": "Bakery",
+   "address": "1830 Harrison St Ste B, Mission District",
+   "lat": 37.7679709,
+   "lng": -122.4137207,
+   "rating": 4.9,
+   "reviewsCount": 851,
+   "price": "$10–30",
+   "url": "https://www.google.com/maps/search/?api=1&query=Baklavastory.&query_place_id=ChIJdXdAtY1_j4AR2b4eJywMw8w",
+   "hours": {
+    "0": [],
+    "1": [
+     [
+      570,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      570,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      570,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      570,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      570,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      570,
+      1080
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "Pls can you also add Simits to your menu. I would come few times a week to get fresh Simit"
+    },
+    {
+     "stars": 5,
+     "text": "Efsane baklava yok böyle baklava"
+    },
+    {
+     "stars": 5,
+     "text": "What a gem! Love the Baklava. The owner and Baker is so passionate about bringing his joy and talents to the SF community and beyond through this amazingly delicious treat. 💛 Love celebrating these kinds of businesses!"
+    },
+    {
+     "stars": 5,
+     "text": "I do not hand out baklava compliments lightly. This one passed the Turkish inspection. One of the best baklavas I have ever had!"
+    },
+    {
+     "stars": 5,
+     "text": "This place is so good the Baklava masters of Türkiye would be impressed."
+    },
+    {
+     "stars": 5,
+     "text": "Best baklava I’ve ever had."
+    },
+    {
+     "stars": 5,
+     "text": "Got there 20 min before closing and they were already sold out which makes total sense for thanksgiving week. Was offered to try a sample and it was SOOO GOOD, made my day! Definitely coming back."
+    },
+    {
+     "stars": 5,
+     "text": "The best baklava I’ve had!"
+    },
+    {
+     "stars": 5,
+     "text": "Tasty and fresh! Recommend the pistachio most."
+    },
+    {
+     "stars": 5,
+     "text": "Tek kelimeyle İNANILMAZ bir baklavaydı… SF’deyseniz mutlaka denemeniz gerek!<br>Antep baklavasına bu kadar yaklaşan bir baklavayı bırakın Amerika’da, Türkiye’de bile Gaziantep dışında yememiştim… Bir şekilde baklavayı daha da hafif yapmayı başarmışlar. Umarım bizim yaşadığımız yere de şube açarlar diyeceğim, ama Tolgay bey ile görüşmemizden sonra anladım ki bu konuda gerçekten mükemmelden taviz ve"
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 20,
+     "km": 1.6,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 14,
+     "km": 1.6,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 9,
+     "km": 1.6,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJ9a3hyi9-j4AR5qdUwgMGzq8",
+   "name": "TOGO'S Sandwiches",
+   "kind": "restaurant",
+   "category": "Sandwich shop",
+   "address": "2300 16th St #275, Mission District",
+   "lat": 37.76645,
+   "lng": -122.40815,
+   "rating": 3.9,
+   "reviewsCount": 206,
+   "price": "$10–20",
+   "url": "https://www.google.com/maps/search/?api=1&query=TOGO'S%20Sandwiches&query_place_id=ChIJ9a3hyi9-j4AR5qdUwgMGzq8",
+   "hours": {
+    "0": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      570,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      570,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      570,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      570,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      570,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1200
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "Haven't had a meal at a restaurant where i can say everything was great in a long time but here you can eat good food and the service is great"
+    },
+    {
+     "stars": 5,
+     "text": "I grew up on Togos and great to see the last standing in in SF continue to thrive . Great owners , workers and they take pride in a delicious product."
+    },
+    {
+     "stars": 3,
+     "text": "Turkey was kind of old, don't you think so?"
+    },
+    {
+     "stars": 5,
+     "text": "I REALLY LOVE THE GREAT CUSTOMER SERVICE THANK YOU SO MUCH TO EVERYONE THAT WORKS HERE ❤️"
+    },
+    {
+     "stars": 5,
+     "text": "Overall staff is professional friendly , good customer service, good food!"
+    },
+    {
+     "stars": 3,
+     "text": "The food is ok. The service at the time was subpar because the dude was impatient with me. Nothing escalated but calm down dude. I'm literally the only customer in here at the time."
+    },
+    {
+     "stars": 5,
+     "text": "I appreciate how our helper double checked if they were really out of Dr pepper. Everyone was nice and food came out nice hot and fresh."
+    },
+    {
+     "stars": 5,
+     "text": "Fantastic as always! Service is great, cold #7 for me always perfect!"
+    },
+    {
+     "stars": 5,
+     "text": "Espectacular siempre que vamos !!!"
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 24,
+     "km": 1.9,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 15,
+     "km": 1.9,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 10,
+     "km": 1.9,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJg6wS6yl_j4ARuUvEc_wvFpA",
+   "name": "Kebab Patrol",
+   "kind": "restaurant",
+   "category": "Doner kebab restaurant",
+   "address": "1750 Harrison St, Mission District",
+   "lat": 37.7687655,
+   "lng": -122.4139544,
+   "rating": 5,
+   "reviewsCount": 19,
+   "price": "$10–20",
+   "url": "https://www.google.com/maps/search/?api=1&query=Kebab%20Patrol&query_place_id=ChIJg6wS6yl_j4ARuUvEc_wvFpA",
+   "hours": {
+    "0": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "1": [],
+    "2": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1320
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "Food and portions were excellent. Gosleme definitely worth trying if you never have!"
+    },
+    {
+     "stars": 5,
+     "text": "Very welcoming person and delicious food."
+    },
+    {
+     "stars": 5,
+     "text": "Probably the best kebab I've ever had. Massive portions and reasonable prices.<br>The kebab mix plate feeds 2 easily."
+    },
+    {
+     "stars": 5,
+     "text": "Everything here is amazing and fresh. If it takes a couple of minutes, it's because they are cutting up tomatoes by hand, making fresh kofte patties, etc.<br><br>The portions are humongous and everything is delicious. Everything pictured was $34 total. They gave me an entire free box of grilled jalapenos and multiple sauces.<br><br>15/10. Y'all need to get Kebab Patrol ASAP. They are super friendl"
+    },
+    {
+     "stars": 5,
+     "text": "⭐⭐⭐⭐⭐<br><br>Absolutely amazing food! Kebab Patrol is a hidden gem! The kebabs are incredibly delicious, juicy, and full of authentic Turkish flavor. Everything is fresh, perfectly seasoned, and cooked to perfection. The Adana kebab is outstanding, and the freshly made bread takes everything to another level!<br><br>The portions are generous, the prices are reasonable, and the service is friendly "
+    },
+    {
+     "stars": 5,
+     "text": "The best kebab in San Francisco. This man rolls the dough and makes each wrap fresh to order! And he's so sweet!"
+    },
+    {
+     "stars": 5,
+     "text": "Amazing food - bloke bakes the bread right as you eat it, fresh delicious and cheap, kebabs are massive for $13"
+    },
+    {
+     "stars": 5,
+     "text": "⭐⭐⭐⭐⭐ Like taking a trip to Turkey!<br><br>I can't say enough good things about this Turkish food truck. Everything is fresh and clean, the service is excellent, and the team makes you feel welcome from the moment you order.<br><br>The bread is made from scratch with real dough, and you can taste the difference in every bite. The meat is fresh and perfectly seasoned. The Adana Kebab sandwich is th"
+    },
+    {
+     "stars": 5,
+     "text": "Fresh , nice taste good quality and something you can’t find in the town"
+    },
+    {
+     "stars": 5,
+     "text": "This place actually rules. Best kebab I’ve had in the Bay Area, super fresh ingredients, cooked to order. Deserves way more business!"
+    },
+    {
+     "stars": 5,
+     "text": "Finally something different in this area. Amazing food and everything made fresh. Impossible to be disappointed by the food here. I come here at least once a week since they opened"
+    },
+    {
+     "stars": 5,
+     "text": "Kebab patrol is amazing! They were super nice, large portions, and great food. Putting this place on my weekly rotation."
+    },
+    {
+     "stars": 5,
+     "text": "They make the bread and Ayran fresh on the truck.. need I say more?"
+    },
+    {
+     "stars": 5,
+     "text": "The best food I ever eat in sf , it’s crazy delicious and employees so kind , I’m definitely recommending ☝️"
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 21,
+     "km": 1.7,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 14,
+     "km": 1.7,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 9,
+     "km": 1.7,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJRRbkIx5-j4ARLyQH0X-xdbY",
+   "name": "Safeway",
+   "kind": "grocery",
+   "category": "Grocery store",
+   "address": "2020 Market St, Duboce Triangle",
+   "lat": 37.7691755,
+   "lng": -122.4278748,
+   "rating": 3.8,
+   "reviewsCount": 4642,
+   "url": "https://www.google.com/maps/search/?api=1&query=Safeway&query_place_id=ChIJRRbkIx5-j4ARLyQH0X-xdbY",
+   "hours": {
+    "0": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      360,
+      1260
+     ]
+    ]
+   },
+   "reviews": [],
+   "trip": {
+    "walk": {
+     "minutes": 21,
+     "km": 1.7,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 14,
+     "km": 1.7,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 9,
+     "km": 1.7,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJMdstMx5-j4ARTiRtCtd6LFg",
+   "name": "Whole Foods Market",
+   "kind": "grocery",
+   "category": "Grocery store",
+   "address": "2001 Market St, Mission Dolores",
+   "lat": 37.7686571,
+   "lng": -122.4270566,
+   "rating": 4.2,
+   "reviewsCount": 1765,
+   "url": "https://www.google.com/maps/search/?api=1&query=Whole%20Foods%20Market&query_place_id=ChIJMdstMx5-j4ARTiRtCtd6LFg",
+   "hours": {
+    "0": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1320
+     ]
+    ]
+   },
+   "reviews": [],
+   "trip": {
+    "walk": {
+     "minutes": 20,
+     "km": 1.6,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 14,
+     "km": 1.6,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 9,
+     "km": 1.6,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJ693cru9_j4AR6bcNHlD8SoY",
+   "name": "SF DAILY MARKET",
+   "kind": "grocery",
+   "category": "Grocery store",
+   "address": "1932 Mission St, Mission District",
+   "lat": 37.7662016,
+   "lng": -122.4200015,
+   "rating": 5,
+   "reviewsCount": 10,
+   "url": "https://www.google.com/maps/search/?api=1&query=SF%20DAILY%20MARKET&query_place_id=ChIJ693cru9_j4AR6bcNHlD8SoY",
+   "hours": {
+    "0": [
+     [
+      540,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      540,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      540,
+      1440
+     ]
+    ],
+    "3": [
+     [
+      540,
+      1440
+     ]
+    ],
+    "4": [
+     [
+      540,
+      1440
+     ]
+    ],
+    "5": [
+     [
+      540,
+      1440
+     ]
+    ],
+    "6": [
+     [
+      540,
+      1440
+     ]
+    ]
+   },
+   "reviews": [],
+   "trip": {
+    "walk": {
+     "minutes": 14,
+     "km": 1.1,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 12,
+     "km": 1.1,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 8,
+     "km": 1.1,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJ569jRiJ-j4ARPBU68-MfNa8",
+   "name": "Foodhall",
+   "kind": "grocery",
+   "category": "Gourmet grocery store",
+   "address": "3100 16th St, Mission Dolores",
+   "lat": 37.765067,
+   "lng": -122.422114,
+   "rating": 4.4,
+   "reviewsCount": 157,
+   "url": "https://www.google.com/maps/search/?api=1&query=Foodhall&query_place_id=ChIJ569jRiJ-j4ARPBU68-MfNa8",
+   "hours": {
+    "0": [
+     [
+      540,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      540,
+      1260
+     ]
+    ]
+   },
+   "reviews": [],
+   "trip": {
+    "walk": {
+     "minutes": 12,
+     "km": 0.9,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 11,
+     "km": 0.9,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 7,
+     "km": 0.9,
+     "estimate": true
+    }
+   }
+  },
+  {
+   "id": "ChIJxa09cx5-j4ARJM5LLir0eck",
+   "name": "George's Market",
+   "kind": "grocery",
+   "category": "Grocery store",
+   "address": "702 14th St, Duboce Triangle",
+   "lat": 37.7678319,
+   "lng": -122.4292593,
+   "rating": 4.7,
+   "reviewsCount": 30,
+   "url": "https://www.google.com/maps/search/?api=1&query=George's%20Market&query_place_id=ChIJxa09cx5-j4ARJM5LLir0eck",
+   "hours": {
+    "0": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1440
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1560
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1560
+     ]
+    ]
+   },
+   "reviews": [],
+   "trip": {
+    "walk": {
+     "minutes": 20,
+     "km": 1.6,
+     "estimate": true
+    },
+    "transit": {
+     "minutes": 14,
+     "km": 1.6,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 9,
+     "km": 1.6,
+     "estimate": true
+    }
+   }
+  }
+ ],
+ "groceries": [
+  {
+   "item": "rice",
+   "name": "Signature SELECT Enriched Long Grain Rice",
+   "size": "32 oz",
+   "price": 2.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "rice",
+   "name": "Signature SELECT Enriched Long Grain Rice",
+   "size": "5 lb",
+   "price": 6.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "rice",
+   "name": "Golden Star Thai Hom Mali Jasmine Rice, 5 lbs",
+   "size": "5 lb",
+   "price": 9.99,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "ramen noodles",
+   "name": "Maruchan Ramen Noodle Soup, Chicken, 3 oz.",
+   "size": "3 oz",
+   "price": 0.69,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "ramen noodles",
+   "name": "Maruchan Ramen Noodle Soup, Beef",
+   "size": "3 oz",
+   "price": 0.69,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "ramen noodles",
+   "name": "Momofuku Soy & Scallion Noodles, Restaurant Quality Instant Ramen",
+   "size": "14.2 oz",
+   "price": 11.99,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "spaghetti",
+   "name": "Barilla Spaghetti - Non-GMO Pasta Made with Durum Wheat Semolina & Kosher Certified",
+   "size": "16 oz",
+   "price": 2.88,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "spaghetti",
+   "name": "Signature SELECT Spaghetti",
+   "size": "454 g",
+   "price": 1.93,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "spaghetti",
+   "name": "Barilla Thin Spaghetti - Non-GMO Pasta Made with Durum Wheat Semolina & Kosher",
+   "size": "16 oz",
+   "price": 2.88,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "eggs",
+   "name": "Lucerne Eggs, Cage Free, Large",
+   "size": "18 ct",
+   "price": 2.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "eggs",
+   "name": "Lucerne Eggs, Cage Free, Large",
+   "size": "12 ct",
+   "price": 1.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "eggs",
+   "name": "Lucerne Family Size Large Cage Free Eggs",
+   "size": "60 ct",
+   "price": 11.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "chicken thighs",
+   "name": "Boneless Skinless Chicken Thighs",
+   "size": "1 each",
+   "price": 8.97,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "chicken thighs",
+   "name": "Signature Farms Chicken Thighs",
+   "size": "per lb",
+   "price": 8.37,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "chicken thighs",
+   "name": "Open Nature AC Boneless Skinless Chicken Thighs",
+   "size": "per lb",
+   "price": 9.19,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "tofu",
+   "name": "O Organics Tofu, Extra Firm",
+   "size": "14 oz",
+   "price": 3.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "tofu",
+   "name": "Azumaya Tofu, Extra Firm",
+   "size": "16 oz",
+   "price": 3.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "tofu",
+   "name": "Azumaya Tofu, Firm",
+   "size": "16 oz",
+   "price": 3.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "ground beef",
+   "name": "90/10 Lean Ground Sirlon",
+   "size": "per lb",
+   "price": 14.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "ground beef",
+   "name": "Open Nature 93%/7% 100% Grass Fed Angus Ground Beef",
+   "size": "16 oz",
+   "price": 15.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "ground beef",
+   "name": "Niman Ranch Premium Grass-Fed 80/20 Ground Beef",
+   "size": "16 oz",
+   "price": 16.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "onion",
+   "name": "Yellow Onion",
+   "size": "each",
+   "price": 1.49,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "onion",
+   "name": "Farmer's Promise Yellow Onion",
+   "size": "3 lb",
+   "price": 4.69,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "onion",
+   "name": "Yellow Sweet Onions",
+   "size": "per lb",
+   "price": 2.24,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "garlic",
+   "name": "Garlic",
+   "size": "1 each",
+   "price": 0.58,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "garlic",
+   "name": "O Organics Garlic Bulbs",
+   "size": "3 ct",
+   "price": 2.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "garlic",
+   "name": "Christopher Ranch California Heirloom Monviso Peeled Garlic",
+   "size": "6 oz",
+   "price": 2.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "green onions",
+   "name": "Green Onions (Scallions) Bunch",
+   "size": "per lb",
+   "price": 1.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "green onions",
+   "name": "Green Onions",
+   "size": "5.5 oz",
+   "price": 1.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "green onions",
+   "name": "Organic Green Onions (Scallions) Bunch",
+   "size": "1 lb bunch",
+   "price": 1.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "bell pepper",
+   "name": "Red Bell Peppers",
+   "size": "1 each",
+   "price": 1.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "bell pepper",
+   "name": "Green Peppers Jumbo Pack",
+   "size": "1 lb",
+   "price": 1.79,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "bell pepper",
+   "name": "Orange Bell Pepper",
+   "size": "1 each",
+   "price": 2.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "tomatoes",
+   "name": "Sunsweet Roma Tomato",
+   "size": "1 each",
+   "price": 0.75,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "tomatoes",
+   "name": "Red On the Vine Cluster Tomatoes",
+   "size": "1 lb",
+   "price": 1.65,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "tomatoes",
+   "name": "Large Hot House Tomatoes",
+   "size": "1 ct",
+   "price": 4.22,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "ginger",
+   "name": "Ginger Root",
+   "size": "1 each",
+   "price": 1.17,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "ginger",
+   "name": "O Organics Ginger, Fresh",
+   "size": "4 oz",
+   "price": 2.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "ginger",
+   "name": "Spice World Ginger, Minced",
+   "size": "4 oz",
+   "price": 2.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "lime",
+   "name": "Lime 42",
+   "size": "1 each",
+   "price": 0.89,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "lime",
+   "name": "Signature SELECT Limes",
+   "size": "48 oz",
+   "price": 7.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "lime",
+   "name": "Bag of Organic Limes",
+   "size": "1 lb",
+   "price": 4.69,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "broccoli",
+   "name": "Signature SELECT Broccoli Florets",
+   "size": "12 oz",
+   "price": 3.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "broccoli",
+   "name": "Ocean Mist Farms Broccoli Crown",
+   "size": "1 each",
+   "price": 3.52,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "broccoli",
+   "name": "O Organics Broccoli Florets",
+   "size": "18 oz",
+   "price": 6.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "spinach",
+   "name": "Signature Farms Spinach",
+   "size": "8 oz",
+   "price": 2.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "spinach",
+   "name": "O Organics Baby Spinach",
+   "size": "5 oz",
+   "price": 4.69,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "spinach",
+   "name": "O Organics Baby Spinach",
+   "size": "16 oz",
+   "price": 6.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "tortillas",
+   "name": "Mission Super Soft Soft Taco Flour Tortillas",
+   "size": "10 ct",
+   "price": 4.69,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "tortillas",
+   "name": "Mission Flour Tortillas",
+   "size": "20 ct",
+   "price": 8.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "black beans",
+   "name": "Signature SELECT Black Beans",
+   "size": "15 oz",
+   "price": 1.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "black beans",
+   "name": "S&W Black Beans",
+   "size": "15 oz",
+   "price": 1.79,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "black beans",
+   "name": "O Organics Black Beans",
+   "size": "15 oz",
+   "price": 2.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "tortillas",
+   "name": "Guerrero White Corn Tortillas, 30 Count",
+   "size": "30 ct",
+   "price": 2.99,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "cheddar cheese",
+   "name": "Lucerne Fine Cut Sharp Cheddar Cheese",
+   "size": "8 oz",
+   "price": 4.69,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "cheddar cheese",
+   "name": "Lucerne Fine Cut Triple Cheddar Cheese",
+   "size": "8 oz",
+   "price": 4.69,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "cheddar cheese",
+   "name": "Lucerne Cheese, Medium Cheddar",
+   "size": "8 oz",
+   "price": 4.69,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "soy sauce",
+   "name": "Kikkoman Less Sodium Soy Sauce",
+   "size": "20 fl oz",
+   "price": 7.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "soy sauce",
+   "name": "Kikkoman Soy Sauce, All-Purpose",
+   "size": "20 fl oz",
+   "price": 7.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "soy sauce",
+   "name": "Signature SELECT Soy Sauce, Less Sodium, Traditionally Brewed",
+   "size": "10 fl oz",
+   "price": 2.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "butter",
+   "name": "Imperial Vegetable Oil Spread Sticks",
+   "size": "16 oz",
+   "price": 1.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "butter",
+   "name": "Lucerne Salted Butter",
+   "size": "8 oz",
+   "price": 3.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "butter",
+   "name": "Lucerne Butter, Salted, Sweet Cream",
+   "size": "16 oz",
+   "price": 6.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "chili crisp",
+   "name": "Signature SELECT Garlic Chili Crunch Oil",
+   "size": "7.05 oz",
+   "price": 7.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "chili crisp",
+   "name": "CHOLULA Chiles & Pepitas Chili Crisp Sauce",
+   "size": "8 oz",
+   "price": 12.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "chili crisp",
+   "name": "Momofuku Mild Garlic Chili Crunch",
+   "size": "5.5 oz",
+   "price": 12.99,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "curry paste",
+   "name": "Thai Kitchen Gluten Free Red Curry Paste",
+   "size": "4 oz",
+   "price": 7.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "curry paste",
+   "name": "Signature SELECT Thai Style Red Curry Paste",
+   "size": "4.5 oz",
+   "price": 4.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "curry paste",
+   "name": "Mae Ploy Curry Paste, Yellow",
+   "size": "14 oz",
+   "price": 7.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "coconut milk",
+   "name": "Signature SELECT Coconut Milk",
+   "size": "13.5 fl oz",
+   "price": 2.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "coconut milk",
+   "name": "O Organics Coconut Milk",
+   "size": "13.5 fl oz",
+   "price": 3.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "coconut milk",
+   "name": "Califia Farms Organic Coconut Milk",
+   "size": "48 fl oz",
+   "price": 5.99,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "canned tomatoes",
+   "name": "Signature SELECT Tomatoes in Juice, Steam Peeled, Petite, Diced",
+   "size": "14.5 oz",
+   "price": 1.73,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "canned tomatoes",
+   "name": "Signature SELECT Tomatoes, with Garlic, Fire Roasted, Diced",
+   "size": "14.5 oz",
+   "price": 1.73,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "canned tomatoes",
+   "name": "Signature SELECT Tomatoes, Steam Peeled, Italian Style Diced",
+   "size": "14.5 oz",
+   "price": 1.73,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "parmesan",
+   "name": "Lucerne Cheese, Parmesan, Grated",
+   "size": "5 oz",
+   "price": 4.69,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "parmesan",
+   "name": "BelGioioso Cheese, Parmesan",
+   "size": "8 oz",
+   "price": 9.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "parmesan",
+   "name": "Lucerne Parmesan Cheese, Finely Shredded",
+   "size": "6 oz",
+   "price": 4.69,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "bread",
+   "name": "Artesano Original, Bread, White Bread, 20 oz",
+   "size": "20 oz",
+   "price": 7.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "bread",
+   "name": "Signature SELECT French Bread",
+   "size": "16 oz",
+   "price": 2.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "bread",
+   "name": "San Luis Sourdough Plain, Sourdough Bread, 24 oz",
+   "size": "24 oz",
+   "price": 8.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "potatoes",
+   "name": "Goodness Russet Potatoes in Bag",
+   "size": "1 lb",
+   "price": 2.99,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "potatoes",
+   "name": "Extra Large Bakers Russet Potatoes",
+   "size": "per lb",
+   "price": 1.71,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "potatoes",
+   "name": "Signature SELECT Gold Potatoes",
+   "size": "5 lb",
+   "price": 6.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "salmon",
+   "name": "Atlantic Skin On Salmon Fillet",
+   "size": "7 oz",
+   "price": 9.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "salmon",
+   "name": "Fresh Atlantic Salmon Fillet",
+   "size": "per lb",
+   "price": 14.99,
+   "store": "Safeway",
+   "onSale": true
+  },
+  {
+   "item": "salmon",
+   "name": "Waterfront Bistro Pink Salmon Fillets, Wild Alaskan",
+   "size": "16 oz",
+   "price": 9.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "mushrooms",
+   "name": "Signature SELECT Sliced Baby Bella Mushrooms",
+   "size": "8 oz",
+   "price": 4.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "mushrooms",
+   "name": "O Organics Mushrooms, Baby Bella, Sliced",
+   "size": "8 oz",
+   "price": 5.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "mushrooms",
+   "name": "Signature SELECT Whole Baby Bella Mushrooms",
+   "size": "8 oz",
+   "price": 4.99,
+   "store": "Safeway",
+   "onSale": false
+  },
+  {
+   "item": "rice",
+   "name": "Bibigo, Cooked Sticky White Rice Bowls, Medium Grain, 7.4 oz, 12-Count",
+   "size": "each",
+   "price": 13.79,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "rice",
+   "name": "Khazana Premium Basmati Rice, 20 lbs",
+   "size": "each",
+   "price": 22.99,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "rice",
+   "name": "Kirkland Signature Thai Hom Mali Jasmine Rice, 50 lbs",
+   "size": "each",
+   "price": 55.19,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "ramen noodles",
+   "name": "Lotus Foods, Organic Millet & Brown Rice Ramen, 2.5 oz, 12-Count",
+   "size": "each",
+   "price": 10.34,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "ramen noodles",
+   "name": "Nissin Cup Noodles, Chicken, 2.5 oz, 24-count",
+   "size": "each",
+   "price": 13.56,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "ramen noodles",
+   "name": "Samyang Buldak Ramen Carbonara, Spicy Chicken, 3.7 oz, 6-count",
+   "size": "each",
+   "price": 14.36,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "spaghetti",
+   "name": "Garofalo, Organic Spaghetti Noodles, 17.6 oz, 8-Count",
+   "size": "each",
+   "price": 14.82,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "spaghetti",
+   "name": "Rao's Homemade Marinara Sauce Made with Italian Tomatoes, 31.7 oz, 2-count",
+   "size": "31.7 oz",
+   "price": 11.14,
+   "store": "Costco",
+   "onSale": true
+  },
+  {
+   "item": "spaghetti",
+   "name": "Antonio Amato Italian Pasta Variety, 1 lb, 9-count",
+   "size": "each",
+   "price": 13.33,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "eggs",
+   "name": "Kirkland Signature Organic Pasture-Raised Eggs, Large, 24-count",
+   "size": "each",
+   "price": 10.34,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "eggs",
+   "name": "Kirkland Signature Eggs, Large, 24-count",
+   "size": "each",
+   "price": 4.47,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "eggs",
+   "name": "Kirkland Signature Eggs, Large, 5 dozen-count",
+   "size": "each",
+   "price": 13.79,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "chicken thighs",
+   "name": "Kirkland Signature Fresh Boneless Skinless Chicken Thighs",
+   "size": "each",
+   "price": 31.75,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "chicken thighs",
+   "name": "Kirkland Signature Fresh Chicken Thighs",
+   "size": "each",
+   "price": 19.25,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "chicken thighs",
+   "name": "Kirkland Signature Organic Boneless Skinless Chicken Thighs",
+   "size": "each",
+   "price": 40.17,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "tofu",
+   "name": "Kirkland Signature Organic Extra Form Tofu, 16 oz, 4-count",
+   "size": "16 oz",
+   "price": 6.77,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "tofu",
+   "name": "House Foods Organic Tofu, Firm, 16 oz, 4-count",
+   "size": "each",
+   "price": 8.04,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "tofu",
+   "name": "Avocado Hass Variety, 6-count",
+   "size": "each",
+   "price": 10.34,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "ground beef",
+   "name": "Kirkland Signature Ground Beef 88% Lean / 12% Fat",
+   "size": "each",
+   "price": 35.03,
+   "store": "Costco",
+   "onSale": true
+  },
+  {
+   "item": "ground beef",
+   "name": "Kirkland Signature Organic Ground Beef, 1.34 lbs, 3-count",
+   "size": "each",
+   "price": 33.34,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "ground beef",
+   "name": "American Wagyu Ground Beef, 1 lb, 3-count",
+   "size": "1 lb",
+   "price": 22.99,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "onion",
+   "name": "Yellow Onions, 5 lbs",
+   "size": "each",
+   "price": 4.59,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "onion",
+   "name": "Red Onions, 5 lbs",
+   "size": "5 lb",
+   "price": 6.31,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "onion",
+   "name": "Sweet Onions, 5 lbs",
+   "size": "each",
+   "price": 6.89,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "garlic",
+   "name": "Organic Colossal Garlic, 2 lbs",
+   "size": "each",
+   "price": 10.34,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "garlic",
+   "name": "Kirkland Signature, Minced California Garlic, 48 oz",
+   "size": "each",
+   "price": 8.04,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "garlic",
+   "name": "Kirkland Signature Granulated Garlic, 15.5 oz",
+   "size": "15.5 oz",
+   "price": 8.84,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "green onions",
+   "name": "Foodservice Green Onions, 2 lbs",
+   "size": "each",
+   "price": 6.89,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "green onions",
+   "name": "Limes, 3 lbs",
+   "size": "each",
+   "price": 6.31,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "green onions",
+   "name": "Organic White Mushrooms, 24 oz",
+   "size": "each",
+   "price": 7.81,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "ginger",
+   "name": "Organic Ginger Root, 2 lbs",
+   "size": "each",
+   "price": 8.61,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "ginger",
+   "name": "Honey Citron & Ginger Tea, 70.55 oz",
+   "size": "70.55 oz",
+   "price": 11.49,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "ginger",
+   "name": "Seedless Lemons, 3 lbs",
+   "size": "3 lb",
+   "price": 6.89,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "tomatoes",
+   "name": "Roma Tomato Hothouse Grown, 3 lbs",
+   "size": "3 lb",
+   "price": 8.61,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "tomatoes",
+   "name": "Campari Tomatoes, 2 lbs",
+   "size": "each",
+   "price": 8.61,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "tomatoes",
+   "name": "Grape Tomatoes, 2 lbs",
+   "size": "each",
+   "price": 7.46,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "bell pepper",
+   "name": "Mixed Bell Peppers, 6-count",
+   "size": "each",
+   "price": 6.89,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "bell pepper",
+   "name": "Organic Mixed Bell Peppers, 6-count",
+   "size": "each",
+   "price": 11.49,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "bell pepper",
+   "name": "Seedless Mini Peppers, 1.5 lbs",
+   "size": "each",
+   "price": 8.96,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "broccoli",
+   "name": "Organic Broccoli Florets, 2 lbs",
+   "size": "each",
+   "price": 7.46,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "broccoli",
+   "name": "Kirkland Signature Organic Broccoli Florets, 1 lb, 4-count",
+   "size": "each",
+   "price": 10.8,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "broccoli",
+   "name": "Strawberries, 2 lbs",
+   "size": "each",
+   "price": 13.79,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "spinach",
+   "name": "Organic Baby Spinach, 1 lb",
+   "size": "each",
+   "price": 4.59,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "spinach",
+   "name": "Sweet Potatoes, 5 lbs",
+   "size": "10 lb",
+   "price": 6.89,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "spinach",
+   "name": "Organic Power Greens, 1.5 lbs",
+   "size": "each",
+   "price": 6.89,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "lime",
+   "name": "Blueberries, 18 oz",
+   "size": "each",
+   "price": 10.34,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "lime",
+   "name": "Green Seedless Grapes, 3 lbs",
+   "size": "each",
+   "price": 11.49,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "lime",
+   "name": "Raspberries, 12 oz",
+   "size": "each",
+   "price": 5.16,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "tortillas",
+   "name": "Las Fortunitas 10\" Flour Tortillas, 30 count",
+   "size": "each",
+   "price": 4.36,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "tortillas",
+   "name": "Tortilla Fresca Organic Uncooked Flour Tortillas, 1.8 oz, 36-count",
+   "size": "1 each",
+   "price": 11.49,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "tortillas",
+   "name": "Guerrero 6\" Corn Tortillas, 100-count",
+   "size": "each",
+   "price": 4.93,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "black beans",
+   "name": "S&W, Organic Black Beans, 15 oz, 8-count",
+   "size": "each",
+   "price": 10.34,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "black beans",
+   "name": "S&W, Organic Garbanzo Beans, 15.5 oz, 8-Count",
+   "size": "each",
+   "price": 10.34,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "black beans",
+   "name": "Kirkland Signature, Organic Diced Tomatoes, 14.5 oz, 8-Count",
+   "size": "each",
+   "price": 11.37,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "cheddar cheese",
+   "name": "Tillamook Medium Cheddar Cheese, 2.5 lbs",
+   "size": "each",
+   "price": 11.26,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "cheddar cheese",
+   "name": "Tillamook Sharp Cheddar Cheese, 2.5 lbs",
+   "size": "each",
+   "price": 12.29,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "cheddar cheese",
+   "name": "Tillamook Medium Cheddar Cheese, 52 Slices, 2.5 lbs",
+   "size": "each",
+   "price": 12.64,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "butter",
+   "name": "Kirkland Signature Salted Sweet Cream Butter, 16 oz , 4-count",
+   "size": "each",
+   "price": 10.22,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "butter",
+   "name": "Kirkland Signature Grass-Fed Butter, 8 oz, 4-count",
+   "size": "each",
+   "price": 12.64,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "butter",
+   "name": "Kirkland Signature Unsalted Sweet Cream Butter, 16 oz, 4-count",
+   "size": "each",
+   "price": 10.22,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "soy sauce",
+   "name": "Kikkoman Soy Sauce, 64 oz",
+   "size": "each",
+   "price": 7.81,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "soy sauce",
+   "name": "Kinder's Organic Teriyaki Sauce & Glaze, 19.9 oz, 2-count",
+   "size": "19.9 oz",
+   "price": 10.11,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "soy sauce",
+   "name": "Lee Kum Kee Premium Oyster Sauce, 32 oz",
+   "size": "each",
+   "price": 9.19,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "chili crisp",
+   "name": "Kirkland Signature, Crushed Red Pepper, 10 oz",
+   "size": "each",
+   "price": 4.59,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "chili crisp",
+   "name": "Bento Onigiri Rice Balls Variety, 3.84 oz, 6-count",
+   "size": "3.84 oz",
+   "price": 13.79,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "chili crisp",
+   "name": "Kewpie Mayonnaise, 24 fl oz",
+   "size": "each",
+   "price": 7.46,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "coconut milk",
+   "name": "Thai Kitchen Organic Coconut Milk, Unsweetened, 13.66 fl oz, 6-count",
+   "size": "each",
+   "price": 10.68,
+   "store": "Costco",
+   "onSale": true
+  },
+  {
+   "item": "coconut milk",
+   "name": "Kirkland Signature, Organic Coconut Water, 11.1 fl oz, 12-count",
+   "size": "11.1 fl oz",
+   "price": 12.98,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "coconut milk",
+   "name": "Califia Farms Unsweetened Almondmilk, 48 fl oz, 2-count",
+   "size": "each",
+   "price": 7.35,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "curry paste",
+   "name": "Kirkland Signature Stir-Fry Vegetable Blend, 5.5 lbs",
+   "size": "each",
+   "price": 11.95,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "curry paste",
+   "name": "Better Than Bouillon Organic Roasted Chicken Base, 21 oz",
+   "size": "each",
+   "price": 10.91,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "curry paste",
+   "name": "Kirkland Signature Organic Chicken Bone Broth 32 oz, 6-count",
+   "size": "each",
+   "price": 22.99,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "canned tomatoes",
+   "name": "Cento San Marzano Tomatoes, Peeled, 28 oz, 3-count",
+   "size": "each",
+   "price": 14.36,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "canned tomatoes",
+   "name": "Kirkland Signature, Organic Tomato Paste, 6 oz, 12-Count",
+   "size": "each",
+   "price": 12.06,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "canned tomatoes",
+   "name": "Green Valley Organic Pumpkin, 15 oz, 6-count",
+   "size": "15 oz",
+   "price": 4.57,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "parmesan",
+   "name": "Kirkland Signature Italian Parmigiano Reggiano",
+   "size": "each",
+   "price": 26.7,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "parmesan",
+   "name": "Kirkland Signature Aged Parmigiano Reggiano Cheese, Shredded, 1 lb",
+   "size": "each",
+   "price": 20.69,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "parmesan",
+   "name": "Kraft Grated Parmesan Cheese, 24 oz",
+   "size": "each",
+   "price": 10.11,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "bread",
+   "name": "Sara Lee Artesano Bread, 20 oz, 2-count",
+   "size": "each",
+   "price": 6.66,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "bread",
+   "name": "Oroweat Country Buttermilk Bread, 2 lbs, 2-count",
+   "size": "each",
+   "price": 9.07,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "bread",
+   "name": "Dave's Killer Bread Organic 21 Whole Grain, 27 oz, 2-count",
+   "size": "each",
+   "price": 10.91,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "potatoes",
+   "name": "Baking Potatoes, 10 lbs",
+   "size": "each",
+   "price": 5.74,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "potatoes",
+   "name": "Gold Potatoes, 10 lbs",
+   "size": "each",
+   "price": 6.89,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "potatoes",
+   "name": "Gourmet Medley Potato",
+   "size": "each",
+   "price": 9.19,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "mushrooms",
+   "name": "Organic Crimini Mushrooms, 24 oz",
+   "size": "each",
+   "price": 8.04,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "mushrooms",
+   "name": "Shiitake Mushrooms Premium Grade, 12 oz",
+   "size": "each",
+   "price": 12.64,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "mushrooms",
+   "name": "Grace of Earth Dried Shitake Mushrooms, 14.1 oz",
+   "size": "14.1 oz",
+   "price": 13.79,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "salmon",
+   "name": "Kirkland Signature Fresh Farmed Atlantic Salmon Fillet",
+   "size": "each",
+   "price": 41.35,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "salmon",
+   "name": "Kirkland Signature Farmed Atlantic Salmon, 6 oz - 8 oz Center-Cut Portion, 3 lbs",
+   "size": "each",
+   "price": 40.24,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "salmon",
+   "name": "Kirkland Signature Fresh Farmed Atlantic Salmon Portions",
+   "size": "1 each",
+   "price": 42.43,
+   "store": "Costco",
+   "onSale": false
+  },
+  {
+   "item": "rice",
+   "name": "Berkeley Bowl Long Grain White Rice",
+   "size": "1 each",
+   "price": 1.49,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "rice",
+   "name": "Berkeley Bowl Short Grain Brown Rice",
+   "size": "1 lb",
+   "price": 1.69,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "rice",
+   "name": "Berkeley Bowl Thai Jasmine Rice",
+   "size": "1 each",
+   "price": 2.29,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "ramen noodles",
+   "name": "Ramen Noodles",
+   "size": "per lb",
+   "price": 8.29,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "ramen noodles",
+   "name": "Ocean's Halo Ramen Noodles",
+   "size": "2.1 oz",
+   "price": 5.89,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "ramen noodles",
+   "name": "Hakubaku Ramen, Organic",
+   "size": "9.5 oz",
+   "price": 4.19,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "spaghetti",
+   "name": "De Cecco Spaghetti, No.12, Bronze Drawn",
+   "size": "16 oz",
+   "price": 4.79,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "spaghetti",
+   "name": "Barilla Spaghetti - Non-GMO Pasta Made with Durum Wheat Semolina & Kosher Certified",
+   "size": "16 oz",
+   "price": 2.99,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "spaghetti",
+   "name": "Santa Cruz Pasta Factory Spaghetti",
+   "size": "12 oz",
+   "price": 7.09,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "chicken thighs",
+   "name": "Berkeley Bowl Chicken Thighs",
+   "size": "per lb",
+   "price": 2.84,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "chicken thighs",
+   "name": "Mary's Boneless Skinless Chicken Thighs",
+   "size": "per lb",
+   "price": 12.4,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "chicken thighs",
+   "name": "Mary's Organic Boneless Skinless Chicken Thighs",
+   "size": "per lb",
+   "price": 17.02,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "eggs",
+   "name": "Berkeley Bowl Large White Cage Free Eggs",
+   "size": "12 ct",
+   "price": 5.29,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "eggs",
+   "name": "Judy's Family Farm Organic Brown Large Eggs",
+   "size": "12 ct",
+   "price": 7.09,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "eggs",
+   "name": "Berkeley Bowl Organic Cage Free Large Eggs",
+   "size": "18 ct",
+   "price": 10.69,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "tofu",
+   "name": "Hodo High Protein, Organic, Extra Firm Tofu",
+   "size": "10 oz",
+   "price": 5.89,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "tofu",
+   "name": "Wildwood Extra Firm Organic Tofu",
+   "size": "2 ct",
+   "price": 4.79,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "tofu",
+   "name": "House Foods Tofu, Premium, Firm",
+   "size": "14 oz",
+   "price": 2.39,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "ground beef",
+   "name": "USA Regular Ground Beef",
+   "size": "per lb",
+   "price": 8.29,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "ground beef",
+   "name": "Stemple Creek Ranch Grass Fed Ground Beef",
+   "size": "per lb",
+   "price": 15.39,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "ground beef",
+   "name": "Niman Ranch Grass-Fed Angus 90/10 Ground Beef",
+   "size": "16 oz",
+   "price": 12.99,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "onion",
+   "name": "Organic Yellow Onion",
+   "size": "1 each",
+   "price": 2.08,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "onion",
+   "name": "Yellow Onion",
+   "size": "1 lb",
+   "price": 1.19,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "onion",
+   "name": "Yellow Onion",
+   "size": "1 each",
+   "price": 2.01,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "garlic",
+   "name": "Organic Garlic",
+   "size": "1 lb",
+   "price": 8.29,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "garlic",
+   "name": "Bagged Peeled Garlic",
+   "size": "1 each",
+   "price": 7.59,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "garlic",
+   "name": "Christopher Ranch Organic Peeled Garlic",
+   "size": "6 oz",
+   "price": 5.59,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "green onions",
+   "name": "Organic Green Onions (Scallions) Bunch",
+   "size": "1 lb bunch",
+   "price": 2.99,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "green onions",
+   "name": "Green Onions (Scallions)",
+   "size": "1 bunch",
+   "price": 5.89,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "green onions",
+   "name": "Best Available Sprouts Bean Loose",
+   "size": "1 lb",
+   "price": 1.69,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "ginger",
+   "name": "Organic Ginger Root",
+   "size": "1 each",
+   "price": 0.62,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "ginger",
+   "name": "Chinese Ginger Root",
+   "size": "1 each",
+   "price": 1.69,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "ginger",
+   "name": "Best Available Asian Ginger Brazilian",
+   "size": "1 lb",
+   "price": 3.59,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "tomatoes",
+   "name": "Organic Roma Tomato",
+   "size": "1 ct",
+   "price": 1.34,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "tomatoes",
+   "name": "Red Clustered Tomatoes",
+   "size": "1 lb",
+   "price": 4.79,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "tomatoes",
+   "name": "Organic Heirloom Tomatoes",
+   "size": "per lb",
+   "price": 9.49,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "bell pepper",
+   "name": "Green Bell Pepper",
+   "size": "1 each",
+   "price": 0.91,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "bell pepper",
+   "name": "Orange Bell Pepper",
+   "size": "1 each",
+   "price": 1.01,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "bell pepper",
+   "name": "Red Bell Pepper",
+   "size": "1 each",
+   "price": 2.39,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "broccoli",
+   "name": "Organic Broccoli Crown",
+   "size": "1 lb",
+   "price": 4.39,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "broccoli",
+   "name": "Broccoli Crown",
+   "size": "1 lb",
+   "price": 1.06,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "broccoli",
+   "name": "Organic Baby Broccoli",
+   "size": "1 bunch",
+   "price": 3.59,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "spinach",
+   "name": "Baby Spinach",
+   "size": "16 oz",
+   "price": 3.09,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "spinach",
+   "name": "Organic Girl Baby Spinach",
+   "size": "5 oz",
+   "price": 5.89,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "spinach",
+   "name": "Organic Spinach",
+   "size": "1 each",
+   "price": 2.99,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "lime",
+   "name": "Limes",
+   "size": "1 each",
+   "price": 0.46,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "lime",
+   "name": "Organic Lime",
+   "size": "1 ct",
+   "price": 0.54,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "lime",
+   "name": "Key Limes 2Lb Bag",
+   "size": "1 lb",
+   "price": 5.49,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "tortillas",
+   "name": "Mission Super Soft Soft Taco Flour Tortillas",
+   "size": "10 ct",
+   "price": 4.49,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "tortillas",
+   "name": "Mi Rancho Organic Corn Tortillas",
+   "size": "9.33 oz",
+   "price": 4.79,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "tortillas",
+   "name": "Mission Flour Tortillas",
+   "size": "20 ct",
+   "price": 7.49,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "black beans",
+   "name": "S&W Black Beans",
+   "size": "15 oz",
+   "price": 1.99,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "black beans",
+   "name": "Berkeley Bowl Marketplace Organic Black Beans",
+   "size": "per lb",
+   "price": 3.59,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "black beans",
+   "name": "Eden Foods Black Beans, organic",
+   "size": "15 oz",
+   "price": 3.89,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "cheddar cheese",
+   "name": "Tillamook Sharp Cheddar Cheese Block, 8oz",
+   "size": "8 oz",
+   "price": 7.09,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "cheddar cheese",
+   "name": "Tillamook Farmstyle Medium Cheddar Cheese Slices, 8oz, 9ct",
+   "size": "8 oz",
+   "price": 7.09,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "cheddar cheese",
+   "name": "Tillamook Farmstyle Sharp Cheddar Shredded Cheese, 8oz",
+   "size": "8 oz",
+   "price": 7.69,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "soy sauce",
+   "name": "Kikkoman Soy Sauce, All-Purpose",
+   "size": "20 fl oz",
+   "price": 8.29,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "soy sauce",
+   "name": "Kikkoman Less Sodium Soy Sauce",
+   "size": "20 fl oz",
+   "price": 9.49,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "soy sauce",
+   "name": "Kikkoman Soy Sauce, All‑Purpose",
+   "size": "10 fl oz",
+   "price": 5.89,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "butter",
+   "name": "Clover Sonoma Unsalted Sweet Cream Butter",
+   "size": "1 lb",
+   "price": 9.49,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "butter",
+   "name": "Kerrygold Irish Grass-Fed Salted Butter Sticks",
+   "size": "8 oz",
+   "price": 7.69,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "butter",
+   "name": "Clover Sonoma Salted Sweet Cream Butter",
+   "size": "4 ct",
+   "price": 9.49,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "chili crisp",
+   "name": "LAOGANMA Chili Crisp, Spicy",
+   "size": "7.41 oz",
+   "price": 5.89,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "chili crisp",
+   "name": "Fly By Jing Original Sichuan Chili Crisp",
+   "size": "6 oz",
+   "price": 14.69,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "chili crisp",
+   "name": "Momofuku Chili Crunch",
+   "size": "155 g",
+   "price": 14.19,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "coconut milk",
+   "name": "Aroy-D Coconut Milk",
+   "size": "14 fl oz",
+   "price": 3.59,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "coconut milk",
+   "name": "Native Forest Coconut Milk, Organic, Unsweetened, Classic",
+   "size": "13.5 fl oz",
+   "price": 4.39,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "coconut milk",
+   "name": "Native Forest Organic Coconut Milk, Unsweetened Simple",
+   "size": "13.5 fl oz",
+   "price": 4.29,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "canned tomatoes",
+   "name": "Cento Certified San Marzano Tomatoes",
+   "size": "28 oz",
+   "price": 7.09,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "canned tomatoes",
+   "name": "Essential Everyday Tomatoes, Diced",
+   "size": "14.5 oz",
+   "price": 2.39,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "canned tomatoes",
+   "name": "San Merican Whole Peeled Tomatoes",
+   "size": "28 oz",
+   "price": 6.89,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "curry paste",
+   "name": "Thai Kitchen Gluten Free Green Curry Paste",
+   "size": "4 oz",
+   "price": 5.89,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "curry paste",
+   "name": "Thai Kitchen Gluten Free Red Curry Paste",
+   "size": "4 oz",
+   "price": 5.89,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "curry paste",
+   "name": "Mae Ploy Curry Paste, Green",
+   "size": "14 oz",
+   "price": 4.79,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "parmesan",
+   "name": "Domestic Parmesan Cheese",
+   "size": "per lb",
+   "price": 15.39,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "parmesan",
+   "name": "Berkeley Bowl Reggiano Parmesan",
+   "size": "per lb",
+   "price": 30.69,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "parmesan",
+   "name": "BelGioioso Freshly Grated Cheese, Parmesan",
+   "size": "5 oz",
+   "price": 5.49,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "bread",
+   "name": "Acme Bread Company Sour Bâtard",
+   "size": "16 oz",
+   "price": 7.69,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "bread",
+   "name": "Acme Bread Company Pain Au Levain",
+   "size": "16 oz",
+   "price": 8.89,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "bread",
+   "name": "Acme Bread Company Olive Bread",
+   "size": "16 oz",
+   "price": 12.39,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "potatoes",
+   "name": "Organic Yukon Gold Potato",
+   "size": "1 each",
+   "price": 0.81,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "potatoes",
+   "name": "Russet Potato",
+   "size": "1 each",
+   "price": 1.19,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "potatoes",
+   "name": "Large Yukon Gold Potatoes",
+   "size": "1 lb",
+   "price": 1.89,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "salmon",
+   "name": "Berkeley Bowl Fresh Wild Coho Salmon Fillet",
+   "size": "1 each",
+   "price": 25.99,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "salmon",
+   "name": "Wester Ross Fresh/Farmed Atlantic Salmon",
+   "size": "1 lb",
+   "price": 25.99,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "salmon",
+   "name": "Berkeley Bowl Salmon Trim",
+   "size": "per lb",
+   "price": 11.79,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "mushrooms",
+   "name": "Organic Crimini (Brown) Mushroom",
+   "size": "1 lb",
+   "price": 8.29,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "mushrooms",
+   "name": "Brown Mushrooms Special",
+   "size": "1 lb",
+   "price": 3.59,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  },
+  {
+   "item": "mushrooms",
+   "name": "Crimini (Brown) Mushroom",
+   "size": "1 lb container",
+   "price": 5.89,
+   "store": "Berkeley Bowl",
+   "onSale": false
+  }
+ ]
+}

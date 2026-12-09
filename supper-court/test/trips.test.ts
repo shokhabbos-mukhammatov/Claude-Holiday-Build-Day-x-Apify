@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  haversineKm, estimateLeg, parseHourText, openFor, roundTripCost, bestLeg, candidates, mapsLink, localClock, clockText, legsFrom,
+  haversineKm, estimateLeg, parseHourText, openFor, roundTripCost, bestLeg, candidates, mapsLink, localClock, clockText, legsFrom, perPerson,
   type Place, type Costs,
 } from '../src/trips.ts';
 
@@ -100,4 +100,11 @@ test('legsFrom reads a real directions row: detailed transit leg plus bare durat
   assert.ok(Number.isNaN(legs.drive!.km));
   assert.equal(legs.walk!.minutes, 50);
   assert.deepEqual(legsFrom(undefined), {});
+});
+
+test('perPerson reads price levels and ranges', () => {
+  assert.equal(perPerson('$10–20'), 15);
+  assert.equal(perPerson('$100+'), 100);
+  assert.equal(perPerson('$$'), 28);
+  assert.equal(perPerson(undefined), 28);
 });
