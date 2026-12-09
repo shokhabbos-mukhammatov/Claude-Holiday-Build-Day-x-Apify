@@ -53,7 +53,7 @@ function toPlace(r: MapsRow, kind: Place['kind']): Place | null {
     lat: r.location.lat, lng: r.location.lng,
     rating: r.totalScore ?? undefined, reviewsCount: r.reviewsCount ?? undefined, price: r.price ?? undefined,
     url: r.url, hours: toHours(r.openingHours),
-    reviews: (r.reviews ?? []).filter(x => x.text).slice(0, 15).map(x => ({ stars: x.stars ?? 0, text: x.text!.slice(0, 400) })),
+    reviews: (r.reviews ?? []).filter(x => x.text).slice(0, 15).map(x => ({ stars: x.stars ?? 0, text: x.text!.replace(/<[^>]+>/g, ' ').slice(0, 400) /* reviews arrive with <br> tags */ })),
     trip: {},
   };
 }

@@ -1,33 +1,35 @@
 ---
-version: 2
+version: 3
 name: Supper Court
 description: >-
-  A diner guest check. Printed forest-green ink on pale green check stock, pencil entries in a hand face,
-  carbon red for the check number and the total. The bench is a fresh check, the debate is written line by line
-  on it, and the verdict tears off the pad as a filled-in check.
+  A diner at night. Booth-green room with tufted vinyl, a cherry vinyl header with chrome trim, and bright guest
+  checks on the counter. The cast stands at the counter as drawn portraits; whoever has the floor lights up, talks
+  in a speech bubble and points an arc at the person they are arguing with.
 
 colors:
-  check: "#E3ECD9"        # page ground: guest-check stock
-  slip: "#F4F7EE"         # one sheet of the pad: bench, map card, verdict, gift
-  print: "#1D4A37"        # printed ink: headers, rules, labels, primary button, objection bar
-  print-soft: "#2A604A"   # hover of print
-  rule: "#A9C2AF"         # printed hairlines (decoration only, never text)
-  graphite: "#22261F"     # text
-  muted: "#4A5850"        # secondary text, 6.2:1 on check
-  carbon: "#B8301F"       # check number, total, slider thumb, focus ring, Object button
-  tony: "#B8301F"         # counsel for eating out
-  nonna: "#2F6B24"        # counsel for cooking in
-  penny: "#8A5E00"        # cost cross-examiner
-  mo: "#1D5690"           # the witness, Muni blue
+  room: "#123B2E"         # page ground, booth green (radial light from the top, diamond tufting)
+  room-deep: "#0C2B21"
+  vinyl: "#B5212A"        # header band, primary button, objection bar, counter top
+  vinyl-deep: "#8E1820"   # button edge
+  chrome: "#C9D1CF"       # trim, map frame, name plates
+  mustard: "#E8B23A"      # ribbon, active plate, Object button, slider thumb, focus on the room
+  cream: "#EEF2E6"        # text on the room
+  slip: "#F4F7EE"         # check paper: bench, debate, verdict, popups, bubble
+  print: "#1D4A37"        # printed ink on the check
+  graphite: "#22261F"     # text on paper
+  muted: "#4A5850"
+  carbon: "#B8301F"       # check number and total
+  tony: "#B8301F"
+  nonna: "#2F6B24"
+  penny: "#8A5E00"
+  mo: "#1D5690"
 
 typography:
-  display: { fontFamily: "League Gothic", use: "wordmark, headings, speaker names, buttons, check header, total" }
-  body: { fontFamily: "Libre Franklin", weights: [400, 500, 600, 700], use: "debate text, labels, data" }
-  hand: { fontFamily: "Kalam", use: "what a person writes on the check: the mood, the order lines, times, the note, objections" }
-  labels: "Libre Franklin 600, 11px, uppercase, 0.08em tracking, print colour: only the printed field names of the check"
+  display: { fontFamily: "League Gothic", use: "wordmark, headings, names, plates, buttons, map tags, totals" }
+  body: { fontFamily: "Libre Franklin", weights: [400, 500, 600, 700] }
+  hand: { fontFamily: "Kalam", use: "what a person writes: mood, order lines, times, notes, objections" }
 
-radius: { slip: 2px, control: 4px }
-space: [4, 8, 12, 16, 20, 24, 40]
+radius: { slip: 2px, control: 4px, bubble: 12px }
 motion:
   ease: "cubic-bezier(.2,.8,.2,1)"
   out: "cubic-bezier(.16,1,.3,1)"
@@ -35,51 +37,38 @@ motion:
 
 ## Overview
 
-Supper Court is a gift: one person opens it and a small court argues about their dinner. The interface is the order
-pad from a diner. Everything printed (labels, rules, headers) is forest ink. Everything written (the Judge's mood,
-what to order, the times) is pencil in Kalam. Carbon red is kept for what a server circles: the check number and the
-total.
+The room is dark and the paper is bright. Everything the court writes sits on check paper; everything around it is
+the diner: green booth vinyl, a cherry counter, chrome trim. Contrast: cream on room 10.9:1, cream on vinyl 6.1:1,
+all text on paper is AA.
 
-## Colors
+## Cast
 
-- The page ground is check stock. Sheets (`.slip`) are a lighter stock with a 1px printed rule, a soft lifted shadow
-  and a perforated top edge.
-- A counsel's colour sets only their name in the debate, their map pin and the verdict stamp. Text stays graphite.
-- State: the Judge's objection row is a full carbon tint, never a side bar.
-- Browser surfaces: selection is a print tint, the caret is carbon, scrollbars use rule on check, numbers are tabular.
-
-## Typography
-
-League Gothic is the printed voice: uppercase for the wordmark, the check header, speaker names and buttons; mixed
-case for the bench and verdict headings. Libre Franklin carries reading text. Kalam appears only where a person would
-write by hand. Body text is 16px or more, measure at most 64ch.
-
-## Layout
-
-- Phone: one column, in this order: bench, map, debate, verdict. From 960px: bench and map in a sticky 400px left
-  column, debate and verdict on the right.
-- The debate is ruled rows, not cards: name and role on the left from 720px, text on the right.
-- No label above a heading, no side bars, no stat-tile rows, no confetti.
+Five authored SVG portraits share one style (flat fills, 2px ink outline, tinted disc): Muni Mo (Muni cap,
+mustache), Takeout Tony (slick hair, cherry jacket), Chef Nonna (white bun, glasses, pearls), Penny (bob, square
+glasses, pencil), the Clerk (green eyeshade, bow tie). They live in one inline sprite in `index.html`; the counter
+scene and every debate row use them.
 
 ## Components
 
-- Gift: a check slip headed "Reserved" with the check number, the recipient's name huge, "from …", the handwritten
-  note and "Open your gift". It slides up and away once per tab.
-- Bench: a check with a printed strip (Table, Guests, Server), the heading, the mood on ruled lines, mode toggles as
-  printed tick boxes, a printed scale with a carbon thumb, and "Call the court to order".
-- Verdict: a torn-off check. Header "Guest check" and number, gavel and ruling, an "Eat out"/"Cook in" rubber stamp,
-  the place, the dish in pencil, a ticket table (order lines, food estimate, round trip, a double-ruled carbon total),
-  Leave by and Arrive in pencil, the reasons, "Open in Google Maps" and "Hear another case".
-- Objection bar: print green, a slip-coloured input in Kalam and a carbon "Object" button.
-- Buttons: one shape, 4px radius. Primary print, secondary print outline. Hover rises 1px, press sinks 1px.
-  Focus is a 2px carbon ring with 2px offset.
+- Gift: a CSS 3D box (cherry vinyl, mustard ribbon and bow) sways in place. "Open your gift" wiggles it, flips the lid
+  off and raises a check reading "Reserved / {name}" out of the box, then the room fades in.
+- Counter scene: sticky above the debate. The speaker lifts and their plate turns mustard; the rest dim. A speech
+  bubble streams the tail of their words with its tail over the speaker. A dotted arc in the speaker's colour runs to
+  whoever they argue with (Tony and Nonna at each other, Penny at both), and the target leans back. An objection
+  bangs the gavel, shakes the counter and holds the bubble in cherry for three seconds.
+- Debate: ruled rows on a check, portrait, name, role, text. Tony steps in from the right, Nonna and Mo from the
+  left, Penny from below; the Judge's objection slams in on a carbon tint.
+- Map: OPNVKarte tiles show the real Muni and BART lines, in a chrome frame. Pins are order-ticket tags with the
+  minutes, tilted by side; tapping one opens a check-paper popup. The winner's tag rings and its popup opens.
+- Verdict: the torn-off check, ticket table, stamp, gavel tap; the total counts up like a register.
+- Desktop: the left column scrolls until the map is in view, then sticks there.
 
 ## Motion
 
-One authored moment: the verdict slides off the pad with a slight turn, the gavel taps, and the stamp lands.
-Streaming text shows a caret in the speaker's colour. Under `prefers-reduced-motion` nothing moves.
+Gift opening, counsel entrances, the speaker lift, arcs marching, gavel bang, verdict slide, stamp, count-up. All of
+it stops under `prefers-reduced-motion`, and all content stays visible.
 
 ## Known gaps
 
-- Fonts come from Google Fonts. Offline, display falls back to Arial Narrow and the hand face to the system script.
-- Map tiles are Esri's keyless Light Gray Canvas (base and labels), tinted green by a CSS filter. Three pins close to home can overlap at the default zoom.
+- Fonts come from Google Fonts; map tiles from memomaps.de (keyless, fair use, attribution shown).
+- Pins close to home can overlap at the default zoom.
