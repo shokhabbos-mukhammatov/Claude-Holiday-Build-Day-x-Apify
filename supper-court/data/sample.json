@@ -1,0 +1,982 @@
+{
+ "generatedAt": "2026-12-09T02:26:03.147Z",
+ "sample": true,
+ "home": {
+  "lat": 37.7596,
+  "lng": -122.4269,
+  "label": "Mission District, San Francisco"
+ },
+ "places": [
+  {
+   "id": "s-noodle",
+   "name": "Hand-Pulled Hall",
+   "kind": "restaurant",
+   "category": "Noodle shop",
+   "address": "Sample street, Mission District",
+   "lat": 37.7633,
+   "lng": -122.4219,
+   "rating": 4.6,
+   "reviewsCount": 646,
+   "price": "$$",
+   "hours": {
+    "0": [
+     [
+      690,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      690,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      690,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      690,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      690,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      690,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      690,
+      1320
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "The spicy cumin lamb noodles are the reason I live here."
+    },
+    {
+     "stars": 4,
+     "text": "Broth is rich, line is long after 7."
+    },
+    {
+     "stars": 5,
+     "text": "Chili oil on the table, ask for extra."
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 10,
+     "km": 0.8,
+     "estimate": false
+    },
+    "transit": {
+     "minutes": 11,
+     "km": 0.8,
+     "estimate": false,
+     "summary": "14 Mission"
+    },
+    "drive": {
+     "minutes": 7,
+     "km": 0.8,
+     "estimate": false
+    }
+   }
+  },
+  {
+   "id": "s-taco",
+   "name": "Night Owl Taqueria",
+   "kind": "restaurant",
+   "category": "Taqueria",
+   "address": "Sample street, Mission District",
+   "lat": 37.7569,
+   "lng": -122.4183,
+   "rating": 4.4,
+   "reviewsCount": 627,
+   "price": "$",
+   "hours": {
+    "0": [
+     [
+      600,
+      1560
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1560
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1560
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1560
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1560
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1560
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1560
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "Al pastor off the spit, open late."
+    },
+    {
+     "stars": 4,
+     "text": "Big burritos, tiny tables."
+    },
+    {
+     "stars": 4,
+     "text": "Salsa verde is properly hot."
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 13,
+     "km": 1.1,
+     "estimate": false
+    },
+    "transit": {
+     "minutes": 12,
+     "km": 1.1,
+     "estimate": false,
+     "summary": "49 Van Ness/Mission"
+    },
+    "drive": {
+     "minutes": 8,
+     "km": 1.1,
+     "estimate": false
+    }
+   }
+  },
+  {
+   "id": "s-dumpling",
+   "name": "Fold & Steam",
+   "kind": "restaurant",
+   "category": "Dumpling restaurant",
+   "address": "Sample street, Mission District",
+   "lat": 37.765,
+   "lng": -122.431,
+   "rating": 4.5,
+   "reviewsCount": 637,
+   "price": "$$",
+   "hours": {
+    "0": [
+     [
+      1020,
+      1290
+     ]
+    ],
+    "1": [],
+    "2": [
+     [
+      1020,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1290
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1290
+     ]
+    ],
+    "5": [
+     [
+      1020,
+      1290
+     ]
+    ],
+    "6": [
+     [
+      1020,
+      1290
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "Pork and chive dumplings, crisp bottoms."
+    },
+    {
+     "stars": 4,
+     "text": "Small room, worth the wait."
+    },
+    {
+     "stars": 5,
+     "text": "The chili wontons are the move."
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 11,
+     "km": 0.9,
+     "estimate": false
+    },
+    "transit": {
+     "minutes": 11,
+     "km": 0.9,
+     "estimate": false,
+     "summary": "22 Fillmore"
+    },
+    "drive": {
+     "minutes": 7,
+     "km": 0.9,
+     "estimate": false
+    }
+   }
+  },
+  {
+   "id": "s-ramen",
+   "name": "Tonkotsu Corner",
+   "kind": "restaurant",
+   "category": "Ramen restaurant",
+   "address": "Sample street, Mission District",
+   "lat": 37.779,
+   "lng": -122.417,
+   "rating": 4.7,
+   "reviewsCount": 656,
+   "price": "$$",
+   "hours": {
+    "0": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "5": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "6": [
+     [
+      1020,
+      1440
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "Best ramen on this side of Market."
+    },
+    {
+     "stars": 4,
+     "text": "Loud, fast, rich broth."
+    },
+    {
+     "stars": 5,
+     "text": "Spicy miso is serious heat."
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 38,
+     "km": 3,
+     "estimate": false
+    },
+    "transit": {
+     "minutes": 19,
+     "km": 3,
+     "estimate": false,
+     "summary": "J Church → Van Ness"
+    },
+    "drive": {
+     "minutes": 12,
+     "km": 3,
+     "estimate": false
+    }
+   }
+  },
+  {
+   "id": "s-pizza",
+   "name": "Corner Slice Co.",
+   "kind": "restaurant",
+   "category": "Pizza restaurant",
+   "address": "Sample street, Mission District",
+   "lat": 37.7612,
+   "lng": -122.4246,
+   "rating": 4.2,
+   "reviewsCount": 607,
+   "price": "$",
+   "hours": {
+    "0": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1380
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 4,
+     "text": "Good slice, fast."
+    },
+    {
+     "stars": 3,
+     "text": "Fine for a quick bite."
+    },
+    {
+     "stars": 4,
+     "text": "Hot honey pepperoni is great."
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 4,
+     "km": 0.4,
+     "estimate": false
+    },
+    "transit": {
+     "minutes": 9,
+     "km": 0.4,
+     "estimate": false,
+     "summary": "33 Ashbury"
+    },
+    "drive": {
+     "minutes": 6,
+     "km": 0.4,
+     "estimate": false
+    }
+   }
+  },
+  {
+   "id": "s-thai",
+   "name": "Basil Lantern",
+   "kind": "restaurant",
+   "category": "Thai restaurant",
+   "address": "Sample street, Mission District",
+   "lat": 37.752,
+   "lng": -122.418,
+   "rating": 4.5,
+   "reviewsCount": 637,
+   "price": "$$",
+   "hours": {
+    "0": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      1020,
+      1320
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "Drunken noodles at a 4 out of 5 spice will humble you."
+    },
+    {
+     "stars": 4,
+     "text": "Green curry is great."
+    },
+    {
+     "stars": 5,
+     "text": "Friendly, quick on weeknights."
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 19,
+     "km": 1.5,
+     "estimate": false
+    },
+    "transit": {
+     "minutes": 13,
+     "km": 1.5,
+     "estimate": false,
+     "summary": "14R Mission Rapid"
+    },
+    "drive": {
+     "minutes": 9,
+     "km": 1.5,
+     "estimate": false
+    }
+   }
+  },
+  {
+   "id": "s-bistro",
+   "name": "Little Copper Bistro",
+   "kind": "restaurant",
+   "category": "French restaurant",
+   "address": "Sample street, Mission District",
+   "lat": 37.77,
+   "lng": -122.45,
+   "rating": 4.8,
+   "reviewsCount": 666,
+   "price": "$$$",
+   "hours": {
+    "0": [
+     [
+      1050,
+      1260
+     ]
+    ],
+    "1": [],
+    "2": [],
+    "3": [
+     [
+      1050,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      1050,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      1050,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      1050,
+      1260
+     ]
+    ]
+   },
+   "reviews": [
+    {
+     "stars": 5,
+     "text": "Special-occasion steak frites."
+    },
+    {
+     "stars": 5,
+     "text": "Book ahead."
+    },
+    {
+     "stars": 4,
+     "text": "Pricey but lovely."
+    }
+   ],
+   "trip": {
+    "walk": {
+     "minutes": 38,
+     "km": 3,
+     "estimate": false
+    },
+    "transit": {
+     "minutes": 19,
+     "km": 3,
+     "estimate": false,
+     "summary": "N Judah"
+    },
+    "drive": {
+     "minutes": 12,
+     "km": 3,
+     "estimate": false
+    }
+   }
+  },
+  {
+   "id": "s-market",
+   "name": "Valencia Market",
+   "kind": "grocery",
+   "category": "Grocery store",
+   "address": "Sample street, Mission District",
+   "lat": 37.765,
+   "lng": -122.4215,
+   "rating": 4,
+   "hours": {
+    "0": [
+     [
+      360,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      360,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      360,
+      1440
+     ]
+    ],
+    "3": [
+     [
+      360,
+      1440
+     ]
+    ],
+    "4": [
+     [
+      360,
+      1440
+     ]
+    ],
+    "5": [
+     [
+      360,
+      1440
+     ]
+    ],
+    "6": [
+     [
+      360,
+      1440
+     ]
+    ]
+   },
+   "trip": {
+    "walk": {
+     "minutes": 12,
+     "km": 1,
+     "estimate": false
+    },
+    "transit": {
+     "minutes": 12,
+     "km": 1,
+     "estimate": false,
+     "summary": "14 Mission"
+    },
+    "drive": {
+     "minutes": 7,
+     "km": 1,
+     "estimate": false
+    }
+   }
+  },
+  {
+   "id": "s-produce",
+   "name": "Corner Produce & Pantry",
+   "kind": "grocery",
+   "category": "Grocery store",
+   "address": "Sample street, Mission District",
+   "lat": 37.758,
+   "lng": -122.4205,
+   "rating": 4.4,
+   "hours": {
+    "0": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1260
+     ]
+    ]
+   },
+   "trip": {
+    "walk": {
+     "minutes": 10,
+     "km": 0.8,
+     "estimate": false
+    },
+    "transit": {
+     "minutes": 11,
+     "km": 0.8,
+     "estimate": false,
+     "summary": "49 Van Ness/Mission"
+    },
+    "drive": {
+     "minutes": 7,
+     "km": 0.8,
+     "estimate": false
+    }
+   }
+  }
+ ],
+ "groceries": [
+  {
+   "item": "ramen noodles",
+   "name": "Fresh ramen noodles",
+   "size": "12 oz",
+   "price": 3.49,
+   "store": "Valencia Market",
+   "onSale": false
+  },
+  {
+   "item": "ramen noodles",
+   "name": "Fresh ramen noodles",
+   "size": "12 oz",
+   "price": 3.99,
+   "store": "Corner Produce & Pantry",
+   "onSale": false
+  },
+  {
+   "item": "eggs",
+   "name": "Large eggs",
+   "size": "12 ct",
+   "price": 4.29,
+   "store": "Valencia Market",
+   "onSale": false
+  },
+  {
+   "item": "eggs",
+   "name": "Pasture eggs",
+   "size": "12 ct",
+   "price": 6.49,
+   "store": "Corner Produce & Pantry",
+   "onSale": false
+  },
+  {
+   "item": "green onions",
+   "name": "Green onions",
+   "size": "1 bunch",
+   "price": 0.99,
+   "store": "Corner Produce & Pantry",
+   "onSale": false
+  },
+  {
+   "item": "garlic",
+   "name": "Garlic",
+   "size": "3 ct",
+   "price": 1.49,
+   "store": "Corner Produce & Pantry",
+   "onSale": false
+  },
+  {
+   "item": "ginger",
+   "name": "Ginger root",
+   "size": "0.25 lb",
+   "price": 0.95,
+   "store": "Corner Produce & Pantry",
+   "onSale": false
+  },
+  {
+   "item": "chili crisp",
+   "name": "Chili crisp",
+   "size": "6 oz",
+   "price": 6.99,
+   "store": "Valencia Market",
+   "onSale": false
+  },
+  {
+   "item": "soy sauce",
+   "name": "Soy sauce",
+   "size": "10 oz",
+   "price": 2.79,
+   "store": "Valencia Market",
+   "onSale": false
+  },
+  {
+   "item": "tofu",
+   "name": "Firm tofu",
+   "size": "14 oz",
+   "price": 2.49,
+   "store": "Valencia Market",
+   "onSale": false
+  },
+  {
+   "item": "chicken thighs",
+   "name": "Boneless chicken thighs",
+   "size": "1.5 lb",
+   "price": 8.99,
+   "store": "Valencia Market",
+   "onSale": false
+  },
+  {
+   "item": "ground beef",
+   "name": "Ground beef 85%",
+   "size": "1 lb",
+   "price": 6.99,
+   "store": "Valencia Market",
+   "onSale": false
+  },
+  {
+   "item": "tortillas",
+   "name": "Corn tortillas",
+   "size": "30 ct",
+   "price": 2.99,
+   "store": "Corner Produce & Pantry",
+   "onSale": false
+  },
+  {
+   "item": "black beans",
+   "name": "Black beans",
+   "size": "15 oz",
+   "price": 1.29,
+   "store": "Valencia Market",
+   "onSale": false
+  },
+  {
+   "item": "lime",
+   "name": "Limes",
+   "size": "1 each",
+   "price": 0.5,
+   "store": "Corner Produce & Pantry",
+   "onSale": false
+  },
+  {
+   "item": "onion",
+   "name": "Yellow onion",
+   "size": "1 each",
+   "price": 0.89,
+   "store": "Corner Produce & Pantry",
+   "onSale": false
+  },
+  {
+   "item": "rice",
+   "name": "Jasmine rice",
+   "size": "2 lb",
+   "price": 3.99,
+   "store": "Valencia Market",
+   "onSale": false
+  },
+  {
+   "item": "spaghetti",
+   "name": "Spaghetti",
+   "size": "1 lb",
+   "price": 1.79,
+   "store": "Valencia Market",
+   "onSale": false
+  },
+  {
+   "item": "canned tomatoes",
+   "name": "Crushed tomatoes",
+   "size": "28 oz",
+   "price": 2.49,
+   "store": "Valencia Market",
+   "onSale": false
+  },
+  {
+   "item": "parmesan",
+   "name": "Parmesan wedge",
+   "size": "6 oz",
+   "price": 6.99,
+   "store": "Valencia Market",
+   "onSale": false
+  },
+  {
+   "item": "coconut milk",
+   "name": "Coconut milk",
+   "size": "13.5 oz",
+   "price": 2.29,
+   "store": "Valencia Market",
+   "onSale": false
+  },
+  {
+   "item": "curry paste",
+   "name": "Red curry paste",
+   "size": "4 oz",
+   "price": 3.49,
+   "store": "Valencia Market",
+   "onSale": false
+  },
+  {
+   "item": "broccoli",
+   "name": "Broccoli crown",
+   "size": "1 lb",
+   "price": 2.49,
+   "store": "Corner Produce & Pantry",
+   "onSale": false
+  },
+  {
+   "item": "mushrooms",
+   "name": "Cremini mushrooms",
+   "size": "8 oz",
+   "price": 3.29,
+   "store": "Corner Produce & Pantry",
+   "onSale": false
+  },
+  {
+   "item": "spinach",
+   "name": "Baby spinach",
+   "size": "5 oz",
+   "price": 3.49,
+   "store": "Corner Produce & Pantry",
+   "onSale": false
+  },
+  {
+   "item": "cheddar cheese",
+   "name": "Sharp cheddar",
+   "size": "8 oz",
+   "price": 4.49,
+   "store": "Valencia Market",
+   "onSale": false
+  },
+  {
+   "item": "bread",
+   "name": "Sourdough loaf",
+   "size": "1 each",
+   "price": 5.99,
+   "store": "Corner Produce & Pantry",
+   "onSale": false
+  },
+  {
+   "item": "salmon",
+   "name": "Salmon fillet",
+   "size": "1 lb",
+   "price": 13.99,
+   "store": "Valencia Market",
+   "onSale": false
+  }
+ ]
+}

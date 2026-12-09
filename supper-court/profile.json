@@ -1,0 +1,25 @@
+{
+  "recipient": "Sam",
+  "from": "your favorite roommate",
+  "note": "No more \"I don't know, what do you want?\" Tonight the court decides.",
+  "home": {
+    "label": "Mission District, San Francisco",
+    "searchArea": "Mission District, San Francisco, CA",
+    "zip": "94110",
+    "lat": 37.7596,
+    "lng": -122.4269
+  },
+  "timeZone": "America/Los_Angeles",
+  "likes": ["noodles", "anything spicy", "tacos", "dumplings"],
+  "dislikes": ["cilantro", "olives"],
+  "allergies": [],
+  "insideJokes": ["still owes the court one burrito from August"],
+  "modes": ["walk", "transit", "drive"],
+  "costs": {
+    "transitFareOneWay": 3.0,
+    "rideshareBase": 4.5,
+    "ridesharePerMile": 1.9,
+    "ridesharePerMinute": 0.45,
+    "rideshareMinimum": 9.0
+  }
+}
