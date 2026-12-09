@@ -2,7 +2,7 @@
 // Usage: APIFY_TOKEN=... node scripts/refresh.ts   (about $1-2 of Apify credits)
 import { readFileSync, writeFileSync } from 'node:fs';
 import { ApifyClient } from 'apify-client';
-import { haversineKm, estimateLeg, parseHourText, MODES, type Place, type Hours, type Leg, type Mode } from '../src/trips.ts';
+import { haversineKm, estimateLeg, parseHourText, legsFrom, MODES, type Place, type Hours } from '../src/trips.ts';
 
 const profile = JSON.parse(readFileSync(new URL('../profile.json', import.meta.url), 'utf8'));
 const token = process.env.APIFY_TOKEN;
@@ -54,42 +54,6 @@ function toPlace(r: MapsRow, kind: Place['kind']): Place | null {
     reviews: (r.reviews ?? []).filter(x => x.text).slice(0, 15).map(x => ({ stars: x.stars ?? 0, text: x.text!.slice(0, 400) })),
     trip: {},
   };
-}
-
-// "1 hr 5 min" -> 65; "12 mins" -> 12
-const minutesOf = (s?: string) => {
-  if (!s) return NaN;
-  const h = /(\d+)\s*h/.exec(s); const m = /(\d+)\s*min/.exec(s);
-  return (h ? Number(h[1]) * 60 : 0) + (m ? Number(m[1]) : 0) || NaN;
-};
-// "1.2 mi" | "800 ft" | "2.1 km" | "950 m" -> km
-const kmOf = (s?: string) => {
-  const m = /([\d.,]+)\s*(mi|ft|km|m)\b/.exec(s ?? '');
-  if (!m) return NaN;
-  const n = Number(m[1].replace(',', ''));
-  return { mi: n * 1.609, ft: n * 0.0003048, km: n, m: n / 1000 }[m[2] as 'mi']!;
-};
-const MODE_OF: Record<string, Mode> = { walking: 'walk', transit: 'transit', driving: 'drive' };
-
-// shortcut: the directions Actor documents its rows loosely; this reads the fields it lists and
-// falls back to estimates for anything missing. Check data/neighborhood.json after the first run.
-function legsFrom(row: any): Partial<Record<Mode, Leg>> {
-  const legs: Partial<Record<Mode, Leg>> = {};
-  for (const d of row?.directions ?? []) {
-    const mode = MODE_OF[String(d.travel_mode ?? '').toLowerCase()];
-    if (!mode || legs[mode]) continue;
-    const minutes = minutesOf(d.formatted_duration);
-    const km = kmOf(d.formatted_distance);
-    if (!Number.isFinite(minutes)) continue;
-    const lines = mode === 'transit'
-      ? (d.trips ?? []).map((t: any) => t.title ?? t.service_run_by?.name).filter(Boolean)
-      : [];
-    legs[mode] = {
-      minutes, km: Number.isFinite(km) ? Math.round(km * 10) / 10 : NaN,
-      summary: lines.length ? lines.slice(0, 3).join(' → ') : d.via ?? undefined,
-    };
-  }
-  return legs;
 }
 
 async function tripFor(p: Place): Promise<void> {
