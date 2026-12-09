@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  haversineKm, estimateLeg, parseHourText, openFor, roundTripCost, bestLeg, candidates, mapsLink, localClock, clockText,
+  haversineKm, estimateLeg, parseHourText, openFor, roundTripCost, bestLeg, candidates, mapsLink, localClock, clockText, legsFrom, perPerson,
   type Place, type Costs,
 } from '../src/trips.ts';
 
@@ -85,4 +85,26 @@ test('localClock reads the recipient time zone, clockText formats it', () => {
   assert.deepEqual(c, { day: 2, minutes: 19 * 60 + 30 });
   assert.equal(clockText(19 * 60 + 5), '7:05 PM');
   assert.equal(clockText(1440 + 30), '12:30 AM');
+});
+
+test('legsFrom reads a real directions row: detailed transit leg plus bare durations', () => {
+  const row = {
+    directions: [{ travel_mode: 'Transit', duration: 1652, distance: 4075, via: 'every 10 min',
+      trips: [{ travel_mode: 'Walking', title: 'Walk' }, { travel_mode: 'Transit', title: '49 North Point & Van Ness' }] }],
+    durations: [{ travel_mode: 'Driving', duration: 913 }, { travel_mode: 'Transit', duration: 1680 },
+      { travel_mode: 'Walking', duration: 3005 }, { travel_mode: 'Cycling', duration: 1295 }],
+  };
+  const legs = legsFrom(row);
+  assert.deepEqual(legs.transit, { minutes: 28, km: 4.1, summary: '49 North Point & Van Ness' });
+  assert.equal(legs.drive!.minutes, 15);
+  assert.ok(Number.isNaN(legs.drive!.km));
+  assert.equal(legs.walk!.minutes, 50);
+  assert.deepEqual(legsFrom(undefined), {});
+});
+
+test('perPerson reads price levels and ranges', () => {
+  assert.equal(perPerson('$10–20'), 15);
+  assert.equal(perPerson('$100+'), 100);
+  assert.equal(perPerson('$$'), 28);
+  assert.equal(perPerson(undefined), 28);
 });

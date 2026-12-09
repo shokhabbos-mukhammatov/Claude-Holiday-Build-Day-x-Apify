@@ -5,43 +5,61 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Supper Court</title>
   <meta name="description" content="A small court argues about your dinner: eat out or cook in, with real places, prices and travel times.">
-  <meta name="theme-color" content="#F4EDE1">
+  <meta name="theme-color" content="#B5212A">
   <link rel="icon" href="gavel.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kalam&family=League+Gothic&family=Libre+Franklin:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <a class="skip" href="#bench">Skip to the bench</a>
 
   <div class="gift" id="gift" role="dialog" aria-modal="true" aria-labelledby="gift-to">
-    <div class="gift__box" aria-hidden="true">
-      <div class="gift__lid"></div>
-      <div class="gift__body"></div>
-      <div class="gift__ribbon"></div>
+    <div class="stage" aria-hidden="true">
+      <div class="box3d">
+        <div class="face face--front"></div><div class="face face--back"></div>
+        <div class="face face--left"></div><div class="face face--right"></div>
+        <div class="face face--bottom"></div>
+        <div class="box3d__check slip"><p class="slip__head"><span>Reserved</span></p><p class="box3d__name" data-recipient>you</p></div>
+        <div class="lid">
+          <div class="lface lface--front"></div><div class="lface lface--back"></div>
+          <div class="lface lface--left"></div><div class="lface lface--right"></div>
+          <div class="lface lface--top"></div>
+          <div class="bow"><span></span><span></span></div>
+        </div>
+      </div>
+      <div class="stage__shadow"></div>
     </div>
-    <p class="gift__to" id="gift-to">For <span data-recipient>you</span></p>
-    <p class="gift__from">from <span data-from>a friend</span></p>
-    <p class="gift__note" data-note></p>
-    <button class="btn btn--primary btn--xl" id="open-gift" type="button">Open your gift</button>
+    <div class="gift__card">
+      <p class="gift__to" id="gift-to">For <span data-recipient>you</span></p>
+      <p class="gift__from">from <span data-from>a friend</span></p>
+      <p class="gift__note hand" data-note></p>
+      <button class="btn btn--primary btn--xl" id="open-gift" type="button">Open your gift</button>
+    </div>
   </div>
 
   <header class="top">
     <div class="wrap top__row">
-      <p class="mark"><img src="gavel.svg" alt="" width="28" height="28"> Supper Court</p>
+      <p class="mark"><img src="gavel.svg" alt="" width="26" height="26"> Supper Court</p>
       <p class="session" id="session" aria-live="polite">Not yet in session</p>
     </div>
   </header>
 
   <main class="wrap layout">
     <div class="col col--left">
-      <form class="bench" id="bench" aria-labelledby="bench-title">
+      <form class="slip bench" id="bench" aria-labelledby="bench-title">
+        <dl class="bench__strip">
+          <div><dt>Table</dt><dd>Home</dd></div>
+          <div><dt>Guests</dt><dd>One</dd></div>
+          <div><dt>Server</dt><dd>The court</dd></div>
+        </dl>
         <h1 class="bench__title" id="bench-title">The court will decide dinner, <span data-recipient>Your Honor</span>.</h1>
         <label class="field">
           <span class="field__label">How do you feel about dinner?</span>
-          <textarea id="mood" name="mood" rows="2" maxlength="200" placeholder="Tired, it's cold, $20, craving noodles"></textarea>
+          <textarea id="mood" name="mood" rows="3" maxlength="200" class="hand" placeholder="Tired, it's cold, $20, craving noodles"></textarea>
         </label>
         <fieldset class="field">
           <legend class="field__label">How are you getting around tonight?</legend>
@@ -57,7 +75,7 @@
           <span class="range-ends" aria-hidden="true"><span>Couch</span><span>Adventure</span></span>
         </label>
         <button class="btn btn--primary btn--xl btn--block" id="start" type="submit">Call the court to order</button>
-        <p class="pill pill--demo" id="demo" hidden></p>
+        <p class="stamp stamp--demo" id="demo" hidden></p>
       </form>
 
       <section class="map-card" aria-label="Map of tonight's options">
@@ -66,19 +84,43 @@
           <li><span class="dot dot--home"></span>Home</li>
           <li><span class="dot dot--tony"></span>Eat out</li>
           <li><span class="dot dot--nonna"></span>Groceries</li>
+          <li class="legend__hint">Tap a pin for details</li>
         </ul>
       </section>
     </div>
 
     <div class="col col--right">
-      <section class="court" aria-labelledby="court-title">
-        <h2 class="court__title" id="court-title">The debate</h2>
+      <div class="scene" id="scene" aria-hidden="true">
+        <div class="bubble" id="bubble"><p class="bubble__who"></p><p class="bubble__text"></p></div>
+        <svg class="links" id="links"></svg>
+        <ul class="cast">
+          <li data-speaker="mo"><img class="portrait" src="cast/mo.jpg" alt="" width="76" height="76"><span class="plate">Muni Mo</span></li>
+          <li data-speaker="tony"><img class="portrait" src="cast/tony.jpg" alt="" width="76" height="76"><span class="plate">Tony</span></li>
+          <li data-speaker="clerk" class="cast__clerk"><img class="scene__gavel" src="gavel.svg" alt=""><img class="portrait" src="cast/clerk.jpg" alt="" width="76" height="76"><span class="plate">The Clerk</span></li>
+          <li data-speaker="nonna"><img class="portrait" src="cast/nonna.jpg" alt="" width="76" height="76"><span class="plate">Nonna</span></li>
+          <li data-speaker="penny"><img class="portrait" src="cast/penny.jpg" alt="" width="76" height="76"><span class="plate">Penny</span></li>
+        </ul>
+        <div class="counter"></div>
+      </div>
+
+      <section class="slip court" aria-labelledby="court-title">
+        <p class="slip__head"><span id="court-title">The debate</span><span class="serial" data-serial></span></p>
         <p class="court__empty" id="court-empty">Tell the court how you feel, then call it to order. Muni Mo testifies about getting there, Tony argues for eating out, Nonna for cooking in, and Penny checks the bill.</p>
         <ol class="feed" id="feed" aria-live="polite"></ol>
       </section>
-      <section class="verdict" id="verdict" hidden aria-labelledby="verdict-title"></section>
+      <section class="slip verdict" id="verdict" hidden aria-labelledby="verdict-title"></section>
     </div>
   </main>
+
+  <footer class="wrap credits">
+    Cast photos from Pexels (cropped, <a href="https://www.pexels.com/license/">Pexels license</a>):
+    <a href="https://www.pexels.com/photo/man-riding-a-bus-18889487/">Muni Mo</a>,
+    <a href="https://www.pexels.com/photo/confident-young-ethnic-man-with-blazer-over-shoulder-standing-on-street-5750777/">Takeout Tony</a>,
+    <a href="https://www.pexels.com/photo/happy-elderly-woman-wearing-sunglasses-12085669/">Chef Nonna</a>,
+    <a href="https://www.pexels.com/photo/photo-of-woman-wearing-eyeglasses-3184405/">Penny</a>,
+    <a href="https://www.pexels.com/photo/elderly-man-wearing-a-hat-and-a-waistcoat-with-a-bow-tie-19207574/">the Clerk</a>.
+    The people pictured are stock models, not the characters.
+  </footer>
 
   <form class="objection" id="objection" hidden>
     <div class="wrap objection__row">
@@ -90,7 +132,7 @@
 
   <template id="turn-tpl">
     <li class="turn">
-      <span class="avatar" aria-hidden="true"></span>
+      <img class="portrait portrait--sm" src="" alt="" width="44" height="44">
       <div class="turn__body">
         <p class="turn__who"><span class="turn__name"></span> <span class="turn__role"></span></p>
         <p class="turn__text"></p>

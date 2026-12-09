@@ -20,17 +20,17 @@ npm install
 npm start            # http://localhost:3000
 ```
 
-Without Anthropic credentials, the app runs a scripted demo debate on fictional sample places. A label on the page says so. To run real debates, sign in first:
+`npm start` and `npm run refresh` read a `.env` file in this folder if there is one (it is git-ignored). Without Anthropic credentials, the app runs a scripted demo debate on fictional sample places. A label on the page says so. To run real debates, sign in first:
 
 ```bash
-ant auth login       # or: export ANTHROPIC_API_KEY=...
+ant auth login       # or put ANTHROPIC_API_KEY=... in a .env file here
 npm start
 ```
 
 ## Make it theirs
 
 1. Edit `profile.json`. Set the name, the sender, the note, the home area, coordinates and ZIP, likes, dislikes, allergies, inside jokes, usual ways to get around, the transit fare and the rideshare rates.
-2. Pull their real neighborhood from Apify. One run costs about $1 to $2 of credits. Run it once a week.
+2. Pull their real neighborhood from Apify. One run costs about $1 to $2 of credits. On a free Apify account the directions Actor stops after $1 a month (about one run); after that, trips fall back to straight-line estimates marked "estimate".
 
    ```bash
    APIFY_TOKEN=... npm run refresh
@@ -54,6 +54,6 @@ npm start
 
 ## Deploy
 
-Use a Node host that keeps a response open for streaming, such as Render or Railway. Set `ANTHROPIC_API_KEY` on the host. `data/neighborhood.json` ships with the app, so the host never needs the Apify token.
+Deploy on Railway: create a service from this GitHub repo, set its root directory to `supper-court`, and add `ANTHROPIC_API_KEY` as a variable. Optional: `MAPBOX_TOKEN` (a public `pk.` token, URL-restricted to your domain) switches the map to Mapbox; without it the map uses the keyless OPNVKarte transit map. `railway.json` sets the start command and health check. `data/neighborhood.json` ships with the app, so the host never needs the Apify token.
 
 The design rules are in `DESIGN.md`.

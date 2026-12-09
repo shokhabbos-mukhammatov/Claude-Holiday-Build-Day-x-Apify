@@ -161,3 +161,28 @@ export function clockText(minutes: number): string {
   const h = Math.floor(m / 60);
   return `${((h + 11) % 12) + 1}:${String(m % 60).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`;
 }
+
+// Reads one johnvc/google-maps-directions-api row (travel_mode "best"). Durations are seconds, distances meters.
+// "best" details the winning mode in directions[]; the other modes only come as bare durations[].
+const MODE_OF: Record<string, Mode> = { walking: 'walk', transit: 'transit', driving: 'drive' };
+export function legsFrom(row: any): Partial<Record<Mode, Leg>> {
+  const legs: Partial<Record<Mode, Leg>> = {};
+  for (const d of [...(row?.directions ?? []), ...(row?.durations ?? [])]) {
+    const mode = MODE_OF[String(d.travel_mode ?? '').toLowerCase()];
+    if (!mode || legs[mode] || !(d.duration > 0)) continue;
+    const lines = (d.trips ?? []).filter((t: any) => t.travel_mode === 'Transit').map((t: any) => t.title).filter(Boolean);
+    legs[mode] = {
+      minutes: Math.round(d.duration / 60),
+      km: d.distance > 0 ? Math.round(d.distance / 100) / 10 : NaN, // NaN: refresh fills in an estimated distance
+      summary: lines.length ? lines.slice(0, 3).join(' → ') : d.via,
+    };
+  }
+  return legs;
+}
+
+// Food cost per person from Google's price field: "$$" levels or ranges such as "$10–20" and "$100+".
+const PRICE_LEVEL: Record<string, number> = { $: 15, $$: 28, $$$: 55, $$$$: 90 };
+export function perPerson(price?: string): number {
+  const n = (price?.match(/\d+/g) ?? []).map(Number);
+  return n.length ? Math.round(n.reduce((a, b) => a + b) / n.length) : PRICE_LEVEL[price ?? '$$'] ?? 25;
+}

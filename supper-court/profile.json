@@ -1,19 +1,18 @@
 {
-  "recipient": "Sam",
-  "from": "your favorite roommate",
-  "note": "No more \"I don't know, what do you want?\" Tonight the court decides.",
+  "recipient": "Alex",
+  "from": "the friend who always says \"I'm fine with anything\"",
+  "note": "You've been picking dinner for everyone all year. Tonight you just rule on it. Court is in session whenever you're hungry.",
   "home": {
-    "label": "Mission District, San Francisco",
-    "searchArea": "Mission District, San Francisco, CA",
+    "label": "Valencia St, Mission District, San Francisco",
     "zip": "94110",
-    "lat": 37.7596,
-    "lng": -122.4269
+    "lat": 37.7587,
+    "lng": -122.4216
   },
   "timeZone": "America/Los_Angeles",
-  "likes": ["noodles", "anything spicy", "tacos", "dumplings"],
-  "dislikes": ["cilantro", "olives"],
+  "likes": ["ramen", "pho", "tacos al pastor", "dumplings", "anything with chili crisp"],
+  "dislikes": ["cilantro", "mushrooms", "long lines"],
   "allergies": [],
-  "insideJokes": ["still owes the court one burrito from August"],
+  "insideJokes": ["once waited 50 minutes for brunch and then ordered toast"],
   "modes": ["walk", "transit", "drive"],
   "costs": {
     "transitFareOneWay": 3.0,

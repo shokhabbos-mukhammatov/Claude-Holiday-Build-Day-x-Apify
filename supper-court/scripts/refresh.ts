@@ -2,13 +2,15 @@
 // Usage: APIFY_TOKEN=... node scripts/refresh.ts   (about $1-2 of Apify credits)
 import { readFileSync, writeFileSync } from 'node:fs';
 import { ApifyClient } from 'apify-client';
-import { haversineKm, estimateLeg, parseHourText, MODES, type Place, type Hours, type Leg, type Mode } from '../src/trips.ts';
+import { haversineKm, estimateLeg, parseHourText, legsFrom, MODES, type Place, type Hours } from '../src/trips.ts';
 
 const profile = JSON.parse(readFileSync(new URL('../profile.json', import.meta.url), 'utf8'));
 const token = process.env.APIFY_TOKEN;
 if (!token) throw new Error('Set APIFY_TOKEN (Apify console > Settings > API & Integrations).');
 const apify = new ApifyClient({ token });
 const home = profile.home;
+// A circle around home: locationQuery alone spreads results across the whole city.
+const near = (radiusKm: number) => ({ customGeolocation: { type: 'Point', coordinates: [home.lng, home.lat], radiusKm } });
 
 const STAPLES = ['rice', 'ramen noodles', 'spaghetti', 'eggs', 'chicken thighs', 'tofu', 'ground beef', 'onion', 'garlic',
   'green onions', 'ginger', 'tomatoes', 'bell pepper', 'broccoli', 'spinach', 'lime', 'tortillas', 'black beans',
@@ -51,45 +53,9 @@ function toPlace(r: MapsRow, kind: Place['kind']): Place | null {
     lat: r.location.lat, lng: r.location.lng,
     rating: r.totalScore ?? undefined, reviewsCount: r.reviewsCount ?? undefined, price: r.price ?? undefined,
     url: r.url, hours: toHours(r.openingHours),
-    reviews: (r.reviews ?? []).filter(x => x.text).slice(0, 15).map(x => ({ stars: x.stars ?? 0, text: x.text!.slice(0, 400) })),
+    reviews: (r.reviews ?? []).filter(x => x.text).slice(0, 15).map(x => ({ stars: x.stars ?? 0, text: x.text!.replace(/<[^>]+>/g, ' ').slice(0, 400) /* reviews arrive with <br> tags */ })),
     trip: {},
   };
-}
-
-// "1 hr 5 min" -> 65; "12 mins" -> 12
-const minutesOf = (s?: string) => {
-  if (!s) return NaN;
-  const h = /(\d+)\s*h/.exec(s); const m = /(\d+)\s*min/.exec(s);
-  return (h ? Number(h[1]) * 60 : 0) + (m ? Number(m[1]) : 0) || NaN;
-};
-// "1.2 mi" | "800 ft" | "2.1 km" | "950 m" -> km
-const kmOf = (s?: string) => {
-  const m = /([\d.,]+)\s*(mi|ft|km|m)\b/.exec(s ?? '');
-  if (!m) return NaN;
-  const n = Number(m[1].replace(',', ''));
-  return { mi: n * 1.609, ft: n * 0.0003048, km: n, m: n / 1000 }[m[2] as 'mi']!;
-};
-const MODE_OF: Record<string, Mode> = { walking: 'walk', transit: 'transit', driving: 'drive' };
-
-// shortcut: the directions Actor documents its rows loosely; this reads the fields it lists and
-// falls back to estimates for anything missing. Check data/neighborhood.json after the first run.
-function legsFrom(row: any): Partial<Record<Mode, Leg>> {
-  const legs: Partial<Record<Mode, Leg>> = {};
-  for (const d of row?.directions ?? []) {
-    const mode = MODE_OF[String(d.travel_mode ?? '').toLowerCase()];
-    if (!mode || legs[mode]) continue;
-    const minutes = minutesOf(d.formatted_duration);
-    const km = kmOf(d.formatted_distance);
-    if (!Number.isFinite(minutes)) continue;
-    const lines = mode === 'transit'
-      ? (d.trips ?? []).map((t: any) => t.title ?? t.service_run_by?.name).filter(Boolean)
-      : [];
-    legs[mode] = {
-      minutes, km: Number.isFinite(km) ? Math.round(km * 10) / 10 : NaN,
-      summary: lines.length ? lines.slice(0, 3).join(' → ') : d.via ?? undefined,
-    };
-  }
-  return legs;
 }
 
 async function tripFor(p: Place): Promise<void> {
@@ -98,6 +64,8 @@ async function tripFor(p: Place): Promise<void> {
       start_coords: `${home.lat},${home.lng}`, end_coords: `${p.lat},${p.lng}`, travel_mode: 'best', distance_unit: 'miles',
     });
     p.trip = legsFrom(row);
+    // An empty row usually means the Actor's free monthly allowance ran out: say so instead of quietly estimating.
+    if (!Object.keys(p.trip).length) console.warn(`  no directions for ${p.name}, using estimates`);
   } catch (e) {
     console.warn(`  directions failed for ${p.name}: ${(e as Error).message}`);
   }
@@ -111,11 +79,11 @@ async function tripFor(p: Place): Promise<void> {
 
 const [restaurantRows, groceryRows, priceRows] = await Promise.all([
   run<MapsRow>('compass/crawler-google-places', {
-    searchStringsArray: ['restaurants'], locationQuery: home.searchArea, maxCrawledPlacesPerSearch: 25,
+    searchStringsArray: ['restaurants'], ...near(1.5), maxCrawledPlacesPerSearch: 25,
     language: 'en', skipClosedPlaces: true, maxReviews: 15,
   }),
   run<MapsRow>('compass/crawler-google-places', {
-    searchStringsArray: ['grocery store'], locationQuery: home.searchArea, maxCrawledPlacesPerSearch: 5, language: 'en',
+    searchStringsArray: ['grocery store'], ...near(2), maxCrawledPlacesPerSearch: 5, language: 'en',
   }),
   run<any>('yugenox/instacart-grocery-scraper', {
     locations: [home.zip], mode: 'search', searchTerms: STAPLES, maxItemsPerSearch: 3, maxStoresPerLocation: 3,

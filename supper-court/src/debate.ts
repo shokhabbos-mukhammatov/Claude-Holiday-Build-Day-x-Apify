@@ -1,7 +1,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 import Anthropic from '@anthropic-ai/sdk';
 import {
-  candidates, localClock, clockText, mapsLink, roundTripCost,
+  candidates, localClock, clockText, mapsLink, roundTripCost, perPerson,
   type Candidate, type Clock, type Costs, type Mode, type Place, type Weather,
 } from './trips.ts';
 import { CAST, CLERK, SYSTEM, VERDICT_SCHEMA, type Speaker } from './prompts.ts';
@@ -39,7 +39,6 @@ export async function fetchWeather(lat: number, lng: number): Promise<Weather> {
   }
 }
 
-const PER_PERSON: Record<string, number> = { $: 15, $$: 28, $$$: 55, $$$$: 90 };
 const MODE_WORD: Record<Mode, string> = { walk: 'walk', transit: 'Muni/BART', drive: 'rideshare' };
 
 function legText(c: Candidate): string {
@@ -61,8 +60,14 @@ type Case = {
 export function buildCase(input: DebateInput, weather: Weather, now = new Date()): Case {
   const clock = localClock(now, profile.timeZone);
   const filter = { modes: input.modes, maxMinutes: input.maxMinutes, clock, weather, costs: profile.costs as Costs };
-  const restaurants = candidates(data.places, 'restaurant', filter).slice(0, 5);
-  const stores = candidates(data.places, 'grocery', filter).slice(0, 2);
+  // Candidates come closest first. Move places that match the mood ("noodles" finds the noodle shop) and stores
+  // with scraped prices to the front, so the closest door doesn't win by default.
+  const words = (input.mood.toLowerCase().match(/[a-z]{4,}/g) ?? []).map(w => w.replace(/e?s$/, ''));
+  const fits = (p: Place) => words.some(w => `${p.name} ${p.category} ${p.reviews?.map(r => r.text).join(' ')}`.toLowerCase().includes(w));
+  const priced = (s: Place) => data.groceries.some(g => s.name.toLowerCase().includes(g.store.toLowerCase().split(' ')[0]));
+  const first = <T,>(xs: T[], ok: (x: T) => boolean) => [...xs.filter(ok), ...xs.filter(x => !ok(x))];
+  const restaurants = first(candidates(data.places, 'restaurant', filter), fits).slice(0, 5);
+  const stores = first(candidates(data.places, 'grocery', filter), priced).slice(0, 2);
   const judge = `The Judge: ${profile.recipient}. Mood tonight: "${input.mood || 'no comment'}".
 Likes: ${profile.likes.join(', ') || 'anything'}. Dislikes: ${profile.dislikes.join(', ') || 'none'}. Allergies: ${profile.allergies.join(', ') || 'none'}.
 Getting around tonight by: ${input.modes.map(m => MODE_WORD[m]).join(', ')}; at most ${input.maxMinutes} minutes each way.
@@ -73,11 +78,12 @@ It is ${clockText(clock.minutes)}. Weather: ${weather?.summary ?? 'unknown'}.`;
   const shops = stores.map(s => `- ${s.name}: ${legText(s)}; ${closesText(s, clock)}.`).join('\n');
   const groceries = data.groceries
     .filter(g => stores.some(s => s.name.toLowerCase().includes(g.store.toLowerCase().split(' ')[0])))
+    .filter((g, _, all) => !all.some(o => o.item === g.item && o.price < g.price)) // cheapest row per staple keeps the prompt small
     .map(g => `${g.name} ${g.size} $${g.price.toFixed(2)} at ${g.store}`).join('; ');
   const allLegs = [...restaurants, ...stores].map(c =>
     `- ${c.name}: ${input.modes.map(m => c.trip[m] ? `${MODE_WORD[m]} ${c.trip[m]!.minutes} min` : '').filter(Boolean).join(', ')}; ${closesText(c, clock)}`).join('\n');
   const costTable = [
-    ...restaurants.map(r => `- Eat out at ${r.name}: food about $${PER_PERSON[r.price ?? '$$'] ?? 25} per person (estimate from price level ${r.price ?? 'unknown'}) + trip $${r.roundTripCost.toFixed(2)} round trip by ${MODE_WORD[r.mode]}${r.mode === 'drive' ? ' (estimate)' : ''}`),
+    ...restaurants.map(r => `- Eat out at ${r.name}: food about $${perPerson(r.price)} per person (estimate from price level ${r.price ?? 'unknown'}) + trip $${r.roundTripCost.toFixed(2)} round trip by ${MODE_WORD[r.mode]}${r.mode === 'drive' ? ' (estimate)' : ''}`),
     ...stores.map(s => `- Cook in, shopping at ${s.name}: groceries priced below + trip $${s.roundTripCost.toFixed(2)} round trip by ${MODE_WORD[s.mode]}`),
   ].join('\n');
 
@@ -119,6 +125,7 @@ async function speak(speaker: Exclude<Speaker, 'clerk'>, c: Case, transcript: Tu
       }
     }
     const final = await stream.finalMessage();
+    console.log(`usage ${speaker}: ${final.usage.input_tokens} in, ${final.usage.output_tokens} out`);
     if (final.stop_reason === 'refusal') text ||= '(declined to testify)';
   }
   emit('turn-end', { speaker });
@@ -140,6 +147,7 @@ async function rule(c: Case, input: DebateInput, transcript: Turn[], signal: Abo
     system: CLERK,
     messages: [{ role: 'user', content: `Judge's mood: "${input.mood}"\n\nCandidates:\n${list}\n\nGrocery prices: ${c.evidence.nonna.split('Grocery prices: ')[1]}\n\nDEBATE\n${transcriptText(transcript)}` }],
   }, { signal });
+  console.log(`usage clerk: ${res.usage.input_tokens} in, ${res.usage.output_tokens} out`);
   const block = res.content.find(b => b.type === 'text');
   if (res.stop_reason === 'refusal' || !block || block.type !== 'text') throw new Error('The clerk could not write a ruling.');
   return JSON.parse(block.text);
@@ -148,6 +156,8 @@ async function rule(c: Case, input: DebateInput, transcript: Turn[], signal: Abo
 // The verdict card: model picks, code supplies every fact about getting there.
 function card(v: Verdict, c: Case) {
   const place = [...c.restaurants, ...c.stores].find(p => p.id === v.placeId) ?? (v.side === 'eat_out' ? c.restaurants[0] : c.stores[0]);
+  // The place decides the side, so a store is never ruled "eat out" and a restaurant never "cook in".
+  v = { ...v, side: c.stores.includes(place) ? 'cook_in' : 'eat_out' };
   const shopAndCook = v.side === 'cook_in' ? 15 + 30 : 0; // shortcut: flat shopping + cooking time
   return {
     ...v,
@@ -193,7 +203,8 @@ const fare = (c: Candidate) => c.roundTripCost ? `$${c.roundTripCost.toFixed(2)}
 
 function demoLine(speaker: Exclude<Speaker, 'clerk'>, c: Case): string {
   const r = c.restaurants[0], s = c.stores[0], r2 = c.restaurants[1];
-  const quote = r?.reviews?.[0] ? `"${r.reviews[0].text}"` : 'the reviews are kind';
+  const best = r?.reviews?.length ? r.reviews.reduce((a, b) => (b.stars > a.stars ? b : a)) : null; // Tony quotes his best review
+  const quote = best ? `"${best.text}"` : 'the reviews are kind';
   const wet = c.weather?.raining ? 'It is raining, so every walk counts double. ' : '';
   switch (speaker) {
     case 'mo': return r
@@ -206,7 +217,7 @@ function demoLine(speaker: Exclude<Speaker, 'clerk'>, c: Case): string {
       ? `Fresh noodles, chili crisp, green onions, an egg. ${s.name} is ${s.leg.minutes} minutes away. Twenty minutes at the stove and it is yours, made the way you like it, no cilantro.`
       : `No store fits tonight, Your Honor. Even Nonna cannot cook air.`;
     case 'penny': return r && s
-      ? `Tony's plan is about $${PER_PERSON[r.price ?? '$$'] ?? 25} for food plus ${fare(r)} to get there. Nonna's groceries come to about $13 plus ${fare(s)}. Nonna wins on money. Tony wins on effort. Those food prices are estimates.`
+      ? `Tony's plan is about $${perPerson(r.price)} for food plus ${fare(r)} to get there. Nonna's groceries come to about $13 plus ${fare(s)}. Nonna wins on money. Tony wins on effort. Those food prices are estimates.`
       : `With one side empty, the cost question answers itself.`;
   }
 }
@@ -215,5 +226,5 @@ function demoVerdict(c: Case, input: DebateInput): Verdict {
   const cook = (/cook|home|cheap|broke|save|budget/i.test(input.mood) && c.stores.length) || !c.restaurants.length;
   return cook
     ? { side: 'cook_in', placeId: c.stores[0].id, dish: 'Chili crisp noodles with a jammy egg', items: ['Fresh ramen noodles', 'Chili crisp', 'Green onions', 'Eggs'], foodCost: 13, decidingPoints: ['Cheapest option tonight', 'Store is close and open'], confidence: 'medium', ruling: 'The court sends you home to cook, with chili crisp as counsel.' }
-    : { side: 'eat_out', placeId: c.restaurants[0].id, dish: c.restaurants[0].reviews?.[0] ? `What the regulars order: "${c.restaurants[0].reviews[0].text}"` : 'What the regulars order', items: ['One main for you', 'One spicy plate to share'], foodCost: PER_PERSON[c.restaurants[0].price ?? '$$'] ?? 25, decidingPoints: ['Close and open on arrival', 'Matches the mood'], confidence: 'medium', ruling: `The court rules for ${c.restaurants[0].name}. Leave the dishes for another night.` };
+    : { side: 'eat_out', placeId: c.restaurants[0].id, dish: 'Whatever the regulars order', items: ['One main for you', 'One spicy plate to share'], foodCost: perPerson(c.restaurants[0].price), decidingPoints: ['Close and open on arrival', 'Matches the mood'], confidence: 'medium', ruling: `The court rules for ${c.restaurants[0].name}. Leave the dishes for another night.` };
 }
