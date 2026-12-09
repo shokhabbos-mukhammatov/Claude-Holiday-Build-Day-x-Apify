@@ -203,7 +203,8 @@ const fare = (c: Candidate) => c.roundTripCost ? `$${c.roundTripCost.toFixed(2)}
 
 function demoLine(speaker: Exclude<Speaker, 'clerk'>, c: Case): string {
   const r = c.restaurants[0], s = c.stores[0], r2 = c.restaurants[1];
-  const quote = r?.reviews?.[0] ? `"${r.reviews[0].text}"` : 'the reviews are kind';
+  const best = r?.reviews?.length ? r.reviews.reduce((a, b) => (b.stars > a.stars ? b : a)) : null; // Tony quotes his best review
+  const quote = best ? `"${best.text}"` : 'the reviews are kind';
   const wet = c.weather?.raining ? 'It is raining, so every walk counts double. ' : '';
   switch (speaker) {
     case 'mo': return r
@@ -225,5 +226,5 @@ function demoVerdict(c: Case, input: DebateInput): Verdict {
   const cook = (/cook|home|cheap|broke|save|budget/i.test(input.mood) && c.stores.length) || !c.restaurants.length;
   return cook
     ? { side: 'cook_in', placeId: c.stores[0].id, dish: 'Chili crisp noodles with a jammy egg', items: ['Fresh ramen noodles', 'Chili crisp', 'Green onions', 'Eggs'], foodCost: 13, decidingPoints: ['Cheapest option tonight', 'Store is close and open'], confidence: 'medium', ruling: 'The court sends you home to cook, with chili crisp as counsel.' }
-    : { side: 'eat_out', placeId: c.restaurants[0].id, dish: c.restaurants[0].reviews?.[0] ? `What the regulars order: "${c.restaurants[0].reviews[0].text}"` : 'What the regulars order', items: ['One main for you', 'One spicy plate to share'], foodCost: perPerson(c.restaurants[0].price), decidingPoints: ['Close and open on arrival', 'Matches the mood'], confidence: 'medium', ruling: `The court rules for ${c.restaurants[0].name}. Leave the dishes for another night.` };
+    : { side: 'eat_out', placeId: c.restaurants[0].id, dish: 'Whatever the regulars order', items: ['One main for you', 'One spicy plate to share'], foodCost: perPerson(c.restaurants[0].price), decidingPoints: ['Close and open on arrival', 'Matches the mood'], confidence: 'medium', ruling: `The court rules for ${c.restaurants[0].name}. Leave the dishes for another night.` };
 }

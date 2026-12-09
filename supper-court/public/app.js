@@ -1,6 +1,5 @@
 // Supper Court front end. Every server value is set with textContent; only https links are used.
 const $ = s => document.querySelector(s);
-const INITIALS = { mo: 'MM', tony: 'TT', nonna: 'CN', penny: 'P', clerk: 'C', judge: 'J' };
 const MODE_WORD = { walk: 'Walk', transit: 'Muni/BART', drive: 'Rideshare' };
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -31,6 +30,9 @@ if (!profile) {
 document.querySelectorAll('[data-recipient]').forEach(el => { el.textContent = profile.recipient; });
 document.querySelectorAll('[data-from]').forEach(el => { el.textContent = profile.from; });
 document.querySelectorAll('[data-note]').forEach(el => { el.textContent = profile.note; });
+// A check number for flavor: the last four digits of minutes since the epoch.
+const serial = () => `No ${String(Math.floor(Date.now() / 60000) % 10000).padStart(4, '0')}`;
+document.querySelectorAll('[data-serial]').forEach(el => { el.textContent = serial(); });
 document.querySelectorAll('#modes .chip').forEach(chip => {
   chip.setAttribute('aria-pressed', String(profile.modes.includes(chip.dataset.mode)));
   chip.addEventListener('click', () => chip.setAttribute('aria-pressed', String(chip.getAttribute('aria-pressed') !== 'true')));
@@ -97,7 +99,6 @@ let current = null;
 function addTurn(speaker, name, role, text = '') {
   const li = $('#turn-tpl').content.firstElementChild.cloneNode(true);
   li.dataset.speaker = speaker;
-  li.querySelector('.avatar').textContent = INITIALS[speaker] ?? '?';
   li.querySelector('.turn__name').textContent = name;
   li.querySelector('.turn__role').textContent = role;
   li.querySelector('.turn__text').textContent = text;
@@ -201,35 +202,55 @@ function el(tag, cls, text) {
   if (text != null) n.textContent = text;
   return n;
 }
-function fact(label, value) {
-  const d = el('div', 'fact');
-  d.append(el('dt', null, label), el('dd', null, value));
-  return d;
+const money = n => (n ? `$${n.toFixed(2)}` : 'free');
+function row(item, amount, sub, hand) {
+  const tr = el('tr');
+  const td = el('td', hand ? 'hand' : null, item);
+  if (sub) td.append(el('span', 'ticket__sub', sub));
+  tr.append(td, el('td', null, amount));
+  return tr;
 }
 
 function showVerdict(v) {
   const box = $('#verdict');
   box.replaceChildren();
+  const top = el('p', 'slip__head');
+  top.append(el('span', null, 'Guest check'), el('span', 'serial', serial()));
   const head = el('div', 'verdict__head');
   const gavel = el('img', 'verdict__gavel');
   gavel.src = 'gavel.svg'; gavel.alt = '';
   const title = el('h2', 'verdict__ruling', v.ruling);
   title.id = 'verdict-title';
   head.append(gavel, title);
-  const side = el('span', `side side--${v.side}`, v.side === 'eat_out' ? 'Eat out' : 'Cook in');
+  const side = el('p', `stamp stamp--${v.side}`, v.side === 'eat_out' ? 'Eat out' : 'Cook in');
   const place = el('p', 'verdict__place', v.side === 'eat_out' ? v.place.name : `Shop at ${v.place.name}`);
-  const dish = el('p', 'verdict__dish', v.dish);
-  const items = el('ul', 'verdict__items');
-  for (const it of v.items) items.append(el('li', null, it));
+  const dish = el('p', 'verdict__dish hand', v.dish);
 
-  const facts = el('dl', 'facts');
+  // The ticket: what to order or buy, the trip, the food estimate, and the total.
   const how = v.trip.mode === 'transit' && v.trip.summary ? `Muni/BART, ${v.trip.summary}` : MODE_WORD[v.trip.mode];
-  facts.append(
-    fact('Getting there', `${v.trip.minutes} min, ${how}`),
-    fact('Leave by', v.trip.leaveBy),
-    fact(v.side === 'cook_in' ? 'Dinner ready' : 'Arrive', v.side === 'cook_in' ? v.readyAt : v.trip.arriveAt),
-    fact('All in', `about $${v.totalCost.toFixed(0)}`),
+  const ticket = el('table', 'ticket');
+  const thead = el('thead');
+  const hr = el('tr');
+  hr.append(el('th', null, v.side === 'cook_in' ? 'To buy' : 'To order'), el('th', null, 'Amount'));
+  thead.append(hr);
+  const body = el('tbody');
+  for (const it of v.items) body.append(row(it, '', null, true));
+  body.append(
+    row(v.side === 'cook_in' ? 'Groceries, about' : 'Food, about', `$${v.foodCost.toFixed(0)}`),
+    row('Round trip', money(v.trip.roundTripCost), `${v.trip.minutes} min each way, ${how}${v.trip.estimate ? ' (estimate)' : ''}`),
   );
+  const foot = el('tfoot');
+  const total = el('tr');
+  total.append(el('th', null, 'Total'), el('td', null, `about $${v.totalCost.toFixed(0)}`));
+  foot.append(total);
+  ticket.append(thead, body, foot);
+
+  const times = el('dl', 'times');
+  for (const [label, value] of [['Leave by', v.trip.leaveBy], v.side === 'cook_in' ? ['Dinner ready', v.readyAt] : ['Arrive', v.trip.arriveAt]]) {
+    const d = el('div');
+    d.append(el('dt', null, label), el('dd', null, value));
+    times.append(d);
+  }
 
   const points = el('ul', 'points');
   for (const p of v.decidingPoints) points.append(el('li', null, p));
@@ -245,30 +266,12 @@ function showVerdict(v) {
   again.addEventListener('click', () => { window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' }); $('#mood').focus(); });
   actions.append(again);
 
-  const notes = [];
-  if (v.trip.estimate) notes.push('Travel time is an estimate.');
-  notes.push(`Round trip ${v.trip.roundTripCost ? `$${v.trip.roundTripCost.toFixed(2)}` : 'free'}; food about $${v.foodCost.toFixed(0)}. Confidence: ${v.confidence}.`);
-
-  box.append(head, side, place, dish, items, facts, points, actions, el('p', 'note', notes.join(' ')));
+  box.append(top, head, side, place, dish, ticket, times, points, actions, el('p', 'note', `The court's confidence: ${v.confidence}.`));
   box.hidden = false;
   box.classList.remove('verdict--enter');
   void box.offsetWidth;
   box.classList.add('verdict--enter');
   $('#session').textContent = 'Court is adjourned';
   markers.get(v.place.id)?.getElement()?.querySelector('.pin')?.classList.add('pin--winner');
-  if (!reduced) { confetti(box); box.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
-}
-
-function confetti(box) {
-  const colors = ['#B8402B', '#3F6B2E', '#B08A3E', '#2F5D8A'];
-  for (let i = 0; i < 36; i++) {
-    const c = el('span', 'confetti');
-    c.style.left = `${Math.random() * 100}%`;
-    c.style.background = colors[i % colors.length];
-    c.style.setProperty('--dx', `${(Math.random() - .5) * 160}px`);
-    c.style.setProperty('--rot', `${Math.random() * 720 - 360}deg`);
-    c.style.animationDelay = `${Math.random() * 200}ms`;
-    box.append(c);
-    setTimeout(() => c.remove(), 2000);
-  }
+  if (!reduced) box.scrollIntoView({ block: 'start', behavior: 'smooth' });
 }

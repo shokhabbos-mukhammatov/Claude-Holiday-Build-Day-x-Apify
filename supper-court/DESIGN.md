@@ -1,101 +1,85 @@
 ---
-version: 1
+version: 2
 name: Supper Court
 description: >-
-  A cozy holiday courtroom on a phone. Parchment ground, walnut bench, brass details, and four counsel
-  each with one accent colour. A serif speaks for the court (wordmark, ruling); a friendly sans carries the
-  debate. Warm, a little theatrical, never a dashboard.
+  A diner guest check. Printed forest-green ink on pale green check stock, pencil entries in a hand face,
+  carbon red for the check number and the total. The bench is a fresh check, the debate is written line by line
+  on it, and the verdict tears off the pad as a filled-in check.
 
 colors:
-  parchment: "#F4EDE1"     # page ground
-  paper: "#FBF7F0"         # cards
-  walnut: "#3B2618"        # bench panel, primary button
-  walnut-soft: "#5A3A26"
-  ink: "#2A211B"           # text
-  muted: "#6E5E50"         # secondary text (AA on parchment)
-  hairline: "#E2D6C3"
-  brass: "#B08A3E"         # rules, focus ring on dark
-  tony: "#B8402B"          # tomato: counsel for eating out
-  nonna: "#3F6B2E"         # basil: counsel for cooking in
-  penny: "#8A6614"         # brass, darkened for text contrast
-  mo: "#2F5D8A"            # transit blue: the witness
-  clerk: "#2A211B"
+  check: "#E3ECD9"        # page ground: guest-check stock
+  slip: "#F4F7EE"         # one sheet of the pad: bench, map card, verdict, gift
+  print: "#1D4A37"        # printed ink: headers, rules, labels, primary button, objection bar
+  print-soft: "#2A604A"   # hover of print
+  rule: "#A9C2AF"         # printed hairlines (decoration only, never text)
+  graphite: "#22261F"     # text
+  muted: "#4A5850"        # secondary text, 6.2:1 on check
+  carbon: "#B8301F"       # check number, total, slider thumb, focus ring, Object button
+  tony: "#B8301F"         # counsel for eating out
+  nonna: "#2F6B24"        # counsel for cooking in
+  penny: "#8A5E00"        # cost cross-examiner
+  mo: "#1D5690"           # the witness, Muni blue
 
 typography:
-  display: { fontFamily: "Fraunces, Georgia, serif", weights: [600, 700], use: "wordmark, ruling, section titles" }
-  body: { fontFamily: "Figtree, system-ui, sans-serif", weights: [400, 500, 600], use: "everything else" }
-  scale: { ruling: 28px/1.2, title: 22px/1.25, name: 15px/1.3, body: 16px/1.5, small: 13px/1.4 }
+  display: { fontFamily: "League Gothic", use: "wordmark, headings, speaker names, buttons, check header, total" }
+  body: { fontFamily: "Libre Franklin", weights: [400, 500, 600, 700], use: "debate text, labels, data" }
+  hand: { fontFamily: "Kalam", use: "what a person writes on the check: the mood, the order lines, times, the note, objections" }
+  labels: "Libre Franklin 600, 11px, uppercase, 0.08em tracking, print colour: only the printed field names of the check"
 
-radius: { card: 14px, chip: 999px, button: 12px }
-space: [4, 8, 12, 16, 24, 32, 48]
+radius: { slip: 2px, control: 4px }
+space: [4, 8, 12, 16, 20, 24, 40]
 motion:
   ease: "cubic-bezier(.2,.8,.2,1)"
-  enter: "cubic-bezier(.22,1,.36,1)"
-  hover: 150ms in, 120ms out; press 90ms
+  out: "cubic-bezier(.16,1,.3,1)"
 ---
 
 ## Overview
 
-Supper Court is a gift. One person opens it, and a small court argues about their dinner. The look is a courtroom
-in December, with warm wood and paper. Each character owns one colour. That colour marks the character's turns in
-the feed, pins on the map and side of the verdict.
+Supper Court is a gift: one person opens it and a small court argues about their dinner. The interface is the order
+pad from a diner. Everything printed (labels, rules, headers) is forest ink. Everything written (the Judge's mood,
+what to order, the times) is pencil in Kalam. Carbon red is kept for what a server circles: the check number and the
+total.
 
 ## Colors
 
-- The page ground is parchment. Cards are paper. The Judge's bench, which holds the inputs, is walnut, and so is
-  the primary button. Each surface has one flat colour and no gradient.
-- A character's accent tints the turn card's background and border, fills the avatar disc and colours the map pin.
-  Text stays ink.
-- The palette has no violet or lavender.
-- Browser surfaces use the palette too. Text selection is brass, the text caret is brass, scrollbars are parchment
-  and tan, and numbers use tabular figures.
+- The page ground is check stock. Sheets (`.slip`) are a lighter stock with a 1px printed rule, a soft lifted shadow
+  and a perforated top edge.
+- A counsel's colour sets only their name in the debate, their map pin and the verdict stamp. Text stays graphite.
+- State: the Judge's objection row is a full carbon tint, never a side bar.
+- Browser surfaces: selection is a print tint, the caret is carbon, scrollbars use rule on check, numbers are tabular.
 
 ## Typography
 
-Fraunces speaks for the court. It sets the wordmark, the Clerk's ruling and the gift tag. Figtree sets the debate.
-There is one heading scale. Body text is at least 16px on a phone, and headings wrap balanced.
+League Gothic is the printed voice: uppercase for the wordmark, the check header, speaker names and buttons; mixed
+case for the bench and verdict headings. Libre Franklin carries reading text. Kalam appears only where a person would
+write by hand. Body text is 16px or more, measure at most 64ch.
 
 ## Layout
 
-- On a phone the page is one column, in this order: bench, map, debate, verdict.
-- At 960px and wider the page has two columns. The bench and map stay in the left column, and the debate and verdict
-  fill the right.
-- Every block shares the same left and right edges. Content is at most 1120px wide.
-- Tap targets are at least 44px tall.
-- No label sits above a heading. The heading carries its own weight.
-- No card has a coloured bar down one side.
+- Phone: one column, in this order: bench, map, debate, verdict. From 960px: bench and map in a sticky 400px left
+  column, debate and verdict on the right.
+- The debate is ruled rows, not cards: name and role on the left from 720px, text on the right.
+- No label above a heading, no side bars, no stat-tile rows, no confetti.
 
 ## Components
 
-- The gift tag shows a wrapped box with a brass ribbon, "For {name}", "from {from}", the note and one button, "Open
-  your gift". The ribbon lifts and the lid slides once. The tag does not return in the same tab.
-- The bench has the mood field, three toggle chips for Walk, Muni/BART and Rideshare, a "How far will you go" slider
-  with Couch and Adventure at its ends, and the primary button "Call the court to order". The inputs are disabled
-  while a debate runs.
-- A turn card shows an avatar disc with initials, the name, the role in small muted text and the streaming text. A
-  caret blinks only while that turn streams.
-- A grey Clerk card stands in while the court gathers evidence and while it writes the ruling.
-- The objection bar is fixed to the bottom of the screen during a debate. It holds a field and a tomato "Object"
-  button.
-- The verdict card starts with the gavel beside the ruling, set in Fraunces. Below it come the side as a pill in that
-  character's colour, the place, the dish, the list, a row of trip facts, "Open in Google Maps" as the primary action
-  and "Hear another case" as the secondary.
-- Buttons share one shape. The primary is walnut, and the secondary is outlined. On hover a button rises 1px. On
-  press it sinks 1px and scales to .985. Focus shows a 2px brass ring with a 2px offset.
+- Gift: a check slip headed "Reserved" with the check number, the recipient's name huge, "from …", the handwritten
+  note and "Open your gift". It slides up and away once per tab.
+- Bench: a check with a printed strip (Table, Guests, Server), the heading, the mood on ruled lines, mode toggles as
+  printed tick boxes, a printed scale with a carbon thumb, and "Call the court to order".
+- Verdict: a torn-off check. Header "Guest check" and number, gavel and ruling, an "Eat out"/"Cook in" rubber stamp,
+  the place, the dish in pencil, a ticket table (order lines, food estimate, round trip, a double-ruled carbon total),
+  Leave by and Arrive in pencil, the reasons, "Open in Google Maps" and "Hear another case".
+- Objection bar: print green, a slip-coloured input in Kalam and a carbon "Object" button.
+- Buttons: one shape, 4px radius. Primary print, secondary print outline. Hover rises 1px, press sinks 1px.
+  Focus is a 2px carbon ring with 2px offset.
 
 ## Motion
 
-Three things move on their own: the gift unwrapping, text streaming in, and the gavel tap with a short confetti
-burst on the verdict. Nothing fades in on scroll. Under `prefers-reduced-motion` all motion stops and all content
-stays visible.
-
-## Copy
-
-Copy follows the unslop rules. Buttons are a verb and an object. Travel reads the way a person says it, for example
-"a 12-minute walk". The interface has no em dashes. A small label marks demo mode.
+One authored moment: the verdict slides off the pad with a slight turn, the gavel taps, and the stamp lands.
+Streaming text shows a caret in the speaker's colour. Under `prefers-reduced-motion` nothing moves.
 
 ## Known gaps
 
-- Fonts load from Google Fonts. Offline, the page falls back to Georgia and the system sans.
-- Map tiles come from OpenStreetMap's public server. That suits one gift but not heavy traffic.
-- If the map library fails to load, the map card hides and the debate still works.
+- Fonts come from Google Fonts. Offline, display falls back to Arial Narrow and the hand face to the system script.
+- Map tiles are OpenStreetMap's public server, tinted green by a CSS filter.
