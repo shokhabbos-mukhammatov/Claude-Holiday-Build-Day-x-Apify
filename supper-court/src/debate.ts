@@ -148,6 +148,8 @@ async function rule(c: Case, input: DebateInput, transcript: Turn[], signal: Abo
 // The verdict card: model picks, code supplies every fact about getting there.
 function card(v: Verdict, c: Case) {
   const place = [...c.restaurants, ...c.stores].find(p => p.id === v.placeId) ?? (v.side === 'eat_out' ? c.restaurants[0] : c.stores[0]);
+  // The place decides the side, so a store is never ruled "eat out" and a restaurant never "cook in".
+  v = { ...v, side: c.stores.includes(place) ? 'cook_in' : 'eat_out' };
   const shopAndCook = v.side === 'cook_in' ? 15 + 30 : 0; // shortcut: flat shopping + cooking time
   return {
     ...v,
