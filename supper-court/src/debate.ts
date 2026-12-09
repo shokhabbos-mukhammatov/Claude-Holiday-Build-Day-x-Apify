@@ -60,8 +60,14 @@ type Case = {
 export function buildCase(input: DebateInput, weather: Weather, now = new Date()): Case {
   const clock = localClock(now, profile.timeZone);
   const filter = { modes: input.modes, maxMinutes: input.maxMinutes, clock, weather, costs: profile.costs as Costs };
-  const restaurants = candidates(data.places, 'restaurant', filter).slice(0, 5);
-  const stores = candidates(data.places, 'grocery', filter).slice(0, 2);
+  // Candidates come closest first. Move places that match the mood ("noodles" finds the noodle shop) and stores
+  // with scraped prices to the front, so the closest door doesn't win by default.
+  const words = (input.mood.toLowerCase().match(/[a-z]{4,}/g) ?? []).map(w => w.replace(/e?s$/, ''));
+  const fits = (p: Place) => words.some(w => `${p.name} ${p.category} ${p.reviews?.map(r => r.text).join(' ')}`.toLowerCase().includes(w));
+  const priced = (s: Place) => data.groceries.some(g => s.name.toLowerCase().includes(g.store.toLowerCase().split(' ')[0]));
+  const first = <T,>(xs: T[], ok: (x: T) => boolean) => [...xs.filter(ok), ...xs.filter(x => !ok(x))];
+  const restaurants = first(candidates(data.places, 'restaurant', filter), fits).slice(0, 5);
+  const stores = first(candidates(data.places, 'grocery', filter), priced).slice(0, 2);
   const judge = `The Judge: ${profile.recipient}. Mood tonight: "${input.mood || 'no comment'}".
 Likes: ${profile.likes.join(', ') || 'anything'}. Dislikes: ${profile.dislikes.join(', ') || 'none'}. Allergies: ${profile.allergies.join(', ') || 'none'}.
 Getting around tonight by: ${input.modes.map(m => MODE_WORD[m]).join(', ')}; at most ${input.maxMinutes} minutes each way.
@@ -72,6 +78,7 @@ It is ${clockText(clock.minutes)}. Weather: ${weather?.summary ?? 'unknown'}.`;
   const shops = stores.map(s => `- ${s.name}: ${legText(s)}; ${closesText(s, clock)}.`).join('\n');
   const groceries = data.groceries
     .filter(g => stores.some(s => s.name.toLowerCase().includes(g.store.toLowerCase().split(' ')[0])))
+    .filter((g, _, all) => !all.some(o => o.item === g.item && o.price < g.price)) // cheapest row per staple keeps the prompt small
     .map(g => `${g.name} ${g.size} $${g.price.toFixed(2)} at ${g.store}`).join('; ');
   const allLegs = [...restaurants, ...stores].map(c =>
     `- ${c.name}: ${input.modes.map(m => c.trip[m] ? `${MODE_WORD[m]} ${c.trip[m]!.minutes} min` : '').filter(Boolean).join(', ')}; ${closesText(c, clock)}`).join('\n');

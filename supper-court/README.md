@@ -54,6 +54,6 @@ npm start
 
 ## Deploy
 
-Use a Node host that keeps a response open for streaming, such as Render or Railway. Set `ANTHROPIC_API_KEY` on the host. `data/neighborhood.json` ships with the app, so the host never needs the Apify token.
+Deploy on Railway: create a service from this GitHub repo, set its root directory to `supper-court`, and add `ANTHROPIC_API_KEY` as a variable. `railway.json` sets the start command and health check. `data/neighborhood.json` ships with the app, so the host never needs the Apify token.
 
 The design rules are in `DESIGN.md`.
