@@ -134,7 +134,7 @@ input[type="range"]::-moz-range-thumb { width: 16px; height: 16px; border-radius
 /* Map */
 .map-card { background: var(--slip); border: 1px solid var(--rule); border-radius: 2px; overflow: hidden; }
 .map { height: 260px; background: var(--rule-soft); position: relative; z-index: 0; isolation: isolate; border-bottom: 1px solid var(--rule); }
-.map .leaflet-tile-pane { filter: grayscale(1) sepia(.35) hue-rotate(60deg) saturate(.7) contrast(.92) brightness(1.04); }
+.map .leaflet-tile-pane { filter: sepia(.4) hue-rotate(55deg) saturate(1.15) contrast(1.12) brightness(.96); }
 .map .leaflet-control-attribution { background: #F4F7EEcc; color: var(--muted); font-size: 10px; }
 .map .leaflet-control-attribution a { color: var(--print); }
 .legend { display: flex; gap: 16px; list-style: none; margin: 0; padding: 10px 14px; font-size: 13px; color: var(--muted); }

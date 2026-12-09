@@ -61,11 +61,12 @@ function pinIcon(kind, label) {
 if (window.L) {
   map = L.map('map', { zoomControl: false, attributionControl: true, scrollWheelZoom: false })
     .setView([profile.home.lat, profile.home.lng], 14);
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom: 18, attribution: '&copy; OpenStreetMap contributors',
-  }).addTo(map);
+  // Esri Light Gray Canvas, base plus labels: keyless, quiet streets that take the check's green tint.
+  const esri = 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_';
+  L.tileLayer(`${esri}Base/MapServer/tile/{z}/{y}/{x}`, { maxZoom: 16, attribution: 'Tiles &copy; Esri' }).addTo(map);
+  L.tileLayer(`${esri}Reference/MapServer/tile/{z}/{y}/{x}`, { maxZoom: 16 }).addTo(map);
   layer = L.layerGroup().addTo(map);
-  L.marker([profile.home.lat, profile.home.lng], { icon: pinIcon('home', 'Home'), keyboard: false }).addTo(map);
+  L.marker([profile.home.lat, profile.home.lng], { icon: pinIcon('home'), title: 'Home', keyboard: false }).addTo(map);
 } else {
   $('.map-card').hidden = true; // map library did not load; the debate still works
 }

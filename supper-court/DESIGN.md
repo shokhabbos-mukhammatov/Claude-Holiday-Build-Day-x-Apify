@@ -82,4 +82,4 @@ Streaming text shows a caret in the speaker's colour. Under `prefers-reduced-mot
 ## Known gaps
 
 - Fonts come from Google Fonts. Offline, display falls back to Arial Narrow and the hand face to the system script.
-- Map tiles are OpenStreetMap's public server, tinted green by a CSS filter.
+- Map tiles are Esri's keyless Light Gray Canvas (base and labels), tinted green by a CSS filter. Three pins close to home can overlap at the default zoom.
