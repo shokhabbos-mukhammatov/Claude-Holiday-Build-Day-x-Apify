@@ -149,7 +149,8 @@ input[type="range"]::-moz-range-thumb { width: 18px; height: 18px; border-radius
 .map-card { background: var(--slip); color: var(--graphite); border: 4px solid var(--chrome); border-radius: 6px; overflow: hidden; box-shadow: 0 18px 40px -16px #000000AA; }
 .map { height: 340px; background: var(--rule-soft); position: relative; z-index: 0; isolation: isolate; }
 @media (min-width: 980px) { .map { height: 380px; } }
-.map .leaflet-tile-pane { filter: saturate(.85) contrast(1.02); }
+.map:not(.map--mapbox) .leaflet-tile-pane { filter: saturate(.85) contrast(1.02); }
+.map--mapbox { background: #1E2B33; }
 .map .leaflet-control-attribution { background: #F4F7EEdd; color: var(--muted); font-size: 10px; }
 .map .leaflet-control-attribution a { color: var(--print); }
 .map .leaflet-control-zoom a { color: var(--print); }

@@ -36,7 +36,9 @@ createServer(async (req, res) => {
     if (req.method === 'GET' && url.pathname === '/api/profile') {
       const { recipient, from, note, modes, home } = profile;
       res.writeHead(200, { 'content-type': 'application/json' });
-      return res.end(JSON.stringify({ recipient, from, note, modes, home: { label: home.label, lat: home.lat, lng: home.lng }, live, sample: data.sample }));
+      // Only a public (pk.) Mapbox token ever reaches the browser; a secret one is ignored.
+      const mapboxToken = process.env.MAPBOX_TOKEN?.startsWith('pk.') ? process.env.MAPBOX_TOKEN : null;
+      return res.end(JSON.stringify({ recipient, from, note, modes, home: { label: home.label, lat: home.lat, lng: home.lng }, live, sample: data.sample, mapboxToken }));
     }
 
     if (req.method === 'POST' && url.pathname === '/api/debate') {

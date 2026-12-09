@@ -53,7 +53,8 @@ function el(tag, cls, text) {
   return n;
 }
 
-// ---- Map: OPNVKarte draws the real Muni and BART lines, which is Muni Mo's whole testimony.
+// ---- Map: Mapbox when the server has a public token, else OPNVKarte (keyless, draws the Muni and BART lines).
+const MAPBOX_STYLE = 'mapbox/navigation-night-v1'; // swap for your own Mapbox Studio style id
 function pinIcon(kind, label) {
   const pin = el('div', `pin pin--${kind}`);
   pin.append(el('span', 'pin__tag', label));
@@ -62,9 +63,17 @@ function pinIcon(kind, label) {
 if (window.L) {
   map = L.map('map', { zoomControl: true, attributionControl: true, scrollWheelZoom: false })
     .setView([profile.home.lat, profile.home.lng], 14);
-  L.tileLayer('https://tileserver.memomaps.de/tilegen/{z}/{x}/{y}.png', {
-    maxZoom: 18, attribution: 'Map <a href="https://memomaps.de/">memomaps.de</a> CC-BY-SA, data &copy; OpenStreetMap contributors',
-  }).addTo(map);
+  if (profile.mapboxToken) {
+    L.tileLayer(`https://api.mapbox.com/styles/v1/${MAPBOX_STYLE}/tiles/512/{z}/{x}/{y}@2x?access_token=${encodeURIComponent(profile.mapboxToken)}`, {
+      tileSize: 512, zoomOffset: -1, maxZoom: 19,
+      attribution: '&copy; <a href="https://www.mapbox.com/about/maps/">Mapbox</a> &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> <a href="https://www.mapbox.com/map-feedback/">Improve this map</a>',
+    }).addTo(map);
+    $('.map').classList.add('map--mapbox');
+  } else {
+    L.tileLayer('https://tileserver.memomaps.de/tilegen/{z}/{x}/{y}.png', {
+      maxZoom: 18, attribution: 'Map <a href="https://memomaps.de/">memomaps.de</a> CC-BY-SA, data &copy; OpenStreetMap contributors',
+    }).addTo(map);
+  }
   layer = L.layerGroup().addTo(map);
   L.marker([profile.home.lat, profile.home.lng], { icon: pinIcon('home', 'Home'), title: 'Home', keyboard: false, zIndexOffset: 500 }).addTo(map);
 } else {
