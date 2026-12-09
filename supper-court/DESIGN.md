@@ -3,7 +3,7 @@ version: 3
 name: Supper Court
 description: >-
   A diner at night. Booth-green room with tufted vinyl, a cherry vinyl header with chrome trim, and bright guest
-  checks on the counter. The cast stands at the counter as drawn portraits; whoever has the floor lights up, talks
+  checks on the counter. The cast stands at the counter as photo portraits; whoever has the floor lights up, talks
   in a speech bubble and points an arc at the person they are arguing with.
 
 colors:
@@ -43,10 +43,11 @@ all text on paper is AA.
 
 ## Cast
 
-Five authored SVG portraits share one style (flat fills, 2px ink outline, tinted disc): Muni Mo (Muni cap,
-mustache), Takeout Tony (slick hair, cherry jacket), Chef Nonna (white bun, glasses, pearls), Penny (bob, square
-glasses, pencil), the Clerk (green eyeshade, bow tie). They live in one inline sprite in `index.html`; the counter
-scene and every debate row use them.
+Five Pexels stock photos (Pexels license, credited in the page footer), cropped to 256px squares in
+`public/cast/{mo,tony,nonna,penny,clerk}.jpg` and shown as circles ringed in each counsel's colour. Muni Mo is a bus
+driver at the wheel, Tony a sharp young guy, Nonna a grandma in party sunglasses, Penny a woman in glasses with
+her arms crossed, the Clerk an old man in a top hat and bow tie. The Judge's rows use the gavel. To recast, replace
+a file with any square photo you have the rights to and update the footer credit.
 
 ## Components
 

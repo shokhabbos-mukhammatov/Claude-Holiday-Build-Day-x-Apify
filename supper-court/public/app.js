@@ -187,7 +187,7 @@ let current = null;
 function addTurn(speaker, name, role, text = '') {
   const li = $('#turn-tpl').content.firstElementChild.cloneNode(true);
   li.dataset.speaker = speaker;
-  li.querySelector('use').setAttribute('href', `#p-${speaker}`);
+  li.querySelector('.portrait').src = speaker === 'judge' ? 'gavel.svg' : `cast/${speaker}.jpg`;
   li.querySelector('.turn__name').textContent = name;
   li.querySelector('.turn__role').textContent = role;
   li.querySelector('.turn__text').textContent = text;
