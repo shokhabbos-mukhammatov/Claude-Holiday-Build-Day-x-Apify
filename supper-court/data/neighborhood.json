@@ -2,9 +2,9 @@
  "generatedAt": "2026-12-09T03:14:14.187Z",
  "sample": false,
  "home": {
-  "lat": 37.7587,
-  "lng": -122.4216,
-  "label": "Valencia St, Mission District, San Francisco"
+  "lat": 37.7738,
+  "lng": -122.4238,
+  "label": "Page St, Hayes Valley, San Francisco"
  },
  "places": [
   {
@@ -62,19 +62,20 @@
    },
    "reviews": [],
    "trip": {
-    "drive": {
-     "minutes": 8,
+    "walk": {
+     "minutes": 24,
      "km": 1.9,
-     "summary": "S Van Ness Ave and 16th St"
+     "estimate": true
     },
     "transit": {
-     "minutes": 16,
-     "km": 2.1,
-     "summary": "33 Potrero + 25th Street"
+     "minutes": 15,
+     "km": 1.9,
+     "estimate": true
     },
-    "walk": {
-     "minutes": 26,
-     "km": 1.8
+    "drive": {
+     "minutes": 10,
+     "km": 1.9,
+     "estimate": true
     }
    }
   },
@@ -150,17 +151,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 11,
-     "km": 0.8,
-     "summary": "Valencia St and 21st St"
-    },
-    "drive": {
-     "minutes": 4,
-     "km": 0.8
+     "minutes": 33,
+     "km": 2.6,
+     "estimate": true
     },
     "transit": {
+     "minutes": 17,
+     "km": 2.6,
+     "estimate": true
+    },
+    "drive": {
      "minutes": 11,
-     "km": 0.8,
+     "km": 2.6,
      "estimate": true
     }
    }
@@ -272,19 +274,20 @@
     }
    ],
    "trip": {
-    "drive": {
-     "minutes": 8,
-     "km": 2,
-     "summary": "S Van Ness Ave and 16th St"
+    "walk": {
+     "minutes": 27,
+     "km": 2.1,
+     "estimate": true
     },
     "transit": {
-     "minutes": 14,
+     "minutes": 16,
      "km": 2.1,
-     "summary": "33 Potrero + 25th Street"
+     "estimate": true
     },
-    "walk": {
-     "minutes": 26,
-     "km": 1.9
+    "drive": {
+     "minutes": 10,
+     "km": 2.1,
+     "estimate": true
     }
    }
   },
@@ -388,17 +391,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 6,
-     "km": 0.4,
-     "summary": "Valencia St"
-    },
-    "drive": {
-     "minutes": 2,
-     "km": 0.6
+     "minutes": 35,
+     "km": 2.8,
+     "estimate": true
     },
     "transit": {
-     "minutes": 10,
-     "km": 0.6,
+     "minutes": 18,
+     "km": 2.8,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 12,
+     "km": 2.8,
      "estimate": true
     }
    }
@@ -514,18 +518,20 @@
     }
    ],
    "trip": {
-    "drive": {
-     "minutes": 5,
-     "km": 1.2,
-     "summary": "20th St and 21st St"
+    "walk": {
+     "minutes": 35,
+     "km": 2.8,
+     "estimate": true
     },
     "transit": {
-     "minutes": 21,
-     "km": 1.3
+     "minutes": 18,
+     "km": 2.8,
+     "estimate": true
     },
-    "walk": {
-     "minutes": 16,
-     "km": 1.3
+    "drive": {
+     "minutes": 12,
+     "km": 2.8,
+     "estimate": true
     }
    }
   },
@@ -628,19 +634,20 @@
     }
    ],
    "trip": {
-    "drive": {
-     "minutes": 7,
-     "km": 1.7,
-     "summary": "S Van Ness Ave"
+    "walk": {
+     "minutes": 16,
+     "km": 1.2,
+     "estimate": true
     },
     "transit": {
-     "minutes": 17,
-     "km": 1.9,
-     "summary": "33 Potrero + 25th Street"
+     "minutes": 12,
+     "km": 1.2,
+     "estimate": true
     },
-    "walk": {
-     "minutes": 24,
-     "km": 1.6
+    "drive": {
+     "minutes": 8,
+     "km": 1.2,
+     "estimate": true
     }
    }
   },
@@ -752,18 +759,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 12,
-     "km": 1,
+     "minutes": 40,
+     "km": 3.2,
      "estimate": true
     },
     "transit": {
-     "minutes": 12,
-     "km": 1,
+     "minutes": 19,
+     "km": 3.2,
      "estimate": true
     },
     "drive": {
-     "minutes": 7,
-     "km": 1,
+     "minutes": 13,
+     "km": 3.2,
      "estimate": true
     }
    }
@@ -854,19 +861,20 @@
     }
    ],
    "trip": {
-    "drive": {
-     "minutes": 8,
-     "km": 2.3,
-     "summary": "20th St and Potrero Ave"
+    "walk": {
+     "minutes": 24,
+     "km": 1.9,
+     "estimate": true
     },
     "transit": {
-     "minutes": 18,
-     "km": 2.4,
-     "summary": "33 Potrero + 25th Street"
+     "minutes": 15,
+     "km": 1.9,
+     "estimate": true
     },
-    "walk": {
-     "minutes": 31,
-     "km": 1.8
+    "drive": {
+     "minutes": 10,
+     "km": 1.9,
+     "estimate": true
     }
    }
   },
@@ -962,17 +970,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 8,
-     "km": 0.5,
-     "summary": "Valencia St"
-    },
-    "drive": {
-     "minutes": 3,
-     "km": 0.7
+     "minutes": 36,
+     "km": 2.9,
+     "estimate": true
     },
     "transit": {
-     "minutes": 11,
-     "km": 0.7,
+     "minutes": 18,
+     "km": 2.9,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 12,
+     "km": 2.9,
      "estimate": true
     }
    }
@@ -1075,17 +1084,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 8,
-     "km": 0.5,
-     "summary": "20th St and Guerrero St"
-    },
-    "drive": {
-     "minutes": 3,
-     "km": 0.5
+     "minutes": 34,
+     "km": 2.7,
+     "estimate": true
     },
     "transit": {
-     "minutes": 10,
-     "km": 0.5,
+     "minutes": 18,
+     "km": 2.7,
+     "estimate": true
+    },
+    "drive": {
+     "minutes": 11,
+     "km": 2.7,
      "estimate": true
     }
    }
@@ -1194,18 +1204,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 3,
-     "km": 0.2,
+     "minutes": 25,
+     "km": 2,
      "estimate": true
     },
     "transit": {
-     "minutes": 9,
-     "km": 0.2,
+     "minutes": 15,
+     "km": 2,
      "estimate": true
     },
     "drive": {
-     "minutes": 6,
-     "km": 0.2,
+     "minutes": 10,
+     "km": 2,
      "estimate": true
     }
    }
@@ -1297,18 +1307,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 2,
-     "km": 0.2,
+     "minutes": 30,
+     "km": 2.4,
      "estimate": true
     },
     "transit": {
-     "minutes": 9,
-     "km": 0.2,
+     "minutes": 17,
+     "km": 2.4,
      "estimate": true
     },
     "drive": {
-     "minutes": 5,
-     "km": 0.2,
+     "minutes": 11,
+     "km": 2.4,
      "estimate": true
     }
    }
@@ -1449,18 +1459,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 20,
-     "km": 1.6,
+     "minutes": 23,
+     "km": 1.9,
      "estimate": true
     },
     "transit": {
-     "minutes": 14,
-     "km": 1.6,
+     "minutes": 15,
+     "km": 1.9,
      "estimate": true
     },
     "drive": {
-     "minutes": 9,
-     "km": 1.6,
+     "minutes": 10,
+     "km": 1.9,
      "estimate": true
     }
    }
@@ -1552,18 +1562,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 14,
-     "km": 1.1,
+     "minutes": 18,
+     "km": 1.4,
      "estimate": true
     },
     "transit": {
-     "minutes": 12,
-     "km": 1.1,
+     "minutes": 13,
+     "km": 1.4,
      "estimate": true
     },
     "drive": {
      "minutes": 8,
-     "km": 1.1,
+     "km": 1.4,
      "estimate": true
     }
    }
@@ -1680,18 +1690,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 22,
-     "km": 1.7,
+     "minutes": 17,
+     "km": 1.4,
      "estimate": true
     },
     "transit": {
-     "minutes": 14,
-     "km": 1.7,
+     "minutes": 13,
+     "km": 1.4,
      "estimate": true
     },
     "drive": {
-     "minutes": 9,
-     "km": 1.7,
+     "minutes": 8,
+     "km": 1.4,
      "estimate": true
     }
    }
@@ -1800,18 +1810,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 20,
-     "km": 1.6,
+     "minutes": 23,
+     "km": 1.9,
      "estimate": true
     },
     "transit": {
-     "minutes": 14,
-     "km": 1.6,
+     "minutes": 15,
+     "km": 1.9,
      "estimate": true
     },
     "drive": {
      "minutes": 9,
-     "km": 1.6,
+     "km": 1.9,
      "estimate": true
     }
    }
@@ -1884,18 +1894,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 24,
-     "km": 1.9,
+     "minutes": 11,
+     "km": 0.9,
      "estimate": true
     },
     "transit": {
-     "minutes": 15,
-     "km": 1.9,
+     "minutes": 11,
+     "km": 0.9,
      "estimate": true
     },
     "drive": {
-     "minutes": 10,
-     "km": 1.9,
+     "minutes": 7,
+     "km": 0.9,
      "estimate": true
     }
    }
@@ -1995,18 +2005,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 20,
-     "km": 1.6,
+     "minutes": 29,
+     "km": 2.3,
      "estimate": true
     },
     "transit": {
-     "minutes": 14,
-     "km": 1.6,
+     "minutes": 16,
+     "km": 2.3,
      "estimate": true
     },
     "drive": {
-     "minutes": 9,
-     "km": 1.6,
+     "minutes": 11,
+     "km": 2.3,
      "estimate": true
     }
    }
@@ -2119,18 +2129,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 21,
-     "km": 1.6,
+     "minutes": 15,
+     "km": 1.2,
      "estimate": true
     },
     "transit": {
-     "minutes": 14,
-     "km": 1.6,
+     "minutes": 12,
+     "km": 1.2,
      "estimate": true
     },
     "drive": {
-     "minutes": 9,
-     "km": 1.6,
+     "minutes": 8,
+     "km": 1.2,
      "estimate": true
     }
    }
@@ -2231,18 +2241,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 20,
-     "km": 1.6,
+     "minutes": 16,
+     "km": 1.3,
      "estimate": true
     },
     "transit": {
-     "minutes": 14,
-     "km": 1.6,
+     "minutes": 13,
+     "km": 1.3,
      "estimate": true
     },
     "drive": {
-     "minutes": 9,
-     "km": 1.6,
+     "minutes": 8,
+     "km": 1.3,
      "estimate": true
     }
    }
@@ -2350,18 +2360,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 21,
-     "km": 1.7,
+     "minutes": 14,
+     "km": 1.1,
      "estimate": true
     },
     "transit": {
-     "minutes": 14,
-     "km": 1.7,
+     "minutes": 12,
+     "km": 1.1,
      "estimate": true
     },
     "drive": {
-     "minutes": 9,
-     "km": 1.7,
+     "minutes": 8,
+     "km": 1.1,
      "estimate": true
     }
    }
@@ -2466,18 +2476,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 5,
-     "km": 0.4,
+     "minutes": 32,
+     "km": 2.5,
      "estimate": true
     },
     "transit": {
-     "minutes": 9,
-     "km": 0.4,
+     "minutes": 17,
+     "km": 2.5,
      "estimate": true
     },
     "drive": {
-     "minutes": 6,
-     "km": 0.4,
+     "minutes": 11,
+     "km": 2.5,
      "estimate": true
     }
    }
@@ -2577,18 +2587,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 20,
-     "km": 1.6,
+     "minutes": 18,
+     "km": 1.4,
      "estimate": true
     },
     "transit": {
-     "minutes": 14,
-     "km": 1.6,
+     "minutes": 13,
+     "km": 1.4,
      "estimate": true
     },
     "drive": {
-     "minutes": 9,
-     "km": 1.6,
+     "minutes": 8,
+     "km": 1.4,
      "estimate": true
     }
    }
@@ -2689,18 +2699,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 24,
-     "km": 1.9,
+     "minutes": 26,
+     "km": 2.1,
      "estimate": true
     },
     "transit": {
      "minutes": 15,
-     "km": 1.9,
+     "km": 2.1,
      "estimate": true
     },
     "drive": {
      "minutes": 10,
-     "km": 1.9,
+     "km": 2.1,
      "estimate": true
     }
    }
@@ -2816,18 +2826,18 @@
    ],
    "trip": {
     "walk": {
-     "minutes": 21,
-     "km": 1.7,
+     "minutes": 17,
+     "km": 1.3,
      "estimate": true
     },
     "transit": {
-     "minutes": 14,
-     "km": 1.7,
+     "minutes": 13,
+     "km": 1.3,
      "estimate": true
     },
     "drive": {
-     "minutes": 9,
-     "km": 1.7,
+     "minutes": 8,
+     "km": 1.3,
      "estimate": true
     }
    }
@@ -2890,18 +2900,18 @@
    "reviews": [],
    "trip": {
     "walk": {
-     "minutes": 21,
-     "km": 1.7,
+     "minutes": 10,
+     "km": 0.8,
      "estimate": true
     },
     "transit": {
-     "minutes": 14,
-     "km": 1.7,
+     "minutes": 11,
+     "km": 0.8,
      "estimate": true
     },
     "drive": {
-     "minutes": 9,
-     "km": 1.7,
+     "minutes": 7,
+     "km": 0.8,
      "estimate": true
     }
    }
@@ -2964,18 +2974,18 @@
    "reviews": [],
    "trip": {
     "walk": {
-     "minutes": 20,
-     "km": 1.6,
+     "minutes": 10,
+     "km": 0.8,
      "estimate": true
     },
     "transit": {
-     "minutes": 14,
-     "km": 1.6,
+     "minutes": 11,
+     "km": 0.8,
      "estimate": true
     },
     "drive": {
-     "minutes": 9,
-     "km": 1.6,
+     "minutes": 7,
+     "km": 0.8,
      "estimate": true
     }
    }
@@ -3038,18 +3048,18 @@
    "reviews": [],
    "trip": {
     "walk": {
-     "minutes": 14,
-     "km": 1.1,
+     "minutes": 15,
+     "km": 1.2,
      "estimate": true
     },
     "transit": {
      "minutes": 12,
-     "km": 1.1,
+     "km": 1.2,
      "estimate": true
     },
     "drive": {
      "minutes": 8,
-     "km": 1.1,
+     "km": 1.2,
      "estimate": true
     }
    }
@@ -3112,18 +3122,18 @@
    "reviews": [],
    "trip": {
     "walk": {
-     "minutes": 12,
-     "km": 0.9,
+     "minutes": 16,
+     "km": 1.3,
      "estimate": true
     },
     "transit": {
-     "minutes": 11,
-     "km": 0.9,
+     "minutes": 13,
+     "km": 1.3,
      "estimate": true
     },
     "drive": {
-     "minutes": 7,
-     "km": 0.9,
+     "minutes": 8,
+     "km": 1.3,
      "estimate": true
     }
    }
@@ -3186,18 +3196,18 @@
    "reviews": [],
    "trip": {
     "walk": {
-     "minutes": 20,
-     "km": 1.6,
+     "minutes": 13,
+     "km": 1.1,
      "estimate": true
     },
     "transit": {
-     "minutes": 14,
-     "km": 1.6,
+     "minutes": 12,
+     "km": 1.1,
      "estimate": true
     },
     "drive": {
-     "minutes": 9,
-     "km": 1.6,
+     "minutes": 8,
+     "km": 1.1,
      "estimate": true
     }
    }
