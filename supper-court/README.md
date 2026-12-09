@@ -20,10 +20,10 @@ npm install
 npm start            # http://localhost:3000
 ```
 
-Without Anthropic credentials, the app runs a scripted demo debate on fictional sample places. A label on the page says so. To run real debates, sign in first:
+`npm start` and `npm run refresh` read a `.env` file in this folder if there is one (it is git-ignored). Without Anthropic credentials, the app runs a scripted demo debate on fictional sample places. A label on the page says so. To run real debates, sign in first:
 
 ```bash
-ant auth login       # or: export ANTHROPIC_API_KEY=...
+ant auth login       # or put ANTHROPIC_API_KEY=... in a .env file here
 npm start
 ```
 
