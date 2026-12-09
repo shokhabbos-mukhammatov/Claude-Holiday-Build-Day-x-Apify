@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Supper Court</title>
+  <meta name="description" content="A small court argues about your dinner: eat out or cook in, with real places, prices and travel times.">
+  <meta name="theme-color" content="#F4EDE1">
+  <link rel="icon" href="gavel.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#bench">Skip to the bench</a>
+
+  <div class="gift" id="gift" role="dialog" aria-modal="true" aria-labelledby="gift-to">
+    <div class="gift__box" aria-hidden="true">
+      <div class="gift__lid"></div>
+      <div class="gift__body"></div>
+      <div class="gift__ribbon"></div>
+    </div>
+    <p class="gift__to" id="gift-to">For <span data-recipient>you</span></p>
+    <p class="gift__from">from <span data-from>a friend</span></p>
+    <p class="gift__note" data-note></p>
+    <button class="btn btn--primary btn--xl" id="open-gift" type="button">Open your gift</button>
+  </div>
+
+  <header class="top">
+    <div class="wrap top__row">
+      <p class="mark"><img src="gavel.svg" alt="" width="28" height="28"> Supper Court</p>
+      <p class="session" id="session" aria-live="polite">Not yet in session</p>
+    </div>
+  </header>
+
+  <main class="wrap layout">
+    <div class="col col--left">
+      <form class="bench" id="bench" aria-labelledby="bench-title">
+        <h1 class="bench__title" id="bench-title">The court will decide dinner, <span data-recipient>Your Honor</span>.</h1>
+        <label class="field">
+          <span class="field__label">How do you feel about dinner?</span>
+          <textarea id="mood" name="mood" rows="2" maxlength="200" placeholder="Tired, it's cold, $20, craving noodles"></textarea>
+        </label>
+        <fieldset class="field">
+          <legend class="field__label">How are you getting around tonight?</legend>
+          <div class="chips" id="modes">
+            <button type="button" class="chip" data-mode="walk" aria-pressed="true">Walk</button>
+            <button type="button" class="chip" data-mode="transit" aria-pressed="true">Muni/BART</button>
+            <button type="button" class="chip" data-mode="drive" aria-pressed="true">Rideshare</button>
+          </div>
+        </fieldset>
+        <label class="field">
+          <span class="field__label">How far will you go? <strong id="max-out">20 min</strong> each way</span>
+          <input type="range" id="max" min="5" max="60" step="5" value="20">
+          <span class="range-ends" aria-hidden="true"><span>Couch</span><span>Adventure</span></span>
+        </label>
+        <button class="btn btn--primary btn--xl btn--block" id="start" type="submit">Call the court to order</button>
+        <p class="pill pill--demo" id="demo" hidden></p>
+      </form>
+
+      <section class="map-card" aria-label="Map of tonight's options">
+        <div id="map" class="map"></div>
+        <ul class="legend">
+          <li><span class="dot dot--home"></span>Home</li>
+          <li><span class="dot dot--tony"></span>Eat out</li>
+          <li><span class="dot dot--nonna"></span>Groceries</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="col col--right">
+      <section class="court" aria-labelledby="court-title">
+        <h2 class="court__title" id="court-title">The debate</h2>
+        <p class="court__empty" id="court-empty">Tell the court how you feel, then call it to order. Muni Mo testifies about getting there, Tony argues for eating out, Nonna for cooking in, and Penny checks the bill.</p>
+        <ol class="feed" id="feed" aria-live="polite"></ol>
+      </section>
+      <section class="verdict" id="verdict" hidden aria-labelledby="verdict-title"></section>
+    </div>
+  </main>
+
+  <form class="objection" id="objection" hidden>
+    <div class="wrap objection__row">
+      <label class="sr" for="objection-text">Your objection</label>
+      <input id="objection-text" maxlength="200" placeholder="Objection! No cilantro." autocomplete="off">
+      <button class="btn btn--object" type="submit">Object</button>
+    </div>
+  </form>
+
+  <template id="turn-tpl">
+    <li class="turn">
+      <span class="avatar" aria-hidden="true"></span>
+      <div class="turn__body">
+        <p class="turn__who"><span class="turn__name"></span> <span class="turn__role"></span></p>
+        <p class="turn__text"></p>
+      </div>
+    </li>
+  </template>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js" type="module"></script>
+</body>
+</html>

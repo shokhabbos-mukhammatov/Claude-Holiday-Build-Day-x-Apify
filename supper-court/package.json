@@ -1,0 +1,23 @@
+{
+  "name": "supper-court",
+  "private": true,
+  "type": "module",
+  "description": "A dinner courtroom: agents argue eat out vs cook in, with real places, prices and travel times.",
+  "scripts": {
+    "start": "node src/server.ts",
+    "refresh": "node scripts/refresh.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0",
+    "apify-client": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.9.3"
+  }
+}
